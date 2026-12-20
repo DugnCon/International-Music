@@ -1,0 +1,946 @@
+{
+ "_ghi_chu": "Bảng tên trường infobox (Việt / Anh, viết thường; '_' coi như dấu cách; số đuôi như 'spouse2' tự bỏ) -> tên thuộc tính của dự án. Dùng bởi scripts/dong_bo_thuoc_tinh.py.",
+ "thuoc_tinh": {
+  "ten_khai_sinh": [
+   "tên khai sinh",
+   "birth name",
+   "birthname",
+   "tên thật",
+   "tên đầy đủ",
+   "tên gốc",
+   "tên húy",
+   "full name",
+   "tên đầy đủ khai sinh",
+   "real name",
+   "tên thường gọi khai sinh",
+   "native name",
+   "tên bản ngữ",
+   "tên gọi khai sinh"
+  ],
+  "nghe_danh": [
+   "nghệ danh",
+   "nghệ danh âm nhạc",
+   "bút danh âm nhạc",
+   "tên khác",
+   "other names",
+   "othername",
+   "other name",
+   "bút danh",
+   "pseudonym",
+   "pen name",
+   "stage name",
+   "tên gọi khác",
+   "tên hiệu",
+   "pháp danh",
+   "tên thánh",
+   "tự",
+   "hiệu"
+  ],
+  "biet_danh": [
+   "biệt danh",
+   "alias",
+   "aliases",
+   "nickname",
+   "nicknames",
+   "danh xưng",
+   "biệt hiệu"
+  ],
+  "ngay_sinh": [
+   "ngày sinh",
+   "birth date",
+   "birthdate",
+   "sinh",
+   "sinh ngày",
+   "date of birth",
+   "năm sinh",
+   "born"
+  ],
+  "noi_sinh": [
+   "nơi sinh",
+   "birth place",
+   "birthplace",
+   "place of birth",
+   "sinh tại"
+  ],
+  "ngay_mat": [
+   "ngày mất",
+   "death date",
+   "deathdate",
+   "mất",
+   "ngày qua đời",
+   "date of death",
+   "năm mất",
+   "died",
+   "mất ngày"
+  ],
+  "noi_mat": [
+   "nơi mất",
+   "death place",
+   "deathplace",
+   "place of death",
+   "nơi qua đời",
+   "mất tại"
+  ],
+  "nguyen_nhan_mat": [
+   "nguyên nhân mất",
+   "nguyên nhân cái chết",
+   "death cause",
+   "cause of death",
+   "nguyên nhân qua đời",
+   "nguyên nhân"
+  ],
+  "que_quan": [
+   "quê quán",
+   "nguyên quán",
+   "quê",
+   "origin",
+   "hometown",
+   "home town",
+   "quê nhà",
+   "quê hương",
+   "xuất thân"
+  ],
+  "dan_toc": [
+   "dân tộc",
+   "ethnicity",
+   "sắc tộc"
+  ],
+  "quoc_tich": [
+   "quốc tịch",
+   "nationality",
+   "citizenship",
+   "công dân"
+  ],
+  "nam_hoat_dong": [
+   "năm hoạt động",
+   "năm hoạt động âm nhạc",
+   "years active",
+   "yearsactive",
+   "thời gian hoạt động",
+   "hoạt động",
+   "giai đoạn hoạt động",
+   "giai đoạn sáng tác âm nhạc",
+   "năm hoạt động nghệ thuật",
+   "năm hoạt động ca hát",
+   "years"
+  ],
+  "hoc_van": [
+   "học vấn",
+   "đào tạo âm nhạc",
+   "trường lớp",
+   "education",
+   "alma mater",
+   "almamater",
+   "trường",
+   "trường học",
+   "trường lớp âm nhạc",
+   "đào tạo",
+   "học vị",
+   "học trường",
+   "trường đào tạo",
+   "tốt nghiệp",
+   "đào tạo điện ảnh",
+   "học tập"
+  ],
+  "danh_hieu": [
+   "danh hiệu",
+   "honorific prefix",
+   "giải thưởng nhà nước",
+   "danh hiệu nghệ sĩ",
+   "tiền tố danh hiệu",
+   "danh hiệu nhà nước"
+  ],
+  "vo_chong": [
+   "vợ",
+   "chồng",
+   "phối ngẫu",
+   "người hôn phối",
+   "hôn phối",
+   "spouse",
+   "spouses",
+   "vợ/chồng",
+   "vợ chồng",
+   "hôn nhân",
+   "bạn đời",
+   "partner",
+   "partners",
+   "domestic partner",
+   "domesticpartner",
+   "phu quân",
+   "phu nhân",
+   "kết hôn"
+  ],
+  "con": [
+   "con cái",
+   "con",
+   "children",
+   "con trai",
+   "con gái",
+   "con nuôi"
+  ],
+  "cha_me": [
+   "cha",
+   "mẹ",
+   "bố",
+   "cha mẹ",
+   "bố mẹ",
+   "parents",
+   "parent",
+   "thân phụ",
+   "thân mẫu",
+   "father",
+   "mother",
+   "cha ruột",
+   "mẹ ruột",
+   "phụ thân",
+   "mẫu thân"
+  ],
+  "nguoi_than": [
+   "người thân",
+   "relatives",
+   "relations",
+   "relation",
+   "gia đình",
+   "family",
+   "họ hàng",
+   "anh chị em",
+   "siblings",
+   "anh em",
+   "chị em"
+  ],
+  "nhac_cu": [
+   "nhạc cụ",
+   "instrument",
+   "instruments",
+   "nhạc cụ chơi",
+   "nhạc cụ sử dụng",
+   "notable instruments",
+   "nhạc cụ nổi bật"
+  ],
+  "nghe_nghiep": [
+   "nghề nghiệp",
+   "công việc",
+   "occupation",
+   "occupations",
+   "nghề",
+   "vai trò âm nhạc",
+   "profession",
+   "chức nghiệp"
+  ],
+  "tac_pham_noi_bat": [
+   "ca khúc",
+   "notable works",
+   "tác phẩm nổi bật",
+   "tác phẩm",
+   "bài hát nổi bật",
+   "ca khúc nổi bật",
+   "tác phẩm âm nhạc",
+   "notable work",
+   "known for",
+   "nổi tiếng với",
+   "tác phẩm chính",
+   "tác phẩm tiêu biểu",
+   "ca khúc tiêu biểu",
+   "sáng tác nổi bật",
+   "nổi tiếng",
+   "notable songs",
+   "bài hát tiêu biểu",
+   "known"
+  ],
+  "thanh_vien_cu": [
+   "past members",
+   "pastmembers",
+   "cựu thành viên",
+   "thành viên cũ",
+   "former members",
+   "thành viên trước đây"
+  ],
+  "thanh_vien_hien_tai": [
+   "current members",
+   "currentmembers",
+   "thành viên hiện tại",
+   "members",
+   "thành viên"
+  ],
+  "nguoi_sang_lap": [
+   "founder",
+   "founders",
+   "người sáng lập",
+   "sáng lập",
+   "người thành lập",
+   "nhà sáng lập",
+   "founded by"
+  ],
+  "hop_tac": [
+   "associated acts",
+   "associatedacts",
+   "hợp tác với",
+   "nghệ sĩ liên quan",
+   "associated",
+   "liên quan"
+  ],
+  "phat_hanh": [
+   "phát hành",
+   "released",
+   "ngày phát hành",
+   "năm phát hành",
+   "release date",
+   "published",
+   "công bố",
+   "ra mắt"
+  ],
+  "the_loai": [
+   "thể loại",
+   "genre",
+   "genres",
+   "dòng nhạc",
+   "thể loại âm nhạc",
+   "dòng nhạc chính",
+   "trường phái âm nhạc"
+  ],
+  "thoi_luong": [
+   "thời lượng",
+   "length",
+   "runtime",
+   "độ dài"
+  ],
+  "hang": [
+   "hãng đĩa",
+   "hãng",
+   "label",
+   "labels",
+   "hãng thu âm",
+   "công ty quản lý",
+   "agent",
+   "agency",
+   "hãng phát hành",
+   "công ty chủ quản",
+   "công ty quản lý âm nhạc",
+   "record label"
+  ],
+  "ngon_ngu": [
+   "ngôn ngữ",
+   "language",
+   "languages"
+  ],
+  "website": [
+   "website",
+   "trang web",
+   "url",
+   "homepage",
+   "trang chủ",
+   "web",
+   "website âm nhạc",
+   "official website"
+  ],
+  "vai_dien": [
+   "vai diễn",
+   "vai diễn nổi bật",
+   "notable roles",
+   "vai"
+  ],
+  "giai_thuong": [
+   "giải thưởng",
+   "awards",
+   "khen thưởng",
+   "giải thưởng âm nhạc",
+   "prizes",
+   "honors",
+   "honours",
+   "current awards",
+   "giải thưởng nghệ thuật"
+  ],
+  "noi_o": [
+   "cư trú",
+   "residence",
+   "nơi ở",
+   "nơi cư trú",
+   "thường trú"
+  ],
+  "ton_giao": [
+   "tôn giáo",
+   "religion"
+  ],
+  "noi_an_tang": [
+   "an táng",
+   "nơi an táng",
+   "resting place",
+   "burial place",
+   "mộ phần",
+   "nơi chôn cất"
+  ],
+  "giong_hat": [
+   "kiểu giọng",
+   "loại giọng",
+   "voice type",
+   "giọng hát",
+   "chất giọng"
+  ],
+  "anh_huong_boi": [
+   "ảnh hưởng bởi",
+   "influences",
+   "influenced by",
+   "chịu ảnh hưởng"
+  ],
+  "thanh_vien_cua": [
+   "thành viên của",
+   "thành viên cũ của",
+   "nhóm nhạc",
+   "ban nhạc",
+   "band nhạc",
+   "member of"
+  ],
+  "chuc_vu": [
+   "chức vụ",
+   "office",
+   "chức vụ i"
+  ],
+  "cap_bac": [
+   "cấp bậc",
+   "rank",
+   "quân hàm"
+  ],
+  "hoc_ham": [
+   "học hàm"
+  ],
+  "nghe_si": [
+   "artist",
+   "nghệ sĩ",
+   "ca sĩ",
+   "tên nghệ sĩ",
+   "original artist",
+   "trình bày",
+   "thể hiện",
+   "ca sĩ gốc"
+  ],
+  "sang_tac": [
+   "writer",
+   "composer",
+   "lyricist",
+   "sáng tác",
+   "nhạc sĩ",
+   "lời",
+   "tác giả",
+   "người sáng tác",
+   "soạn nhạc",
+   "written",
+   "composed",
+   "nhạc",
+   "writers",
+   "songwriter",
+   "songwriters",
+   "nhạc và lời",
+   "viết lời"
+  ],
+  "san_xuat": [
+   "producer",
+   "producers",
+   "sản xuất",
+   "nhà sản xuất",
+   "executive producer",
+   "nhà sản xuất điều hành"
+  ],
+  "thu_am": [
+   "recorded",
+   "thu âm",
+   "phòng thu",
+   "studio",
+   "studios",
+   "địa điểm thu âm"
+  ],
+  "album": [
+   "album",
+   "từ album"
+  ],
+  "dinh_dang": [
+   "format",
+   "định dạng"
+  ],
+  "mat_b": [
+   "b-side",
+   "mặt b"
+  ],
+  "quoc_gia": [
+   "country",
+   "quốc gia",
+   "location country",
+   "nước"
+  ],
+  "dan_chuong_trinh": [
+   "presenter",
+   "presenters",
+   "host",
+   "hosts",
+   "người dẫn chương trình",
+   "dẫn chương trình",
+   "preshow host"
+  ],
+  "giam_khao": [
+   "judges",
+   "giám khảo",
+   "ban giám khảo"
+  ],
+  "kenh_phat_song": [
+   "network",
+   "channel",
+   "broadcaster",
+   "kênh phát sóng",
+   "kênh",
+   "đài phát sóng",
+   "đài truyền hình"
+  ],
+  "phat_song": [
+   "first aired",
+   "phát sóng đầu",
+   "phát sóng lần đầu",
+   "first run",
+   "phát sóng"
+  ],
+  "phat_song_cuoi": [
+   "last aired",
+   "phát sóng cuối",
+   "phát sóng lần cuối"
+  ],
+  "quan_quan": [
+   "winner",
+   "winners",
+   "winner-name",
+   "người chiến thắng",
+   "quán quân"
+  ],
+  "a_quan": [
+   "runner-name",
+   "runner up",
+   "runner-up",
+   "á quân"
+  ],
+  "dia_diem": [
+   "location",
+   "venue",
+   "địa điểm",
+   "location city",
+   "địa điểm tổ chức"
+  ],
+  "thanh_lap": [
+   "founded",
+   "foundation",
+   "thành lập",
+   "ngày thành lập",
+   "năm thành lập",
+   "formation"
+  ],
+  "tru_so": [
+   "trụ sở",
+   "headquarters",
+   "trụ sở chính",
+   "hq location city"
+  ],
+  "dao_dien": [
+   "đạo diễn",
+   "director",
+   "directors"
+  ],
+  "so_tap": [
+   "num episodes",
+   "số tập"
+  ],
+  "so_mua": [
+   "num seasons",
+   "số mùa",
+   "num series"
+  ],
+  "nam_sang_tac": [
+   "năm",
+   "được sáng tác vào",
+   "năm sáng tác",
+   "sáng tác năm",
+   "composed date"
+  ],
+  "ngay_to_chuc": [
+   "date",
+   "ngày",
+   "ngày tổ chức"
+  ],
+  "linh_vuc": [
+   "lĩnh vực hoạt động",
+   "lĩnh vực",
+   "ngành",
+   "industry"
+  ],
+  "don_vi": [
+   "đơn vị",
+   "unit"
+  ],
+  "quan_chung": [
+   "quân chủng",
+   "branch"
+  ],
+  "nam_tai_ngu": [
+   "năm tại ngũ",
+   "năm phục vụ",
+   "years of service",
+   "serviceyears"
+  ],
+  "phuc_vu": [
+   "phục vụ",
+   "allegiance",
+   "thuộc"
+  ],
+  "cuoc_thi": [
+   "cuộc thi",
+   "competitions",
+   "competition"
+  ],
+  "noi_cong_tac": [
+   "tổ chức",
+   "work institutions",
+   "đoàn kịch",
+   "nơi công tác",
+   "employer",
+   "công ty sân khấu",
+   "cơ quan"
+  ],
+  "anh_huong_toi": [
+   "ảnh hưởng tới",
+   "influenced"
+  ],
+  "dang_phai": [
+   "đảng",
+   "đảng phái",
+   "party"
+  ],
+  "nhiem_ky": [
+   "nhiệm kỳ"
+  ]
+ },
+ "bo_qua": [
+  "album này",
+  "album sau",
+  "album trước",
+  "alt",
+  "alt artist",
+  "background",
+  "bgcolor",
+  "bgcolour",
+  "border",
+  "bài hát sau",
+  "bài hát trước",
+  "bìa",
+  "camera",
+  "caption",
+  "channel direct url",
+  "channel display name",
+  "child",
+  "chiều cao",
+  "chronology",
+  "chính",
+  "chú thích hình",
+  "chú thích ảnh",
+  "chữ ký",
+  "cover",
+  "cân nặng",
+  "cỡ chữ ký",
+  "cỡ hình",
+  "data",
+  "decat",
+  "description",
+  "embed",
+  "episode list",
+  "field",
+  "ghi chú hình",
+  "gold button",
+  "gold year",
+  "header",
+  "headercolor",
+  "height",
+  "honorific suffix",
+  "hình",
+  "image",
+  "image alt",
+  "image caption",
+  "image size",
+  "image upright",
+  "imagesize",
+  "img capt",
+  "italic title",
+  "kiểu",
+  "kích thước",
+  "kích thước hình",
+  "kích thước ảnh",
+  "kế nhiệm",
+  "labelstyle",
+  "landscape",
+  "last",
+  "last album",
+  "list episodes",
+  "logo",
+  "logo size",
+  "loại",
+  "loại album",
+  "main",
+  "misc",
+  "module",
+  "màu",
+  "màu mắt",
+  "màu nền",
+  "màu tóc",
+  "name",
+  "next",
+  "next album",
+  "next season",
+  "next title",
+  "next year",
+  "nocat",
+  "noicon",
+  "năm sau",
+  "năm trước",
+  "nền",
+  "open theme",
+  "photo",
+  "phần sau",
+  "phần trước",
+  "picture format",
+  "pre-image",
+  "preceded by",
+  "predecessor",
+  "prev season",
+  "prev title",
+  "prev year",
+  "previous",
+  "sau",
+  "season name",
+  "show name",
+  "signature",
+  "signature size",
+  "silver button",
+  "silver year",
+  "stats update",
+  "subbox",
+  "subheader",
+  "subscribers",
+  "succeeded by",
+  "successor",
+  "số đo",
+  "this album",
+  "thứ tự",
+  "title",
+  "tiền nhiệm",
+  "tiền tố",
+  "trước",
+  "type",
+  "tên",
+  "tên album",
+  "upright",
+  "views",
+  "weight",
+  "định dạng hình",
+  "ảnh"
+ ],
+ "du_phong": {
+  "nam_hoat_dong": [
+   "năm hoạt động điện ảnh",
+   "năm hoạt động sân khấu",
+   "năm hoạt động truyền hình",
+   "năm hoạt động người mẫu"
+  ],
+  "nghe_nghiep": [
+   "vai trò",
+   "vai trò điện ảnh",
+   "vai trò sân khấu"
+  ],
+  "tac_pham_noi_bat": [
+   "tác phẩm sân khấu",
+   "tác phẩm điện ảnh",
+   "vở kịch",
+   "phim",
+   "famous works",
+   "tác phẩm điện ảnh nổi bật"
+  ],
+  "the_loai": [
+   "thể loại sân khấu",
+   "thể loại điện ảnh"
+  ],
+  "thoi_luong": [
+   "thời gian"
+  ]
+ },
+ "bo_so_duoi": [
+  "labels",
+  "hãng đĩa",
+  "hãng",
+  "spouse",
+  "partner",
+  "domestic partner",
+  "vợ",
+  "chồng",
+  "người hôn phối",
+  "children",
+  "con",
+  "genre",
+  "thể loại",
+  "dòng nhạc",
+  "occupation",
+  "nghề nghiệp",
+  "công việc",
+  "instrument",
+  "nhạc cụ",
+  "website",
+  "url",
+  "web",
+  "years active",
+  "năm hoạt động",
+  "alias",
+  "tên khác",
+  "chức vụ",
+  "module",
+  "cha",
+  "mẹ",
+  "parents",
+  "relatives",
+  "người thân",
+  "associated acts",
+  "hợp tác với",
+  "alma mater",
+  "education",
+  "học vấn",
+  "origin",
+  "nationality",
+  "quốc tịch",
+  "nghệ danh",
+  "biệt danh",
+  "producer",
+  "writer",
+  "composer",
+  "lyricist",
+  "artist",
+  "presenter",
+  "host",
+  "judges",
+  "current members",
+  "past members",
+  "founder",
+  "notable works",
+  "known for",
+  "tác phẩm",
+  "ca khúc"
+ ],
+ "chi_cho_loai": {
+  "nghe_si": [
+   "BAI_HAT",
+   "ALBUM",
+   "TIET_MUC"
+  ],
+  "sang_tac": [
+   "BAI_HAT",
+   "ALBUM",
+   "TIET_MUC"
+  ],
+  "san_xuat": [
+   "BAI_HAT",
+   "ALBUM",
+   "TIET_MUC"
+  ],
+  "thu_am": [
+   "BAI_HAT",
+   "ALBUM",
+   "TIET_MUC"
+  ],
+  "album": [
+   "BAI_HAT",
+   "ALBUM",
+   "TIET_MUC"
+  ],
+  "nam_sang_tac": [
+   "BAI_HAT",
+   "ALBUM",
+   "TIET_MUC"
+  ],
+  "mat_b": [
+   "BAI_HAT",
+   "ALBUM",
+   "TIET_MUC"
+  ],
+  "dinh_dang": [
+   "BAI_HAT",
+   "ALBUM",
+   "TIET_MUC"
+  ],
+  "dan_chuong_trinh": [
+   "CUOC_THI",
+   "GIAI_THUONG",
+   "SU_KIEN",
+   "CONG_TY",
+   "NHOM_NHAC"
+  ],
+  "giam_khao": [
+   "CUOC_THI",
+   "GIAI_THUONG",
+   "SU_KIEN",
+   "CONG_TY",
+   "NHOM_NHAC"
+  ],
+  "kenh_phat_song": [
+   "CUOC_THI",
+   "GIAI_THUONG",
+   "SU_KIEN",
+   "CONG_TY",
+   "NHOM_NHAC"
+  ],
+  "phat_song": [
+   "CUOC_THI",
+   "GIAI_THUONG",
+   "SU_KIEN",
+   "CONG_TY",
+   "NHOM_NHAC"
+  ],
+  "phat_song_cuoi": [
+   "CUOC_THI",
+   "GIAI_THUONG",
+   "SU_KIEN",
+   "CONG_TY",
+   "NHOM_NHAC"
+  ],
+  "quan_quan": [
+   "CUOC_THI",
+   "GIAI_THUONG",
+   "SU_KIEN",
+   "CONG_TY",
+   "NHOM_NHAC"
+  ],
+  "a_quan": [
+   "CUOC_THI",
+   "GIAI_THUONG",
+   "SU_KIEN",
+   "CONG_TY",
+   "NHOM_NHAC"
+  ],
+  "dia_diem": [
+   "CUOC_THI",
+   "GIAI_THUONG",
+   "SU_KIEN",
+   "CONG_TY",
+   "NHOM_NHAC"
+  ],
+  "ngay_to_chuc": [
+   "CUOC_THI",
+   "GIAI_THUONG",
+   "SU_KIEN",
+   "CONG_TY",
+   "NHOM_NHAC"
+  ],
+  "so_tap": [
+   "CUOC_THI",
+   "GIAI_THUONG",
+   "SU_KIEN",
+   "CONG_TY",
+   "NHOM_NHAC"
+  ],
+  "so_mua": [
+   "CUOC_THI",
+   "GIAI_THUONG",
+   "SU_KIEN",
+   "CONG_TY",
+   "NHOM_NHAC"
+  ]
+ }
+}

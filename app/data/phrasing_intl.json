@@ -1,0 +1,53 @@
+{
+ "ghi_chu": "Lớp phủ intl của vector_client.PHRASING (APP_DOMAIN=intl): khoá có ở đây thay khoá cùng tên của bảng VN. Sinh bằng scripts/sinh_du_lieu_intl.py; chỉ giữ loại cạnh có trên đồ thị.",
+ "phrasing": {
+  "TRUC_THUOC": [
+   "X ký với hãng đĩa nào",
+   "label của X là gì",
+   "hãng đĩa của X là gì",
+   "hãng X có những nghệ sĩ nào",
+   "X đầu quân cho hãng đĩa nào"
+  ],
+  "THUOC_DONG_NHAC": [
+   "X chơi thể loại gì",
+   "genre của X là gì",
+   "X thuộc dòng nhạc nào",
+   "những ai chơi nhạc X",
+   "phong cách âm nhạc của X là gì"
+  ],
+  "SAN_XUAT_CHO": [
+   "ai sản xuất cho X",
+   "X sản xuất cho ai",
+   "producer của X là ai",
+   "ai produce cho X",
+   "X là producer của những ai"
+  ],
+  "HOP_TAC": [
+   "X hợp tác với ai",
+   "X từng collab với ai",
+   "X và Y có hợp tác không",
+   "X feat với ai"
+  ],
+  "TRUYEN_CAM_HUNG": [
+   "X chịu ảnh hưởng từ ai",
+   "X ảnh hưởng đến những ai",
+   "idol của X là ai",
+   "X là fan của ai"
+  ],
+  "TACH_NHOM_SOLO": [
+   "X rời nhóm nào để đi solo",
+   "ai đã rời X để hát solo",
+   "X debut solo năm nào"
+  ],
+  "LAP_HANG": [
+   "X thành lập hãng đĩa nào",
+   "ai sáng lập hãng X",
+   "X có hãng đĩa riêng không"
+  ],
+  "TRANH_CHAP_HANG": [
+   "X kiện hãng đĩa nào",
+   "X tranh chấp với hãng nào",
+   "hãng X bị ai kiện"
+  ]
+ }
+}

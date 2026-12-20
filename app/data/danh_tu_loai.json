@@ -1,0 +1,117 @@
+{
+  "ghi_chu": "Từ điển danh từ chỉ loại nút (và từ đồng nghĩa). Mọi chỗ ánh xạ danh từ -> loại (bảng từ hỏi wh_words, TYPE_NOUN / RE_TYPE_PREV / ORDER_NOUN / asked_work_type trong question_frame, COUNT_NOUN trong frame_check, DAI_LUONG trong relation_catalog, danh_tu của role_frame) đọc từ file này qua app/nlu/type_nouns.py. Thêm từ đồng nghĩa ở đây, không sửa trong code.",
+  "loai": {
+    "BAI_HAT": [
+      "bài hát",
+      "bài nhạc",
+      "ca khúc",
+      "nhạc phẩm",
+      "tác phẩm",
+      "bản nhạc",
+      "bài"
+    ],
+    "ALBUM": [
+      "album",
+      "đĩa nhạc",
+      "đĩa"
+    ],
+    "NHOM_NHAC": [
+      "nhóm nhạc",
+      "ban nhạc",
+      "nhóm",
+      "band",
+      "boyband",
+      "boy band",
+      "girlgroup",
+      "girl group"
+    ],
+    "GIAI_THUONG": [
+      "giải thưởng",
+      "giải"
+    ],
+    "CUOC_THI": [
+      "cuộc thi",
+      "chương trình",
+      "gameshow"
+    ],
+    "CONG_TY": [
+      "công ty",
+      "hãng đĩa",
+      "hãng",
+      "trung tâm",
+      "hãng thu âm",
+      "hãng ghi âm",
+      "công ty thu âm",
+      "công ty ghi âm",
+      "công ty đĩa hát",
+      "nhãn đĩa",
+      "label"
+    ],
+    "DONG_NHAC": [
+      "dòng nhạc",
+      "thể loại",
+      "thể loại nhạc",
+      "thể loại âm nhạc",
+      "phong cách âm nhạc",
+      "phong cách nhạc",
+      "dòng nhạc chính",
+      "genre"
+    ],
+    "TIET_MUC": [
+      "tiết mục"
+    ],
+    "NGUOI": [
+      "ca sĩ",
+      "nhạc sĩ",
+      "nghệ sĩ",
+      "rapper",
+      "nhà sản xuất",
+      "producer",
+      "nhạc công",
+      "nghệ sĩ solo"
+    ]
+  },
+  "loai_intl": {
+    "ghi_chu": "Danh từ chỉ loại riêng cho đồ thị quốc tế (APP_DOMAIN=intl): \"them\" cộng vào \"loai\", \"bo\" bỏ khỏi \"loai\". Lĩnh vực vn đọc nguyên \"loai\". Sinh bằng scripts/add_intl_phrasings.py.",
+    "them": {
+      "NGUOI": [
+        "DJ",
+        "disc jockey",
+        "nhà soạn nhạc",
+        "nhạc sĩ sáng tác",
+        "ca sĩ kiêm sáng tác",
+        "songwriter",
+        "singer",
+        "nghệ sĩ guitar",
+        "tay guitar",
+        "tay bass",
+        "tay trống",
+        "frontman",
+        "giọng ca chính",
+        "beatmaker"
+      ],
+      "NHOM_NHAC": [
+        "bộ đôi",
+        "duo",
+        "bộ ba",
+        "trio",
+        "ban nhạc rock",
+        "nhóm nhạc rock",
+        "band",
+        "boy band",
+        "girl group"
+      ],
+      "CONG_TY": [
+        "record label",
+        "nhãn thu âm",
+        "hãng đĩa thu âm",
+        "imprint"
+      ]
+    },
+    "bo": {
+      "CONG_TY": [
+        "trung tâm"
+      ]
+    }
+  }
+}

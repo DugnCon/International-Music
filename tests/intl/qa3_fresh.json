@@ -1,0 +1,413 @@
+[
+ {
+  "id": "qa3_rel_anh_huong_xuoi",
+  "lop": "rel_anh_huong_xuoi",
+  "hoi": [
+   "Florence Welch chịu ảnh hưởng từ những ai?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Florence Welch chịu ảnh hưởng từ 12 nghệ sĩ:\n   • Alanis Morissette\n   • Kate Bush\n   • Lou Reed\n   • Patti Smith\n   • Dolores O'Riordan\n   • Courtney Love\n   • Otis Redding\n   • John Cale\n   • Stevie Nicks\n   • Shirley Manson\n   • David Byrne\n   • Grace Slick"
+  ]
+ },
+ {
+  "id": "qa3_rel_anh_huong_nguoc",
+  "lop": "rel_anh_huong_nguoc",
+  "hoi": [
+   "Những nghệ sĩ nào lấy Otis Redding làm nguồn cảm hứng?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "12 nghệ sĩ chịu ảnh hưởng từ Otis Redding:\n   • Led Zeppelin\n   • The Rolling Stones\n   • Britney Spears\n   • George Harrison\n   • Peter Gabriel\n   • Slade\n   • Bee Gees\n   • Janis Joplin\n   • Florence Welch\n   • Michael Bolton\n   • Lionel Richie\n   • Zucchero Fornaciari"
+  ]
+ },
+ {
+  "id": "qa3_rel_san_xuat_xuoi",
+  "lop": "rel_san_xuat_xuoi",
+  "hoi": [
+   "Zedd đã sản xuất cho những ai?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Zedd sản xuất cho 8 nghệ sĩ:\n   • Lady Gaga – Aura, G.U.Y\n   • Ariana Grande – My Everything\n   • Twice (chưa ghi tác phẩm cụ thể)\n   • Justin Bieber (chưa ghi tác phẩm cụ thể)\n   • Katy Perry – Never Really Over, Smile\n   • Blackpink (chưa ghi tác phẩm cụ thể)\n   • Matthew Koma – Find You\n   • Oli Sykes (chưa ghi tác phẩm cụ thể)"
+  ]
+ },
+ {
+  "id": "qa3_rel_san_xuat_nguoc",
+  "lop": "rel_san_xuat_nguoc",
+  "hoi": [
+   "Ai là nhà sản xuất cho Bebe Rexha?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "1 nhà sản xuất sản xuất cho Bebe Rexha:\n   • David Guetta – Bebe"
+  ]
+ },
+ {
+  "id": "qa3_rel_thanh_vien",
+  "lop": "rel_thanh_vien",
+  "hoi": [
+   "Thành viên của Rammstein gồm những ai?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "6 nghệ sĩ là thành viên của Rammstein:\n   • Till Lindemann (đang là thành viên)\n   • Richard Kruspe (đang là thành viên)\n   • Paul Landers (đang là thành viên)\n   • Christian Lorenz (đang là thành viên)\n   • Oliver Riedel (đang là thành viên)\n   • Christoph Schneider (đang là thành viên)"
+  ]
+ },
+ {
+  "id": "qa3_rel_solo",
+  "lop": "rel_solo",
+  "hoi": [
+   "Geri Halliwell rời nhóm nào để hát solo?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Geri Halliwell đi solo sau khi rời 1 nhóm nhạc:\n   • Spice Girls (1999)"
+  ]
+ },
+ {
+  "id": "qa3_rel_lap_hang_nguoc",
+  "lop": "rel_lap_hang_nguoc",
+  "hoi": [
+   "Ai đã thành lập hãng Cactus Jack Records?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "1 nghệ sĩ thành lập Cactus Jack Records:\n   • Travis Scott (2017)"
+  ]
+ },
+ {
+  "id": "qa3_rel_tranh_chap",
+  "lop": "rel_tranh_chap",
+  "hoi": [
+   "Isaac Hayes từng có tranh chấp với hãng đĩa nào?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Isaac Hayes tranh chấp với 1 hãng đĩa:\n   • Stax Records (1974)"
+  ]
+ },
+ {
+  "id": "qa3_rel_viet_cho",
+  "lop": "rel_viet_cho",
+  "hoi": [
+   "Jacques Brel viết bài cho những ca sĩ nào?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Jacques Brel viết bài cho 7 ca sĩ:\n   • Etta James – Young people, old voices (2002-2003), Young people, old voices (2006-2007)\n   • Peggy Lee – Young people, old voices (2002-2003), Young people, old voices (2006-2007)\n   • Dalida – Young people, old voices (2002-2003), Young people, old voices (2006-2007)\n   • Dean Martin – Young people, old voices (2002-2003), Young people, old voices (2006-2007)\n   • Judy Garland – Young people, old voices (2002-2003), Young people, old voices (2006-2007)\n   • Patti Page – Young people, old voices (2002-2003), Young people, old voices (2006-2007)\n   • Andy Williams – Seasons in the Sun"
+  ]
+ },
+ {
+  "id": "qa3_rel_gia_dinh",
+  "lop": "rel_gia_dinh",
+  "hoi": [
+   "Nancy Sinatra có quan hệ gì với Frank Sinatra?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Nancy Sinatra là con của Frank Sinatra.\n\nNgoài ra, hai người còn có liên hệ khác:\n   • cùng thuộc dòng nhạc pop truyền thống\n   • cùng ký hợp đồng với RCA Victor"
+  ]
+ },
+ {
+  "id": "qa3_rel_the_loai",
+  "lop": "rel_the_loai",
+  "hoi": [
+   "Dream Theater chơi thể loại nhạc nào?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Dream Theater thuộc 2 dòng nhạc:\n   • progressive metal\n   • progressive rock"
+  ]
+ },
+ {
+  "id": "qa3_rel_hang_dia",
+  "lop": "rel_hang_dia",
+  "hoi": [
+   "Katy Perry ký hợp đồng với những hãng đĩa nào?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Katy Perry ký hợp đồng với 5 hãng đĩa:\n   • Island Records\n   • The Island Def Jam Music Group\n   • Pamplin Music\n   • Capitol Records\n   • Columbia Records"
+  ]
+ },
+ {
+  "id": "qa3_yesno_dung",
+  "lop": "yesno_dung",
+  "hoi": [
+   "Calvin Harris có sản xuất cho Rihanna không?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Có, Calvin Harris sản xuất cho Rihanna. Nguồn chỉ ghi Calvin Harris sản xuất cho Rihanna, chưa ghi tác phẩm cụ thể.\n\nNgoài ra, hai người còn có liên hệ khác:\n   • cùng ký hợp đồng với Roc Nation\n   • cùng thuộc dòng nhạc dance điện tử"
+  ]
+ },
+ {
+  "id": "qa3_yesno_sai",
+  "lop": "yesno_sai",
+  "hoi": [
+   "Ciara có chịu ảnh hưởng từ Metallica không?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Chưa. Mình chưa thấy ghi nhận Ciara chịu ảnh hưởng từ Metallica. Hai người có liên hệ qua những nghệ sĩ khác:\n   • Qua Lil Jon và Rick Rubin: Lil Jon sản xuất cho Ciara (bài Goodies), Rick Rubin sản xuất cho Lil Jon (bài Crunk Juice), Rick Rubin sản xuất cho Metallica (bài All Nightmare Long)\n   • Qua Justin Timberlake và Rick Rubin: Justin Timberlake sản xuất cho Ciara (bài Fantasy Ride), Rick Rubin sản xuất cho Justin Timberlake (bài FutureSex/LoveSounds), Rick Rubin sản xuất cho Metallica (bài All Nightmare Long)"
+  ]
+ },
+ {
+  "id": "qa3_yesno_nguoc_chieu",
+  "lop": "yesno_nguoc_chieu",
+  "hoi": [
+   "Otis Redding có chịu ảnh hưởng từ Florence Welch không?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Không, Otis Redding không chịu ảnh hưởng từ Florence Welch; Florence Welch chịu ảnh hưởng từ Otis Redding."
+  ]
+ },
+ {
+  "id": "qa3_nam_tap",
+  "lop": "nam_tap",
+  "hoi": [
+   "Những nghệ sĩ nào tách nhóm đi solo trước năm 1970?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Có 13 nghệ sĩ khớp (trước năm 1970):\n   • Neil Young: Buffalo Springfield (1968)\n   • Van Morrison: Them (1966)\n   • Robin Gibb: Bee Gees (1969)\n   • John Cale: The Velvet Underground (1968)\n   • Janis Joplin: Big Brother and the Holding Company (1968)\n   • Jack Bruce: Cream (1968)\n   • Noel Redding: The Jimi Hendrix Experience (1969)\n   • Syd Barrett: Pink Floyd (1968)\n   • David Crosby: The Byrds (1967)\n   • Cass Elliot: The Mamas & the Papas (1968)\n   • Alan Price: The Animals (1965)\n   • Chris Hillman: The Byrds (1968)\n   • Gram Parsons: The Byrds (1968)"
+  ]
+ },
+ {
+  "id": "qa3_nam_tap2",
+  "lop": "nam_tap2",
+  "hoi": [
+   "Hãng đĩa nào được thành lập sau năm 2020?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Có 6 công ty khớp (sau năm 2020):\n   • YZY: Kanye West (2022)\n   • Odd Atelier: Jennie (2023)\n   • LLOUD: Lisa (2024)\n   • Blissoo: Jisoo (2024)\n   • Love Records: Sean Combs (2021)\n   • SN LEGACY SDN. BHD.: Siti Nurhaliza (2025)"
+  ]
+ },
+ {
+  "id": "qa3_nam_the",
+  "lop": "nam_the",
+  "hoi": [
+   "Ai gia nhập Fleetwood Mac từ năm 1974 trở đi?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "3 nghệ sĩ là thành viên của Fleetwood Mac (từ năm 1974):\n   • Mike Campbell (2018) (đã rời nhóm)\n   • Lindsey Buckingham (1974) (đã rời nhóm)\n   • Bob Welch (1974) (đã rời nhóm)"
+  ]
+ },
+ {
+  "id": "qa3_dem",
+  "lop": "dem",
+  "hoi": [
+   "Spice Girls có bao nhiêu thành viên?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Tổng cộng 5 nhóm nhạc / thành viên của Spice Girls: có thành viên 5 người; có thành viên tách ra hát solo là 2 người."
+  ]
+ },
+ {
+  "id": "qa3_dem2",
+  "lop": "dem2",
+  "hoi": [
+   "Akon đã sản xuất cho bao nhiêu nghệ sĩ?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Tổng cộng 12 sản xuất của Akon:\n   • sản xuất cho 8 người\n   • được sản xuất bởi 5 người"
+  ]
+ },
+ {
+  "id": "qa3_nhieu_nhat",
+  "lop": "nhieu_nhat",
+  "hoi": [
+   "Hãng đĩa nào bị nhiều nghệ sĩ kiện nhất?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Theo số nghệ sĩ từng tranh chấp, nhiều nhất là EMI (9).\nTiếp theo: Universal Music Group (9); Sony Music (7); SM Entertainment (6); Geffen Records (6); Warner Bros. Records (3); Sony Music (3); Capitol Records (2)."
+  ]
+ },
+ {
+  "id": "qa3_nhieu_nhat2",
+  "lop": "nhieu_nhat2",
+  "hoi": [
+   "Ai thành lập nhiều hãng đĩa nhất?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Theo số hãng đĩa đã lập, nhiều nhất là Madonna (0).\nTiếp theo:\n   • Beyoncé (0)\n   • Kanye West (0)\n   • David Bowie (0)\n   • Michael Jackson (0)\n   • Timbaland (0)\n   • Richard Rodgers (0)\n   • Ryan Tedder (0)"
+  ]
+ },
+ {
+  "id": "qa3_diem_chung",
+  "lop": "diem_chung",
+  "hoi": [
+   "Ciara và Brandy Norwood có điểm gì chung?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Điểm chung của Ciara và Brandy Norwood:\n   • cùng chịu ảnh hưởng từ Sade\n   • cùng truyền cảm hứng cho Normani\n   • cùng truyền cảm hứng cho Keke Palmer\n   • cùng chịu ảnh hưởng từ Aaliyah\n   • cùng được sản xuất bởi The-Dream\n\nHai người cũng có liên hệ qua những nghệ sĩ khác:\n   • Qua Sade: Cả Ciara và Brandy Norwood đều chịu ảnh hưởng từ Sade\n   • Qua Normani: Normani chịu ảnh hưởng từ cả Ciara và Brandy Norwood"
+  ]
+ },
+ {
+  "id": "qa3_chung_vai",
+  "lop": "chung_vai",
+  "hoi": [
+   "Ciara và Brandy Norwood có chung nhà sản xuất nào không?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Có, Ciara và Brandy Norwood cùng được sản xuất bởi The-Dream."
+  ]
+ },
+ {
+  "id": "qa3_ngoai_pham_vi_vn",
+  "lop": "ngoai_pham_vi_vn",
+  "hoi": [
+   "Hà Anh Tuấn chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "(Hà Anh Tuấn) có vẻ là nghệ sĩ Việt Nam, nằm ngoài phạm vi tra cứu của mình (chỉ gồm nhạc sĩ, ca sĩ, nhóm nhạc quốc tế). Mình có thể kể về nhạc sĩ, ca sĩ, nhóm nhạc quốc tế: ai viết bài / sản xuất cho ai, ai chịu ảnh hưởng của ai, thành viên nhóm, ai tách nhóm hát solo, hãng đĩa, ai lập hãng, tranh chấp với hãng đĩa, người thân, thể loại, tiểu sử."
+  ]
+ },
+ {
+  "id": "qa3_ngoai_pham_vi",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Cristiano Ronaldo ghi bao nhiêu bàn thắng?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Mình là trợ lý tra cứu âm nhạc quốc tế nên chưa trả lời được câu này. Mình có thể kể về nhạc sĩ, ca sĩ, nhóm nhạc quốc tế: ai viết bài / sản xuất cho ai, ai chịu ảnh hưởng của ai, thành viên nhóm, ai tách nhóm hát solo, hãng đĩa, ai lập hãng, tranh chấp với hãng đĩa, người thân, thể loại, tiểu sử."
+  ]
+ },
+ {
+  "id": "qa3_khong_dau",
+  "lop": "khong_dau",
+  "hoi": [
+   "zedd san xuat cho nhung ai?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Zedd sản xuất cho 8 nghệ sĩ:\n   • Lady Gaga – Aura, G.U.Y\n   • Ariana Grande – My Everything\n   • Twice (chưa ghi tác phẩm cụ thể)\n   • Justin Bieber (chưa ghi tác phẩm cụ thể)\n   • Katy Perry – Never Really Over, Smile\n   • Blackpink (chưa ghi tác phẩm cụ thể)\n   • Matthew Koma – Find You\n   • Oli Sykes (chưa ghi tác phẩm cụ thể)"
+  ]
+ },
+ {
+  "id": "qa3_ten_sai",
+  "lop": "ten_sai",
+  "hoi": [
+   "Rammstien có những thành viên nào?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "6 nghệ sĩ là thành viên của Rammstein:\n   • Till Lindemann (đang là thành viên)\n   • Richard Kruspe (đang là thành viên)\n   • Paul Landers (đang là thành viên)\n   • Christian Lorenz (đang là thành viên)\n   • Oliver Riedel (đang là thành viên)\n   • Christoph Schneider (đang là thành viên)"
+  ]
+ },
+ {
+  "id": "qa3_dai_tu_tiep",
+  "lop": "dai_tu_tiep",
+  "hoi": [
+   "Toni Braxton từng kiện hãng đĩa nào?",
+   "Còn Donna Summer thì sao?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Toni Braxton tranh chấp với 2 hãng đĩa:\n   • Arista Records (1998)\n   • LaFace Records (1998)",
+   "Donna Summer tranh chấp với 1 hãng đĩa:\n   • Casablanca Records (1980)"
+  ]
+ },
+ {
+  "id": "qa3_ai_khac",
+  "lop": "ai_khac",
+  "hoi": [
+   "Những ai chịu ảnh hưởng từ Aaliyah?",
+   "Ngoài Ciara ra còn ai khác nữa không?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "12 nghệ sĩ chịu ảnh hưởng từ Aaliyah:\n   • Rihanna\n   • Brandy Norwood\n   • Maroon 5\n   • Ciara\n   • Drake\n   • Doja Cat\n   • Arctic Monkeys\n   • Keke Palmer\n   • CL\n   • Normani\n   • Tyla\n   • Keri Hilson",
+   "Ngoài Rihanna, Brandy Norwood, Maroon 5 …, 6 nghệ sĩ chịu ảnh hưởng từ Ciara:\n   • Taylor Swift\n   • Girls' Generation\n   • Dua Lipa\n   • Grimes\n   • Tate McRae\n   • Jackson Wang"
+  ]
+ },
+ {
+  "id": "qa3_mang",
+  "lop": "mang",
+  "hoi": [
+   "Fleetwood Mac có phải là cầu nối trong mạng không?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Có. Vai trò của Fleetwood Mac trong mạng: nút kết nối – cầu nối giữa các cộng đồng.\n   • Mức ảnh hưởng: hạng 167/1796\n   • Độ trung tâm: hạng 147/1796\n   • Vai trò cầu nối (betweenness): hạng 135/1796\n   • Quan hệ trực tiếp với 22 người / nhóm\n   • Thuộc cộng đồng #4 (nhạc rock – mạng sáng tác, ban nhạc & thành viên), hạng 18 trong cộng đồng\n   • Có quan hệ với người thuộc 6 cộng đồng (hệ số tham gia 0.785)"
+  ]
+ },
+ {
+  "id": "qa3_quoc_tich",
+  "lop": "quoc_tich",
+  "hoi": [
+   "Những ban nhạc người Mỹ nào chịu ảnh hưởng từ Thin Lizzy?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Mình chưa thấy ghi nhận nhóm nhạc nào chịu ảnh hưởng từ Thin Lizzy."
+  ]
+ },
+ {
+  "id": "qa3_probe_su_kien",
+  "lop": "probe_su_kien",
+  "hoi": [
+   "Ai biểu diễn ở sự kiện Live Aid?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Mình là trợ lý tra cứu âm nhạc quốc tế nên chưa trả lời được câu này. Mình có thể kể về nhạc sĩ, ca sĩ, nhóm nhạc quốc tế: ai viết bài / sản xuất cho ai, ai chịu ảnh hưởng của ai, thành viên nhóm, ai tách nhóm hát solo, hãng đĩa, ai lập hãng, tranh chấp với hãng đĩa, người thân, thể loại, tiểu sử."
+  ]
+ },
+ {
+  "id": "qa3_probe_khong_phai",
+  "lop": "probe_khong_phai",
+  "hoi": [
+   "Steven Tyler không phải là thành viên Aerosmith à?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Có, Steven Tyler đi solo sau khi rời Aerosmith; Steven Tyler là thành viên của Aerosmith.\nChi tiết (Steven Tyler đi solo sau khi rời Aerosmith):\n   • đã rời nhóm, đang là thành viên\n   • năm 2009\n\nNgoài ra, hai người còn có liên hệ khác:\n   • cùng ký hợp đồng với Columbia Records"
+  ]
+ },
+ {
+  "id": "qa3_probe_giai_viet",
+  "lop": "probe_giai_viet",
+  "hoi": [
+   "Giải Grammy năm 2010 trao cho ai?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "(Giải Grammy) có vẻ là nghệ sĩ Việt Nam, nằm ngoài phạm vi tra cứu của mình (chỉ gồm nhạc sĩ, ca sĩ, nhóm nhạc quốc tế). Mình có thể kể về nhạc sĩ, ca sĩ, nhóm nhạc quốc tế: ai viết bài / sản xuất cho ai, ai chịu ảnh hưởng của ai, thành viên nhóm, ai tách nhóm hát solo, hãng đĩa, ai lập hãng, tranh chấp với hãng đĩa, người thân, thể loại, tiểu sử."
+  ]
+ },
+ {
+  "id": "qa3_probe_cung_dau",
+  "lop": "probe_cung_dau",
+  "hoi": [
+   "Ciara cùng Brandy Norwood có chung nhà sản xuất nào không?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Chưa. Mình chưa thấy ghi nhận Ciara sản xuất Brandy Norwood. Hai người có liên hệ qua những nghệ sĩ khác:\n   • Qua Sade: Cả Ciara và Brandy Norwood đều chịu ảnh hưởng từ Sade\n   • Qua Normani: Normani chịu ảnh hưởng từ cả Ciara và Brandy Norwood\n\nHai người còn có điểm chung:\n   • cùng chịu ảnh hưởng từ Sade\n   • cùng truyền cảm hứng cho Normani"
+  ]
+ },
+ {
+  "id": "qa3_probe_khoang_nam",
+  "lop": "probe_khoang_nam",
+  "hoi": [
+   "Những nghệ sĩ nào tách nhóm đi solo từ năm 1975 đến năm 1977?"
+  ],
+  "kiem": {},
+  "tra_loi_truoc": [
+   "Có 169 nghệ sĩ khớp (từ năm 1975), 30 mục nổi bật nhất:\n   • Beyoncé: Destiny's Child (2006)\n   • Justin Timberlake: NSYNC (2002)\n   • Paul McCartney: Paul McCartney and Wings (1981)\n   • Peter Gabriel: Genesis (1975)\n   • Dr. Dre: N.W.A (1991)\n   • Phil Collins: Genesis (1996)\n   • Robbie Williams: Take That (2011)\n   • Jimmy Page: Led Zeppelin (1980)\n   • Camila Cabello: Fifth Harmony (2016)\n   • Sting: The Police (1986)\n   • Kelly Rowland: Destiny's Child (2006)\n   • Dolores O'Riordan: The Cranberries (2003)\n   • John Frusciante: Red Hot Chili Peppers (2009)\n   • Courtney Love: Hole (2002)\n   • Joe Walsh: Eagles (1980)\n   • Richie Sambora: Bon Jovi (2013)\n   • Pete Townshend: The Who (1983)\n   • Rod Stewart: Faces (1975)\n   • Robert Plant: Led Zeppelin (1980)\n   • Harry Styles: One Direction (2016)\n   • Ozzy Osbourne: Black Sabbath (1977)\n   • Wyclef Jean: Fugees (1997)\n   • Enya: Clannad (1982)\n   • Mark Knopfler: Dire Straits (1995)\n   • Steve Lukather: Toto (2008)\n   • Annie Lennox: Eurythmics (1990)\n   • Goo Hara: Kara (2016)\n   • Geezer Butler: Black Sabbath (1984)\n   • Anni-Frid Lyngstad: ABBA (1982)\n   • Boy George: Culture Club (1986)"
+  ]
+ }
+]

@@ -1,0 +1,652 @@
+{
+ "phien_ban": "v33c",
+ "trung_tam": {
+  "so_nguoi": 1470,
+  "top": [
+   {
+    "id": "vi:440435",
+    "ten": "Minh Tuyết",
+    "tb_buoc": 2.75
+   },
+   {
+    "id": "vi:3465",
+    "ten": "Trịnh Công Sơn",
+    "tb_buoc": 2.75
+   },
+   {
+    "id": "vi:14960529",
+    "ten": "Bùi Công Nam",
+    "tb_buoc": 2.75
+   },
+   {
+    "id": "vi:66390",
+    "ten": "Nguyễn Hồng Nhung",
+    "tb_buoc": 2.76
+   },
+   {
+    "id": "vi:51765",
+    "ten": "Mỹ Linh",
+    "tb_buoc": 2.76
+   },
+   {
+    "id": "vi:420871",
+    "ten": "Nguyễn Văn Chung",
+    "tb_buoc": 2.78
+   }
+  ],
+  "phan_bo": {
+   "0": 1,
+   "1": 61,
+   "2": 559,
+   "3": 585,
+   "4": 226,
+   "5": 27,
+   "6": 11
+  },
+  "trong_3": 82.0,
+  "trong_4": 97.4
+ },
+ "thay_tro": {
+  "cay": [
+   {
+    "id": "vi:35905",
+    "ten": "Đàm Vĩnh Hưng",
+    "hoc_tro": 45,
+    "hau_due": 60
+   },
+   {
+    "id": "vi:36294",
+    "ten": "Hồng Nhung",
+    "hoc_tro": 18,
+    "hau_due": 33
+   },
+   {
+    "id": "vi:2176255",
+    "ten": "Hồ Hoài Anh",
+    "hoc_tro": 29,
+    "hau_due": 29
+   },
+   {
+    "id": "vi:368792",
+    "ten": "Thu Minh",
+    "hoc_tro": 25,
+    "hau_due": 25
+   },
+   {
+    "id": "vi:408027",
+    "ten": "Tuấn Hưng",
+    "hoc_tro": 25,
+    "hau_due": 25
+   },
+   {
+    "id": "vi:572545",
+    "ten": "Noo Phước Thịnh",
+    "hoc_tro": 24,
+    "hau_due": 24
+   }
+  ],
+  "dong_dai_nhat": [
+   {
+    "id": "vi:35905",
+    "ten": "Đàm Vĩnh Hưng"
+   },
+   {
+    "id": "vi:3195325",
+    "ten": "Vũ Cát Tường"
+   },
+   {
+    "id": "stub:NGUOI:đào nguyên thụy bình",
+    "ten": "Đào Nguyên Thụy Bình"
+   }
+  ],
+  "ba_doi": [
+   [
+    {
+     "id": "vi:35905",
+     "ten": "Đàm Vĩnh Hưng"
+    },
+    {
+     "id": "vi:3195325",
+     "ten": "Vũ Cát Tường"
+    },
+    {
+     "id": "stub:NGUOI:đào nguyên thụy bình",
+     "ten": "Đào Nguyên Thụy Bình"
+    }
+   ],
+   [
+    {
+     "id": "vi:35905",
+     "ten": "Đàm Vĩnh Hưng"
+    },
+    {
+     "id": "vi:3195325",
+     "ten": "Vũ Cát Tường"
+    },
+    {
+     "id": "stub:NGUOI:milana zavolokina",
+     "ten": "Milana Zavolokina"
+    }
+   ],
+   [
+    {
+     "id": "vi:35905",
+     "ten": "Đàm Vĩnh Hưng"
+    },
+    {
+     "id": "vi:3195325",
+     "ten": "Vũ Cát Tường"
+    },
+    {
+     "id": "stub:NGUOI:hồ thảo nguyên",
+     "ten": "Hồ Thảo Nguyên"
+    }
+   ],
+   [
+    {
+     "id": "vi:35905",
+     "ten": "Đàm Vĩnh Hưng"
+    },
+    {
+     "id": "vi:3195325",
+     "ten": "Vũ Cát Tường"
+    },
+    {
+     "id": "stub:NGUOI:chiara falcone",
+     "ten": "Chiara Falcone"
+    }
+   ],
+   [
+    {
+     "id": "vi:35905",
+     "ten": "Đàm Vĩnh Hưng"
+    },
+    {
+     "id": "vi:3195325",
+     "ten": "Vũ Cát Tường"
+    },
+    {
+     "id": "stub:NGUOI:vũ hoàng minh",
+     "ten": "Vũ Hoàng Minh"
+    }
+   ],
+   [
+    {
+     "id": "vi:35905",
+     "ten": "Đàm Vĩnh Hưng"
+    },
+    {
+     "id": "vi:3195325",
+     "ten": "Vũ Cát Tường"
+    },
+    {
+     "id": "stub:NGUOI:nguyễn hoàng vân trang",
+     "ten": "Nguyễn Hoàng Vân Trang"
+    }
+   ],
+   [
+    {
+     "id": "vi:35905",
+     "ten": "Đàm Vĩnh Hưng"
+    },
+    {
+     "id": "vi:3195325",
+     "ten": "Vũ Cát Tường"
+    },
+    {
+     "id": "stub:NGUOI:phạm nguyễn khánh linh",
+     "ten": "Phạm Nguyễn Khánh Linh"
+    }
+   ],
+   [
+    {
+     "id": "vi:35905",
+     "ten": "Đàm Vĩnh Hưng"
+    },
+    {
+     "id": "vi:3195325",
+     "ten": "Vũ Cát Tường"
+    },
+    {
+     "id": "stub:NGUOI:nguyễn thị thúy phượng",
+     "ten": "Nguyễn Thị Thúy Phượng"
+    }
+   ]
+  ]
+ },
+ "gia_dinh": [
+  [
+   {
+    "id": "vi:3495",
+    "ten": "Phạm Duy"
+   },
+   {
+    "id": "vi:288016",
+    "ten": "Ý Lan"
+   },
+   {
+    "id": "vi:31455",
+    "ten": "Tuấn Ngọc"
+   },
+   {
+    "id": "vi:25629",
+    "ten": "Phạm Đình Chương"
+   },
+   {
+    "id": "vi:14120642",
+    "ten": "Lưu Bích"
+   },
+   {
+    "id": "vi:42302",
+    "ten": "Duy Quang"
+   },
+   {
+    "id": "vi:25642",
+    "ten": "Thái Thanh"
+   },
+   {
+    "id": "vi:787889",
+    "ten": "Thái Hiền"
+   },
+   {
+    "id": "vi:2447633",
+    "ten": "Thái Thảo"
+   },
+   {
+    "id": "vi:40371",
+    "ten": "Mai Hương"
+   },
+   {
+    "id": "vi:92899",
+    "ten": "Thái Hằng"
+   },
+   {
+    "id": "vi:19695119",
+    "ten": "Bích Chiêu"
+   }
+  ],
+  [
+   {
+    "id": "vi:55254",
+    "ten": "Trần Tiến"
+   },
+   {
+    "id": "vi:57252",
+    "ten": "Trần Thu Hà"
+   },
+   {
+    "id": "vi:150379",
+    "ten": "Trần Hiếu"
+   }
+  ],
+  [
+   {
+    "id": "vi:440435",
+    "ten": "Minh Tuyết"
+   },
+   {
+    "id": "vi:316721",
+    "ten": "Cẩm Ly"
+   },
+   {
+    "id": "vi:19652068",
+    "ten": "Hà Phương"
+   }
+  ],
+  [
+   {
+    "id": "vi:36294",
+    "ten": "Hồng Nhung"
+   },
+   {
+    "id": "vi:101194",
+    "ten": "Bằng Kiều"
+   }
+  ]
+ ],
+ "cau_noi": [
+  {
+   "id": "vi:35905",
+   "ten": "Đàm Vĩnh Hưng",
+   "roi": 32,
+   "vi_du_roi": [
+    "Lê Phạm Xuân Nghi",
+    "Đồng Lan",
+    "Phan Ngọc Luân",
+    "Nguyễn Trọng Khương"
+   ]
+  },
+  {
+   "id": "vi:2176255",
+   "ten": "Hồ Hoài Anh",
+   "roi": 22,
+   "vi_du_roi": [
+    "Đinh Tuấn Anh",
+    "Shin Hồng Vịnh",
+    "Hoàng Khả Linh",
+    "Huỳnh Công Luận"
+   ]
+  },
+  {
+   "id": "vi:368792",
+   "ten": "Thu Minh",
+   "roi": 22,
+   "vi_du_roi": [
+    "Đỗ Xuân Sơn",
+    "Dương Trần Nghĩa",
+    "Nguyễn Khánh Phương Linh",
+    "Đặng Thị Thu Thủy"
+   ]
+  },
+  {
+   "id": "vi:572545",
+   "ten": "Noo Phước Thịnh",
+   "roi": 21,
+   "vi_du_roi": [
+    "Nguyễn Hoàng Mai Anh",
+    "Nguyễn Khánh Ngọc",
+    "Lê Băng Giang",
+    "Chu Tuấn Ngọc"
+   ]
+  },
+  {
+   "id": "vi:408027",
+   "ten": "Tuấn Hưng",
+   "roi": 17,
+   "vi_du_roi": [
+    "Lê Thị Hải Yến",
+    "Vũ Bùi Thu Thủy",
+    "Hoàng Mai Hạ Vy",
+    "Trần Đăng Quang"
+   ]
+  },
+  {
+   "id": "vi:54988",
+   "ten": "UnlimiteD",
+   "roi": 15,
+   "vi_du_roi": [
+    "Black Infinity",
+    "Nguyễn Tiến Hưng",
+    "Nguyễn Tiến Mẫn",
+    "La Cẩm Mãn"
+   ]
+  }
+ ],
+ "the_he": [
+  {
+   "gia": {
+    "id": "vi:93892",
+    "ten": "Cao Văn Lầu",
+    "sinh": 1890
+   },
+   "tre": {
+    "id": "vi:982484",
+    "ten": "Tóc Tiên",
+    "sinh": 1989
+   },
+   "cach": 99,
+   "rel": "SANG_TAC",
+   "bai": "Dạ Cổ Hoài Lang"
+  },
+  {
+   "gia": {
+    "id": "vi:397496",
+    "ten": "Hoài Linh",
+    "sinh": 1920
+   },
+   "tre": {
+    "id": "vi:3690857",
+    "ten": "Hồ Văn Cường",
+    "sinh": 2003
+   },
+   "cach": 83,
+   "rel": "SANG_TAC",
+   "bai": "Chuyện Đêm Mưa"
+  },
+  {
+   "gia": {
+    "id": "vi:25543",
+    "ten": "Lê Thương",
+    "sinh": 1914
+   },
+   "tre": {
+    "id": "vi:406351",
+    "ten": "Xuân Mai",
+    "sinh": 1995
+   },
+   "cach": 81,
+   "rel": "SANG_TAC",
+   "bai": "Cô bé gảy đàn"
+  },
+  {
+   "gia": {
+    "id": "vi:38686",
+    "ten": "Nguyễn Văn Tý",
+    "sinh": 1924
+   },
+   "tre": {
+    "id": "vi:14510384",
+    "ten": "Hà Quỳnh Như",
+    "sinh": 2004
+   },
+   "cach": 80,
+   "rel": "SANG_TAC",
+   "bai": "Một khúc tâm tình người Hà Tĩnh"
+  },
+  {
+   "gia": {
+    "id": "vi:3495",
+    "ten": "Phạm Duy",
+    "sinh": 1921
+   },
+   "tre": {
+    "id": "vi:3131033",
+    "ten": "Hoài Lâm",
+    "sinh": 1995
+   },
+   "cach": 74,
+   "rel": "SANG_TAC",
+   "bai": "Anh Yêu Em Vào Cõi Chết"
+  },
+  {
+   "gia": {
+    "id": "vi:38541",
+    "ten": "Văn Giảng",
+    "sinh": 1924
+   },
+   "tre": {
+    "id": "vi:3670045",
+    "ten": "Ngô Trung Quang",
+    "sinh": 1997
+   },
+   "cach": 73,
+   "rel": "SANG_TAC",
+   "bai": "Hoa cài mái tóc"
+  }
+ ],
+ "giai": [
+  {
+   "id": "vi:3708162",
+   "ten": "Erik",
+   "so_chuoi": 17,
+   "vi_du": [
+    "Zing Music Awards",
+    "Vlive Awards",
+    "Keeng Young Awards",
+    "ELLE Style Awards"
+   ]
+  },
+  {
+   "id": "vi:982484",
+   "ten": "Tóc Tiên",
+   "so_chuoi": 12,
+   "vi_du": [
+    "POPS Awards",
+    "ELLE Style Awards Vietnam",
+    "YAN Vpop 20 Awards,",
+    "ELLE Style Awards"
+   ]
+  },
+  {
+   "id": "vi:135742",
+   "ten": "Tùng Dương",
+   "so_chuoi": 10,
+   "vi_du": [
+    "Giọng hát trẻ Hà Nội",
+    "Giải thưởng Âm nhạc Việt Nam",
+    "Giọng hát hay Phát thanh Truyền hình Toàn quốc",
+    "Album vàng"
+   ]
+  },
+  {
+   "id": "vi:14935104",
+   "ten": "Đen Vâu",
+   "so_chuoi": 10,
+   "vi_du": [
+    "Giải thưởng Âm nhạc Việt Nam",
+    "Keeng Young Awards",
+    "Giải Mai Vàng",
+    "Tình nguyện quốc gia"
+   ]
+  },
+  {
+   "id": "vi:19355781",
+   "ten": "Jack",
+   "so_chuoi": 10,
+   "vi_du": [
+    "Zing Music Awards",
+    "Best Of 360 Độ Soi",
+    "Giải thưởng Truyền hình châu Á",
+    "Ngôi sao của năm"
+   ]
+  },
+  {
+   "id": "vi:915634",
+   "ten": "Văn Mai Hương",
+   "so_chuoi": 8,
+   "vi_du": [
+    "Zing Music Awards",
+    "Vietnam Entertaiment Awards",
+    "Giải thưởng Truyền hình châu Á",
+    "MTV Fan Choice"
+   ]
+  }
+ ],
+ "du_doan": [
+  {
+   "moc": 2016,
+   "so_nguoi": 589,
+   "cap_moi_sau_moc": 835,
+   "ngau_nhien_pct": 0.49,
+   "p_at_20": 5.0,
+   "gap_20": 10.2,
+   "p_at_100": 4.0,
+   "gap_100": 8.2,
+   "trung": [
+    {
+     "cap": [
+      {
+       "id": "vi:1489240",
+       "ten": "Mai Thiên Vân"
+      },
+      {
+       "id": "vi:88257",
+       "ten": "Như Quỳnh"
+      }
+     ],
+     "nam": 2026
+    },
+    {
+     "cap": [
+      {
+       "id": "vi:801450",
+       "ten": "Hương Thủy"
+      },
+      {
+       "id": "vi:88257",
+       "ten": "Như Quỳnh"
+      }
+     ],
+     "nam": 2018
+    },
+    {
+     "cap": [
+      {
+       "id": "vi:1489240",
+       "ten": "Mai Thiên Vân"
+      },
+      {
+       "id": "vi:3391505",
+       "ten": "Hạ Vy"
+      }
+     ],
+     "nam": 2019
+    },
+    {
+     "cap": [
+      {
+       "id": "vi:1716330",
+       "ten": "Tâm Đoan"
+      },
+      {
+       "id": "vi:3391505",
+       "ten": "Hạ Vy"
+      }
+     ],
+     "nam": 2017
+    }
+   ]
+  },
+  {
+   "moc": 2018,
+   "so_nguoi": 637,
+   "cap_moi_sau_moc": 701,
+   "ngau_nhien_pct": 0.352,
+   "p_at_20": 5.0,
+   "gap_20": 14.2,
+   "p_at_100": 3.0,
+   "gap_100": 8.5,
+   "trung": [
+    {
+     "cap": [
+      {
+       "id": "vi:1489240",
+       "ten": "Mai Thiên Vân"
+      },
+      {
+       "id": "vi:88257",
+       "ten": "Như Quỳnh"
+      }
+     ],
+     "nam": 2026
+    },
+    {
+     "cap": [
+      {
+       "id": "vi:1489240",
+       "ten": "Mai Thiên Vân"
+      },
+      {
+       "id": "vi:3391505",
+       "ten": "Hạ Vy"
+      }
+     ],
+     "nam": 2019
+    },
+    {
+     "cap": [
+      {
+       "id": "vi:396291",
+       "ten": "Thanh Tuyền"
+      },
+      {
+       "id": "vi:88257",
+       "ten": "Như Quỳnh"
+      }
+     ],
+     "nam": 2020
+    }
+   ]
+  }
+ ]
+}

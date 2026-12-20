@@ -1,0 +1,18 @@
+{
+ "w": {
+  "gan": 1.382,
+  "hoi": 1.109,
+  "dap": 2.331,
+  "gioi": 0.959,
+  "loai": 1.205,
+  "ld": 0.146,
+  "tt": 2.419
+ },
+ "bien": 0.35,
+ "nguon": "logs/el/hoc_tham_chieu.py",
+ "kiem_cheo": [
+  48,
+  48,
+  51
+ ]
+}

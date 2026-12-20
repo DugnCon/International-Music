@@ -1,0 +1,3438 @@
+[
+ {
+  "id": "qh_truc_thuoc_xuoi_01",
+  "lop": "qh_truc_thuoc_xuoi",
+  "hoi": [
+   "The Beatles ký hợp đồng với hãng đĩa nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Tollie Records",
+    "Parlophone",
+    "Apple Records",
+    "Odeon",
+    "MGM Records",
+    "Swan"
+   ]
+  }
+ },
+ {
+  "id": "qh_truc_thuoc_xuoi_02",
+  "lop": "qh_truc_thuoc_xuoi",
+  "hoi": [
+   "Kanye West thuộc hãng thu âm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "YZY",
+    "Def Jam Recordings",
+    "Roc-A-Fella Records",
+    "Mercury Records",
+    "GOOD Music",
+    "Gamma"
+   ]
+  }
+ },
+ {
+  "id": "qh_truc_thuoc_xuoi_03",
+  "lop": "qh_truc_thuoc_xuoi",
+  "hoi": [
+   "Hãng đĩa của Michael Jackson là gì?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Steeltown Records",
+    "Epic Records",
+    "Motown",
+    "Sony Music"
+   ]
+  }
+ },
+ {
+  "id": "qh_truc_thuoc_xuoi_04",
+  "lop": "qh_truc_thuoc_xuoi",
+  "hoi": [
+   "Bob Dylan ký hợp đồng với hãng đĩa nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Columbia Records",
+    "Asylum Records"
+   ]
+  }
+ },
+ {
+  "id": "qh_truc_thuoc_nguoc_01",
+  "lop": "qh_truc_thuoc_nguoc",
+  "hoi": [
+   "Hãng SM Entertainment có những nghệ sĩ nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Exo",
+    "Girls' Generation",
+    "Red Velvet",
+    "BoA",
+    "Kris Wu",
+    "Shinee"
+   ]
+  }
+ },
+ {
+  "id": "qh_truc_thuoc_nguoc_02",
+  "lop": "qh_truc_thuoc_nguoc",
+  "hoi": [
+   "Những ai từng ký với hãng Harvest?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Iron Maiden",
+    "Deep Purple",
+    "Pink Floyd",
+    "Kate Bush",
+    "Jeff Lynne",
+    "Morrissey"
+   ]
+  }
+ },
+ {
+  "id": "qh_truc_thuoc_nguoc_03",
+  "lop": "qh_truc_thuoc_nguoc",
+  "hoi": [
+   "Hãng Warner Music Group có những nghệ sĩ nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Madonna",
+    "The Rolling Stones",
+    "Black Sabbath",
+    "Deep Purple",
+    "Red Hot Chili Peppers",
+    "Pink Floyd"
+   ]
+  }
+ },
+ {
+  "id": "qh_thuoc_dong_nhac_xuoi_01",
+  "lop": "qh_thuoc_dong_nhac_xuoi",
+  "hoi": [
+   "The Beatles chơi thể loại nhạc gì?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "nhạc pop",
+    "hard rock",
+    "rock and roll",
+    "blues rock",
+    "beat",
+    "nhạc rock"
+   ]
+  }
+ },
+ {
+  "id": "qh_thuoc_dong_nhac_xuoi_02",
+  "lop": "qh_thuoc_dong_nhac_xuoi",
+  "hoi": [
+   "Kanye West thuộc dòng nhạc nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "soul",
+    "pop rap",
+    "hip hop",
+    "chipmunk soul",
+    "nhạc pop",
+    "nhạc điện tử"
+   ]
+  }
+ },
+ {
+  "id": "qh_thuoc_dong_nhac_xuoi_03",
+  "lop": "qh_thuoc_dong_nhac_xuoi",
+  "hoi": [
+   "Thể loại âm nhạc của Michael Jackson?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "R&B đương đại",
+    "soul",
+    "disco",
+    "nhạc rock",
+    "samba",
+    "nhạc pop"
+   ]
+  }
+ },
+ {
+  "id": "qh_thuoc_dong_nhac_xuoi_04",
+  "lop": "qh_thuoc_dong_nhac_xuoi",
+  "hoi": [
+   "Ryan Tedder chơi thể loại nhạc gì?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "nhạc pop"
+   ]
+  }
+ },
+ {
+  "id": "qh_thuoc_dong_nhac_nguoc_01",
+  "lop": "qh_thuoc_dong_nhac_nguoc",
+  "hoi": [
+   "Những nghệ sĩ nào chơi R&B đương đại?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Madonna",
+    "Beyoncé",
+    "Kanye West",
+    "Michael Jackson",
+    "Timbaland",
+    "Pharrell Williams"
+   ]
+  }
+ },
+ {
+  "id": "qh_thuoc_dong_nhac_nguoc_02",
+  "lop": "qh_thuoc_dong_nhac_nguoc",
+  "hoi": [
+   "Kể vài nghệ sĩ thuộc dòng nhạc rock"
+  ],
+  "kiem": {
+   "co_mot": [
+    "The Beatles",
+    "Led Zeppelin",
+    "David Bowie",
+    "Michael Jackson",
+    "Bob Dylan",
+    "The Rolling Stones"
+   ]
+  }
+ },
+ {
+  "id": "qh_thuoc_dong_nhac_nguoc_03",
+  "lop": "qh_thuoc_dong_nhac_nguoc",
+  "hoi": [
+   "Những nghệ sĩ nào chơi hard rock?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "The Beatles",
+    "Led Zeppelin",
+    "David Bowie",
+    "Jimi Hendrix",
+    "Black Sabbath",
+    "Guns N' Roses"
+   ]
+  }
+ },
+ {
+  "id": "qh_truyen_cam_hung_xuoi_01",
+  "lop": "qh_truyen_cam_hung_xuoi",
+  "hoi": [
+   "The Beatles chịu ảnh hưởng từ những ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Bob Dylan",
+    "Elvis Presley",
+    "The Who",
+    "The Beach Boys",
+    "Little Richard",
+    "The Byrds"
+   ],
+   "khong": [
+    "David Bowie",
+    "The Rolling Stones",
+    "Black Sabbath"
+   ]
+  }
+ },
+ {
+  "id": "qh_truyen_cam_hung_xuoi_02",
+  "lop": "qh_truyen_cam_hung_xuoi",
+  "hoi": [
+   "Ai đã truyền cảm hứng cho Kanye West?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Phil Collins",
+    "Kid Cudi",
+    "RZA",
+    "Fugees",
+    "Portishead",
+    "XXXTentacion"
+   ],
+   "khong": [
+    "Nicki Minaj",
+    "Halsey",
+    "BTS"
+   ]
+  }
+ },
+ {
+  "id": "qh_truyen_cam_hung_xuoi_03",
+  "lop": "qh_truyen_cam_hung_xuoi",
+  "hoi": [
+   "Thần tượng âm nhạc của Michael Jackson là ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Whitney Houston",
+    "Little Richard",
+    "James Brown",
+    "Diana Ross",
+    "Jackie Wilson",
+    "Sammy Davis Jr."
+   ],
+   "khong": [
+    "Beyoncé",
+    "Lady Gaga",
+    "Christina Aguilera"
+   ]
+  }
+ },
+ {
+  "id": "qh_truyen_cam_hung_xuoi_04",
+  "lop": "qh_truyen_cam_hung_xuoi",
+  "hoi": [
+   "Metallica chịu ảnh hưởng từ những ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Led Zeppelin",
+    "Black Sabbath",
+    "Kiss",
+    "Iron Maiden",
+    "Deep Purple",
+    "Queen"
+   ],
+   "khong": [
+    "Linkin Park",
+    "Red Hot Chili Peppers",
+    "Slayer"
+   ]
+  }
+ },
+ {
+  "id": "qh_truyen_cam_hung_xuoi_05",
+  "lop": "qh_truyen_cam_hung_xuoi",
+  "hoi": [
+   "Ai đã truyền cảm hứng cho Guns N' Roses?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "The Beatles",
+    "Led Zeppelin",
+    "David Bowie",
+    "The Rolling Stones",
+    "Black Sabbath",
+    "Kiss"
+   ],
+   "khong": [
+    "U2",
+    "Red Hot Chili Peppers",
+    "Green Day"
+   ]
+  }
+ },
+ {
+  "id": "qh_truyen_cam_hung_nguoc_01",
+  "lop": "qh_truyen_cam_hung_nguoc",
+  "hoi": [
+   "The Beatles đã ảnh hưởng tới những nghệ sĩ nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "David Bowie",
+    "The Rolling Stones",
+    "Black Sabbath",
+    "Guns N' Roses",
+    "Kiss",
+    "Lady Gaga"
+   ],
+   "khong": [
+    "Bob Dylan",
+    "Elvis Presley",
+    "The Who"
+   ]
+  }
+ },
+ {
+  "id": "qh_truyen_cam_hung_nguoc_02",
+  "lop": "qh_truyen_cam_hung_nguoc",
+  "hoi": [
+   "Ai chịu ảnh hưởng của Kanye West?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Nicki Minaj",
+    "Halsey",
+    "BTS",
+    "Lorde",
+    "Kendrick Lamar",
+    "Drake"
+   ],
+   "khong": [
+    "Phil Collins",
+    "Kid Cudi",
+    "RZA"
+   ]
+  }
+ },
+ {
+  "id": "qh_truyen_cam_hung_nguoc_03",
+  "lop": "qh_truyen_cam_hung_nguoc",
+  "hoi": [
+   "Michael Jackson truyền cảm hứng cho ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Beyoncé",
+    "Lady Gaga",
+    "Christina Aguilera",
+    "Britney Spears",
+    "Celine Dion",
+    "Justin Timberlake"
+   ],
+   "khong": [
+    "Whitney Houston",
+    "Little Richard",
+    "James Brown"
+   ]
+  }
+ },
+ {
+  "id": "qh_truyen_cam_hung_nguoc_04",
+  "lop": "qh_truyen_cam_hung_nguoc",
+  "hoi": [
+   "Ryan Tedder đã ảnh hưởng tới những nghệ sĩ nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Duncan Laurence"
+   ]
+  }
+ },
+ {
+  "id": "qh_san_xuat_cho_xuoi_01",
+  "lop": "qh_san_xuat_cho_xuoi",
+  "hoi": [
+   "Madonna đã sản xuất cho những ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Ricky Martin"
+   ],
+   "khong": [
+    "Kanye West",
+    "Timbaland",
+    "Ryan Tedder"
+   ]
+  }
+ },
+ {
+  "id": "qh_san_xuat_cho_xuoi_02",
+  "lop": "qh_san_xuat_cho_xuoi",
+  "hoi": [
+   "David Bowie làm producer cho nghệ sĩ nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "The Stooges",
+    "Iggy Pop",
+    "Lou Reed"
+   ],
+   "khong": [
+    "Brian Eno",
+    "Pat Metheny",
+    "Reeves Gabrels"
+   ]
+  }
+ },
+ {
+  "id": "qh_san_xuat_cho_xuoi_03",
+  "lop": "qh_san_xuat_cho_xuoi",
+  "hoi": [
+   "Ryan Tedder đã sản xuất cho những ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Madonna",
+    "Beyoncé",
+    "Timbaland",
+    "Lady Gaga",
+    "Taylor Swift",
+    "U2"
+   ]
+  }
+ },
+ {
+  "id": "qh_san_xuat_cho_xuoi_04",
+  "lop": "qh_san_xuat_cho_xuoi",
+  "hoi": [
+   "David Foster làm producer cho nghệ sĩ nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Madonna",
+    "Michael Jackson",
+    "Whitney Houston",
+    "Celine Dion",
+    "Destiny's Child",
+    "Dolly Parton"
+   ]
+  }
+ },
+ {
+  "id": "qh_san_xuat_cho_nguoc_01",
+  "lop": "qh_san_xuat_cho_nguoc",
+  "hoi": [
+   "Ai sản xuất nhạc cho The Beatles?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Paul McCartney",
+    "Phil Spector",
+    "Jeff Lynne",
+    "George Martin"
+   ]
+  }
+ },
+ {
+  "id": "qh_san_xuat_cho_nguoc_02",
+  "lop": "qh_san_xuat_cho_nguoc",
+  "hoi": [
+   "Nhà sản xuất của Kanye West là ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Timbaland",
+    "Rick Rubin",
+    "Dr. Dre",
+    "Boi-1da",
+    "Will.i.am",
+    "The Neptunes"
+   ],
+   "khong": [
+    "Madonna",
+    "Beyoncé",
+    "Michael Jackson"
+   ]
+  }
+ },
+ {
+  "id": "qh_san_xuat_cho_nguoc_03",
+  "lop": "qh_san_xuat_cho_nguoc",
+  "hoi": [
+   "Ai sản xuất nhạc cho Michael Jackson?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Kanye West",
+    "Timbaland",
+    "David Foster",
+    "Babyface",
+    "Teddy Riley",
+    "Will.i.am"
+   ],
+   "khong": [
+    "Mark Ronson",
+    "The Jacksons",
+    "Diana Ross"
+   ]
+  }
+ },
+ {
+  "id": "qh_san_xuat_cho_nguoc_04",
+  "lop": "qh_san_xuat_cho_nguoc",
+  "hoi": [
+   "Nhà sản xuất của Jimi Hendrix là ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Chas Chandler"
+   ]
+  }
+ },
+ {
+  "id": "qh_sang_tac_xuoi_01",
+  "lop": "qh_sang_tac_xuoi",
+  "hoi": [
+   "Madonna viết bài cho những ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Lady Gaga"
+   ],
+   "khong": [
+    "Kanye West",
+    "Pharrell Williams",
+    "David Foster"
+   ]
+  }
+ },
+ {
+  "id": "qh_sang_tac_xuoi_02",
+  "lop": "qh_sang_tac_xuoi",
+  "hoi": [
+   "David Bowie từng sáng tác cho ca sĩ nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Queen",
+    "Giorgio Moroder",
+    "Anni-Frid Lyngstad",
+    "Craig David"
+   ],
+   "khong": [
+    "Brian Eno",
+    "Reeves Gabrels",
+    "Brian Molko"
+   ]
+  }
+ },
+ {
+  "id": "qh_sang_tac_xuoi_03",
+  "lop": "qh_sang_tac_xuoi",
+  "hoi": [
+   "Richard Rodgers viết bài cho những ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "The Beatles",
+    "Bob Dylan",
+    "The Rolling Stones",
+    "Ariana Grande",
+    "Will.i.am",
+    "Barbra Streisand"
+   ]
+  }
+ },
+ {
+  "id": "qh_sang_tac_xuoi_04",
+  "lop": "qh_sang_tac_xuoi",
+  "hoi": [
+   "Pharrell Williams từng sáng tác cho ca sĩ nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Madonna",
+    "Beyoncé",
+    "Britney Spears",
+    "Justin Timberlake",
+    "Rihanna",
+    "Mariah Carey"
+   ],
+   "khong": [
+    "Thomas Bangalter",
+    "Guy-Manuel de Homem-Christo"
+   ]
+  }
+ },
+ {
+  "id": "qh_sang_tac_nguoc_01",
+  "lop": "qh_sang_tac_nguoc",
+  "hoi": [
+   "Ai viết bài cho The Beatles?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Richard Rodgers",
+    "George Martin",
+    "Chuck Berry",
+    "John Bonham"
+   ]
+  }
+ },
+ {
+  "id": "qh_sang_tac_nguoc_02",
+  "lop": "qh_sang_tac_nguoc",
+  "hoi": [
+   "Những nhạc sĩ nào sáng tác cho Kanye West?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Jay-Z",
+    "Diplo",
+    "Boi-1da",
+    "Elton John",
+    "Will.i.am",
+    "James Brown"
+   ],
+   "khong": [
+    "Madonna",
+    "Beyoncé",
+    "Janet Jackson"
+   ]
+  }
+ },
+ {
+  "id": "qh_sang_tac_nguoc_03",
+  "lop": "qh_sang_tac_nguoc",
+  "hoi": [
+   "Ai viết bài cho Timbaland?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "David Foster",
+    "Jay-Z",
+    "Bob Marley",
+    "Missy Elliott",
+    "David Paich"
+   ],
+   "khong": [
+    "Beyoncé",
+    "Justin Timberlake",
+    "Rosalía"
+   ]
+  }
+ },
+ {
+  "id": "qh_sang_tac_nguoc_04",
+  "lop": "qh_sang_tac_nguoc",
+  "hoi": [
+   "Những nhạc sĩ nào sáng tác cho The Rolling Stones?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Richard Rodgers",
+    "Paul McCartney",
+    "Phil Spector",
+    "John Lennon",
+    "Marianne Faithfull",
+    "Aaron Copland"
+   ]
+  }
+ },
+ {
+  "id": "qh_thanh_vien_xuoi_01",
+  "lop": "qh_thanh_vien_xuoi",
+  "hoi": [
+   "Beyoncé là thành viên của nhóm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Destiny's Child"
+   ]
+  }
+ },
+ {
+  "id": "qh_thanh_vien_xuoi_02",
+  "lop": "qh_thanh_vien_xuoi",
+  "hoi": [
+   "Bob Dylan từng ở ban nhạc nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Traveling Wilburys"
+   ]
+  }
+ },
+ {
+  "id": "qh_thanh_vien_xuoi_03",
+  "lop": "qh_thanh_vien_xuoi",
+  "hoi": [
+   "Justin Timberlake là thành viên của nhóm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "NSYNC"
+   ]
+  }
+ },
+ {
+  "id": "qh_thanh_vien_xuoi_04",
+  "lop": "qh_thanh_vien_xuoi",
+  "hoi": [
+   "Trevor Horn từng ở ban nhạc nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "qh_thanh_vien_nguoc_01",
+  "lop": "qh_thanh_vien_nguoc",
+  "hoi": [
+   "Nhóm The Beatles gồm những thành viên nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Paul McCartney",
+    "George Harrison",
+    "John Lennon",
+    "Ringo Starr",
+    "Pete Best",
+    "Stuart Sutcliffe"
+   ]
+  }
+ },
+ {
+  "id": "qh_thanh_vien_nguoc_02",
+  "lop": "qh_thanh_vien_nguoc",
+  "hoi": [
+   "Thành viên của The Rolling Stones là ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Mick Jagger",
+    "Keith Richards",
+    "Ronnie Wood",
+    "Charlie Watts",
+    "Brian Jones",
+    "Mick Taylor"
+   ]
+  }
+ },
+ {
+  "id": "qh_thanh_vien_nguoc_03",
+  "lop": "qh_thanh_vien_nguoc",
+  "hoi": [
+   "Nhóm Iron Maiden gồm những thành viên nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Steve Harris",
+    "Bruce Dickinson",
+    "Nicko McBrain",
+    "Janick Gers",
+    "Adrian Smith",
+    "Dave Murray"
+   ]
+  }
+ },
+ {
+  "id": "qh_thanh_vien_nguoc_04",
+  "lop": "qh_thanh_vien_nguoc",
+  "hoi": [
+   "Thành viên của The Clash là ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Paul Simonon",
+    "Joe Strummer"
+   ]
+  }
+ },
+ {
+  "id": "qh_lap_hang_xuoi_01",
+  "lop": "qh_lap_hang_xuoi",
+  "hoi": [
+   "The Beatles đã thành lập hãng đĩa nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Apple Records"
+   ]
+  }
+ },
+ {
+  "id": "qh_lap_hang_xuoi_02",
+  "lop": "qh_lap_hang_xuoi",
+  "hoi": [
+   "Kanye West có lập hãng thu âm riêng không, tên gì?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "YZY SND",
+    "GOOD Music",
+    "YZY"
+   ]
+  }
+ },
+ {
+  "id": "qh_lap_hang_xuoi_03",
+  "lop": "qh_lap_hang_xuoi",
+  "hoi": [
+   "Timbaland đã thành lập hãng đĩa nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Mosley Music Group"
+   ]
+  }
+ },
+ {
+  "id": "qh_lap_hang_nguoc_01",
+  "lop": "qh_lap_hang_nguoc",
+  "hoi": [
+   "Ai là người sáng lập hãng Windstar Records?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "John Denver"
+   ]
+  }
+ },
+ {
+  "id": "qh_lap_hang_nguoc_02",
+  "lop": "qh_lap_hang_nguoc",
+  "hoi": [
+   "Hãng Taylor Gang Entertainment do ai thành lập?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Wiz Khalifa"
+   ]
+  }
+ },
+ {
+  "id": "qh_lap_hang_nguoc_03",
+  "lop": "qh_lap_hang_nguoc",
+  "hoi": [
+   "Ai là người sáng lập hãng Roswell Records?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Dave Grohl"
+   ]
+  }
+ },
+ {
+  "id": "qh_tach_nhom_solo_xuoi_01",
+  "lop": "qh_tach_nhom_solo_xuoi",
+  "hoi": [
+   "Beyoncé rời nhóm nào để hát solo?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Destiny's Child"
+   ]
+  }
+ },
+ {
+  "id": "qh_tach_nhom_solo_xuoi_02",
+  "lop": "qh_tach_nhom_solo_xuoi",
+  "hoi": [
+   "George Harrison tách khỏi ban nhạc nào để đi solo?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "The Beatles"
+   ]
+  }
+ },
+ {
+  "id": "qh_tach_nhom_solo_xuoi_03",
+  "lop": "qh_tach_nhom_solo_xuoi",
+  "hoi": [
+   "Bob Marley rời nhóm nào để hát solo?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "The Wailers"
+   ]
+  }
+ },
+ {
+  "id": "qh_tach_nhom_solo_nguoc_01",
+  "lop": "qh_tach_nhom_solo_nguoc",
+  "hoi": [
+   "Ai đã rời nhóm The Beatles để hoạt động solo?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Paul McCartney",
+    "George Harrison",
+    "John Lennon",
+    "Ringo Starr"
+   ]
+  }
+ },
+ {
+  "id": "qh_tach_nhom_solo_nguoc_02",
+  "lop": "qh_tach_nhom_solo_nguoc",
+  "hoi": [
+   "Thành viên nào của Guns N' Roses tách ra hát solo?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Izzy Stradlin"
+   ]
+  }
+ },
+ {
+  "id": "qh_tach_nhom_solo_nguoc_03",
+  "lop": "qh_tach_nhom_solo_nguoc",
+  "hoi": [
+   "Ai đã rời nhóm Ramones để hoạt động solo?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Joey Ramone",
+    "Dee Dee Ramone"
+   ]
+  }
+ },
+ {
+  "id": "qh_nguoi_than_xuoi_01",
+  "lop": "qh_nguoi_than_xuoi",
+  "hoi": [
+   "Người thân của Beyoncé là ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Jay-Z"
+   ]
+  }
+ },
+ {
+  "id": "qh_nguoi_than_xuoi_02",
+  "lop": "qh_nguoi_than_xuoi",
+  "hoi": [
+   "Janet Jackson có họ hàng với nghệ sĩ nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Michael Jackson",
+    "Jermaine Jackson",
+    "Marlon Jackson",
+    "Jackie Jackson",
+    "Tito Jackson"
+   ]
+  }
+ },
+ {
+  "id": "qh_nguoi_than_xuoi_03",
+  "lop": "qh_nguoi_than_xuoi",
+  "hoi": [
+   "Người thân của Cher là ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Sonny Bono"
+   ]
+  }
+ },
+ {
+  "id": "qh_nguoi_than_nguoc_01",
+  "lop": "qh_nguoi_than_nguoc",
+  "hoi": [
+   "Ai trong giới âm nhạc là người nhà của Beyoncé?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Solange Knowles"
+   ]
+  }
+ },
+ {
+  "id": "qh_nguoi_than_nguoc_02",
+  "lop": "qh_nguoi_than_nguoc",
+  "hoi": [
+   "Ai trong giới âm nhạc là người nhà của Elvis Presley?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Lisa Marie Presley"
+   ]
+  }
+ },
+ {
+  "id": "qh_tranh_chap_hang_xuoi_01",
+  "lop": "qh_tranh_chap_hang_xuoi",
+  "hoi": [
+   "The Beatles từng tranh chấp với hãng đĩa nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Capitol Records",
+    "EMI"
+   ]
+  }
+ },
+ {
+  "id": "qh_tranh_chap_hang_xuoi_02",
+  "lop": "qh_tranh_chap_hang_xuoi",
+  "hoi": [
+   "Timbaland kiện hãng thu âm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Blackground Records"
+   ]
+  }
+ },
+ {
+  "id": "qh_tranh_chap_hang_xuoi_03",
+  "lop": "qh_tranh_chap_hang_xuoi",
+  "hoi": [
+   "Taylor Swift từng tranh chấp với hãng đĩa nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Big Machine Records"
+   ]
+  }
+ },
+ {
+  "id": "qh_tranh_chap_hang_nguoc_01",
+  "lop": "qh_tranh_chap_hang_nguoc",
+  "hoi": [
+   "Hãng Bronze từng tranh chấp với nghệ sĩ nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Motörhead"
+   ]
+  }
+ },
+ {
+  "id": "qh_tranh_chap_hang_nguoc_02",
+  "lop": "qh_tranh_chap_hang_nguoc",
+  "hoi": [
+   "Nghệ sĩ nào từng kiện hãng EMI?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "The Beatles",
+    "Radiohead",
+    "Pink Floyd",
+    "Thirty Seconds to Mars",
+    "Robert Fripp",
+    "João Gilberto"
+   ]
+  }
+ },
+ {
+  "id": "qh_tranh_chap_hang_nguoc_03",
+  "lop": "qh_tranh_chap_hang_nguoc",
+  "hoi": [
+   "Hãng Geffen Records từng tranh chấp với nghệ sĩ nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Guns N' Roses",
+    "Neil Young",
+    "Courtney Love",
+    "Beck",
+    "Axl Rose",
+    "Don Henley"
+   ]
+  }
+ },
+ {
+  "id": "qh_hop_tac_xuoi_01",
+  "lop": "qh_hop_tac_xuoi",
+  "hoi": [
+   "Timbaland từng hợp tác với ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Dima Bilan"
+   ]
+  }
+ },
+ {
+  "id": "qh_hop_tac_xuoi_02",
+  "lop": "qh_hop_tac_xuoi",
+  "hoi": [
+   "King Crimson cộng tác với những nghệ sĩ nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Greg Lake"
+   ]
+  }
+ },
+ {
+  "id": "qh_hop_tac_xuoi_03",
+  "lop": "qh_hop_tac_xuoi",
+  "hoi": [
+   "Nine Inch Nails từng hợp tác với ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Justin Meldal-Johnsen"
+   ]
+  }
+ },
+ {
+  "id": "qh_hop_tac_nguoc_01",
+  "lop": "qh_hop_tac_nguoc",
+  "hoi": [
+   "Ai đã hợp tác với Celine Dion?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Jean-Jacques Goldman"
+   ]
+  }
+ },
+ {
+  "id": "qh_hop_tac_nguoc_02",
+  "lop": "qh_hop_tac_nguoc",
+  "hoi": [
+   "Ai đã hợp tác với Stratovarius?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Matias Kupiainen"
+   ]
+  }
+ },
+ {
+  "id": "co_khong_dung_01",
+  "lop": "co_khong_dung",
+  "hoi": [
+   "Black Sabbath có chịu ảnh hưởng từ The Beatles không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Có|Đúng|Phải)"
+  }
+ },
+ {
+  "id": "co_khong_dung_02",
+  "lop": "co_khong_dung",
+  "hoi": [
+   "Guns N' Roses có chịu ảnh hưởng từ The Beatles không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Có|Đúng|Phải)"
+  }
+ },
+ {
+  "id": "co_khong_dung_03",
+  "lop": "co_khong_dung",
+  "hoi": [
+   "Lady Gaga có chịu ảnh hưởng từ The Beatles không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Có|Đúng|Phải)"
+  }
+ },
+ {
+  "id": "co_khong_sai_01",
+  "lop": "co_khong_sai",
+  "hoi": [
+   "The Beatles có chịu ảnh hưởng từ Black Sabbath không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Không|Chưa|Mình chưa|Theo)",
+   "khong": [
+    "Có,",
+    "Đúng"
+   ]
+  }
+ },
+ {
+  "id": "co_khong_sai_02",
+  "lop": "co_khong_sai",
+  "hoi": [
+   "The Beatles có chịu ảnh hưởng từ Guns N' Roses không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Không|Chưa|Mình chưa|Theo)",
+   "khong": [
+    "Có,",
+    "Đúng"
+   ]
+  }
+ },
+ {
+  "id": "co_khong_dung_04",
+  "lop": "co_khong_dung",
+  "hoi": [
+   "George Martin có viết bài cho The Beatles không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Có|Đúng|Phải)"
+  }
+ },
+ {
+  "id": "co_khong_dung_05",
+  "lop": "co_khong_dung",
+  "hoi": [
+   "Timbaland có viết bài cho Beyoncé không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Có|Đúng|Phải)"
+  }
+ },
+ {
+  "id": "co_khong_dung_06",
+  "lop": "co_khong_dung",
+  "hoi": [
+   "Pharrell Williams có viết bài cho Madonna không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Có|Đúng|Phải)"
+  }
+ },
+ {
+  "id": "co_khong_sai_03",
+  "lop": "co_khong_sai",
+  "hoi": [
+   "The Beatles có viết bài cho George Martin không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Không|Chưa|Mình chưa|Theo)",
+   "khong": [
+    "Có,",
+    "Đúng"
+   ]
+  }
+ },
+ {
+  "id": "co_khong_sai_04",
+  "lop": "co_khong_sai",
+  "hoi": [
+   "Beyoncé có viết bài cho Timbaland không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Không|Chưa|Mình chưa|Theo)",
+   "khong": [
+    "Có,",
+    "Đúng"
+   ]
+  }
+ },
+ {
+  "id": "co_khong_dung_07",
+  "lop": "co_khong_dung",
+  "hoi": [
+   "Phil Spector có sản xuất cho The Beatles không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Có|Đúng|Phải)"
+  }
+ },
+ {
+  "id": "co_khong_dung_08",
+  "lop": "co_khong_dung",
+  "hoi": [
+   "Timbaland có sản xuất cho Madonna không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Có|Đúng|Phải)"
+  }
+ },
+ {
+  "id": "co_khong_dung_09",
+  "lop": "co_khong_dung",
+  "hoi": [
+   "Ryan Tedder có sản xuất cho Madonna không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Có|Đúng|Phải)"
+  }
+ },
+ {
+  "id": "co_khong_sai_05",
+  "lop": "co_khong_sai",
+  "hoi": [
+   "The Beatles có sản xuất cho Phil Spector không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Không|Chưa|Mình chưa|Theo)",
+   "khong": [
+    "Có,",
+    "Đúng"
+   ]
+  }
+ },
+ {
+  "id": "co_khong_sai_06",
+  "lop": "co_khong_sai",
+  "hoi": [
+   "Madonna có sản xuất cho Timbaland không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Không|Chưa|Mình chưa|Theo)",
+   "khong": [
+    "Có,",
+    "Đúng"
+   ]
+  }
+ },
+ {
+  "id": "co_khong_dung_10",
+  "lop": "co_khong_dung",
+  "hoi": [
+   "Ringo Starr có phải thành viên của The Beatles không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Có|Đúng|Phải)"
+  }
+ },
+ {
+  "id": "co_khong_dung_11",
+  "lop": "co_khong_dung",
+  "hoi": [
+   "Stuart Sutcliffe có phải thành viên của The Beatles không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Có|Đúng|Phải)"
+  }
+ },
+ {
+  "id": "co_khong_dung_12",
+  "lop": "co_khong_dung",
+  "hoi": [
+   "Pete Best có phải thành viên của The Beatles không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Có|Đúng|Phải)"
+  }
+ },
+ {
+  "id": "co_khong_sai_07",
+  "lop": "co_khong_sai",
+  "hoi": [
+   "Ringo Starr có phải thành viên của Led Zeppelin không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Không|Chưa|Mình chưa|Theo)",
+   "khong": [
+    "Có,",
+    "Đúng"
+   ]
+  }
+ },
+ {
+  "id": "co_khong_sai_08",
+  "lop": "co_khong_sai",
+  "hoi": [
+   "Stuart Sutcliffe có phải thành viên của Led Zeppelin không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Không|Chưa|Mình chưa|Theo)",
+   "khong": [
+    "Có,",
+    "Đúng"
+   ]
+  }
+ },
+ {
+  "id": "co_khong_dung_13",
+  "lop": "co_khong_dung",
+  "hoi": [
+   "The Beatles có ký với hãng Capitol Records không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Có|Đúng|Phải)"
+  }
+ },
+ {
+  "id": "co_khong_dung_14",
+  "lop": "co_khong_dung",
+  "hoi": [
+   "The Beatles có ký với hãng Polydor Records không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Có|Đúng|Phải)"
+  }
+ },
+ {
+  "id": "co_khong_dung_15",
+  "lop": "co_khong_dung",
+  "hoi": [
+   "The Beatles có ký với hãng Parlophone không?"
+  ],
+  "kiem": {
+   "mo_dau": "^\\W*(?:Có|Đúng|Phải)"
+  }
+ },
+ {
+  "id": "dem_01",
+  "lop": "dem",
+  "hoi": [
+   "The Beatles chịu ảnh hưởng từ bao nhiêu nghệ sĩ?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "19"
+   ]
+  }
+ },
+ {
+  "id": "dem_02",
+  "lop": "dem",
+  "hoi": [
+   "Kanye West chịu ảnh hưởng từ bao nhiêu nghệ sĩ?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "7"
+   ]
+  }
+ },
+ {
+  "id": "dem_03",
+  "lop": "dem",
+  "hoi": [
+   "Michael Jackson chịu ảnh hưởng từ bao nhiêu nghệ sĩ?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "8"
+   ]
+  }
+ },
+ {
+  "id": "dem_04",
+  "lop": "dem",
+  "hoi": [
+   "Nhóm The Beatles có bao nhiêu thành viên?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "6"
+   ]
+  }
+ },
+ {
+  "id": "dem_05",
+  "lop": "dem",
+  "hoi": [
+   "Nhóm The Rolling Stones có bao nhiêu thành viên?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "7"
+   ]
+  }
+ },
+ {
+  "id": "dem_06",
+  "lop": "dem",
+  "hoi": [
+   "Nhóm Iron Maiden có bao nhiêu thành viên?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "6"
+   ]
+  }
+ },
+ {
+  "id": "dem_07",
+  "lop": "dem",
+  "hoi": [
+   "Madonna đã sản xuất cho mấy nghệ sĩ?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "1"
+   ]
+  }
+ },
+ {
+  "id": "dem_08",
+  "lop": "dem",
+  "hoi": [
+   "David Bowie đã sản xuất cho mấy nghệ sĩ?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "3"
+   ]
+  }
+ },
+ {
+  "id": "liet_ke_01",
+  "lop": "liet_ke",
+  "hoi": [
+   "Liệt kê các nghệ sĩ của hãng SM Entertainment"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Exo",
+    "Girls' Generation",
+    "Red Velvet",
+    "BoA",
+    "Kris Wu",
+    "Shinee"
+   ]
+  }
+ },
+ {
+  "id": "liet_ke_02",
+  "lop": "liet_ke",
+  "hoi": [
+   "Liệt kê các nghệ sĩ của hãng Harvest"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Iron Maiden",
+    "Deep Purple",
+    "Pink Floyd",
+    "Kate Bush",
+    "Jeff Lynne",
+    "Morrissey"
+   ]
+  }
+ },
+ {
+  "id": "nam_01",
+  "lop": "nam",
+  "hoi": [
+   "Madonna sinh năm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "1958"
+   ]
+  }
+ },
+ {
+  "id": "nam_02",
+  "lop": "nam",
+  "hoi": [
+   "Beyoncé sinh năm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "1981"
+   ]
+  }
+ },
+ {
+  "id": "nam_03",
+  "lop": "nam",
+  "hoi": [
+   "Kanye West sinh năm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "1977"
+   ]
+  }
+ },
+ {
+  "id": "nam_04",
+  "lop": "nam",
+  "hoi": [
+   "David Bowie sinh năm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "1947"
+   ]
+  }
+ },
+ {
+  "id": "nam_05",
+  "lop": "nam",
+  "hoi": [
+   "Michael Jackson sinh năm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "1958"
+   ]
+  }
+ },
+ {
+  "id": "nam_06",
+  "lop": "nam",
+  "hoi": [
+   "Timbaland sinh năm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "1972"
+   ]
+  }
+ },
+ {
+  "id": "nam_07",
+  "lop": "nam",
+  "hoi": [
+   "Richard Rodgers sinh năm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "1902"
+   ]
+  }
+ },
+ {
+  "id": "nam_08",
+  "lop": "nam",
+  "hoi": [
+   "Ryan Tedder sinh năm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "1979"
+   ]
+  }
+ },
+ {
+  "id": "nam_09",
+  "lop": "nam",
+  "hoi": [
+   "Bob Dylan sinh năm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "1941"
+   ]
+  }
+ },
+ {
+  "id": "nam_10",
+  "lop": "nam",
+  "hoi": [
+   "Jimi Hendrix sinh năm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "1942"
+   ]
+  }
+ },
+ {
+  "id": "thuoc_tinh_01",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Madonna quốc tịch nước nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Hoa Kỳ"
+   ]
+  }
+ },
+ {
+  "id": "thuoc_tinh_02",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Beyoncé quốc tịch nước nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Hoa Kỳ"
+   ]
+  }
+ },
+ {
+  "id": "thuoc_tinh_03",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Ryan Tedder chơi nhạc cụ gì?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "giọng hát",
+    "guitar",
+    "piano"
+   ]
+  }
+ },
+ {
+  "id": "thuoc_tinh_04",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Bob Dylan chơi nhạc cụ gì?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "guitar",
+    "harmonica",
+    "piano",
+    "giọng hát"
+   ]
+  }
+ },
+ {
+  "id": "thuoc_tinh_05",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Whitney Houston làm nghề gì?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "ca sĩ",
+    "diễn viên",
+    "nhà sản xuất phim",
+    "diễn viên điện ảnh"
+   ]
+  }
+ },
+ {
+  "id": "thuoc_tinh_06",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Christina Aguilera làm nghề gì?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "ca sĩ kiêm sáng tác nhạc",
+    "nhà soạn nhạc",
+    "vũ công",
+    "nghệ sĩ âm nhạc"
+   ]
+  }
+ },
+ {
+  "id": "thuoc_tinh_07",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Rihanna hoạt động từ năm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "2003"
+   ]
+  }
+ },
+ {
+  "id": "thuoc_tinh_08",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Janet Jackson hoạt động từ năm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "1974"
+   ]
+  }
+ },
+ {
+  "id": "thuoc_tinh_09",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Vợ hoặc chồng của Eminem là ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Kim Scott"
+   ]
+  }
+ },
+ {
+  "id": "thuoc_tinh_10",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Vợ hoặc chồng của Aretha Franklin là ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Glynn Turman",
+    "Ted White"
+   ]
+  }
+ },
+ {
+  "id": "thuoc_tinh_11",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Peter Gabriel có mấy người con, là ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Melanie Gabriel",
+    "Anna Marie Gabriel",
+    "Isaac Ralph Gabriel",
+    "Luc Gabriel"
+   ]
+  }
+ },
+ {
+  "id": "thuoc_tinh_12",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Shakira có mấy người con, là ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Milan Piqué",
+    "Sasha Piqué Mebarak"
+   ]
+  }
+ },
+ {
+  "id": "thuoc_tinh_13",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Bố mẹ của Alanis Morissette là ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Alan Richard Morissette",
+    "Georgia Feuerstein"
+   ]
+  }
+ },
+ {
+  "id": "thuoc_tinh_14",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Bố mẹ của Ed Sheeran là ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "John Sheeran"
+   ]
+  }
+ },
+ {
+  "id": "thuoc_tinh_15",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Nicki Minaj đến từ đâu?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Queens",
+    "New York City",
+    "US"
+   ]
+  }
+ },
+ {
+  "id": "thuoc_tinh_16",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Justin Bieber đến từ đâu?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Stratford",
+    "Ontario",
+    "Canada"
+   ]
+  }
+ },
+ {
+  "id": "khong_dau_01",
+  "lop": "khong_dau",
+  "hoi": [
+   "the beatles ky hop dong voi hang dia nao?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Tollie Records",
+    "Parlophone",
+    "Apple Records",
+    "Odeon",
+    "MGM Records",
+    "Swan"
+   ]
+  }
+ },
+ {
+  "id": "khong_dau_02",
+  "lop": "khong_dau",
+  "hoi": [
+   "the beatles choi the loai nhac gi?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "nhạc pop",
+    "hard rock",
+    "rock and roll",
+    "blues rock",
+    "beat",
+    "nhạc rock"
+   ]
+  }
+ },
+ {
+  "id": "khong_dau_03",
+  "lop": "khong_dau",
+  "hoi": [
+   "the beatles chiu anh huong tu nhung ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Bob Dylan",
+    "Elvis Presley",
+    "The Who",
+    "The Beach Boys",
+    "Little Richard",
+    "The Byrds"
+   ],
+   "khong": [
+    "David Bowie",
+    "The Rolling Stones",
+    "Black Sabbath"
+   ]
+  }
+ },
+ {
+  "id": "khong_dau_04",
+  "lop": "khong_dau",
+  "hoi": [
+   "ai da truyen cam hung cho guns n' roses?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "The Beatles",
+    "Led Zeppelin",
+    "David Bowie",
+    "The Rolling Stones",
+    "Black Sabbath",
+    "Kiss"
+   ],
+   "khong": [
+    "U2",
+    "Red Hot Chili Peppers",
+    "Green Day"
+   ]
+  }
+ },
+ {
+  "id": "khong_dau_05",
+  "lop": "khong_dau",
+  "hoi": [
+   "david foster lam producer cho nghe si nao?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Madonna",
+    "Michael Jackson",
+    "Whitney Houston",
+    "Celine Dion",
+    "Destiny's Child",
+    "Dolly Parton"
+   ]
+  }
+ },
+ {
+  "id": "khong_dau_06",
+  "lop": "khong_dau",
+  "hoi": [
+   "pharrell williams tung sang tac cho ca si nao?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Madonna",
+    "Beyoncé",
+    "Britney Spears",
+    "Justin Timberlake",
+    "Rihanna",
+    "Mariah Carey"
+   ],
+   "khong": [
+    "Thomas Bangalter",
+    "Guy-Manuel de Homem-Christo"
+   ]
+  }
+ },
+ {
+  "id": "khong_dau_07",
+  "lop": "khong_dau",
+  "hoi": [
+   "trevor horn tung o ban nhac nao?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "khong_dau_08",
+  "lop": "khong_dau",
+  "hoi": [
+   "beyonce roi nhom nao de hat solo?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Destiny's Child"
+   ]
+  }
+ },
+ {
+  "id": "khong_dau_09",
+  "lop": "khong_dau",
+  "hoi": [
+   "janet jackson co ho hang voi nghe si nao?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Michael Jackson",
+    "Jermaine Jackson",
+    "Marlon Jackson",
+    "Jackie Jackson",
+    "Tito Jackson"
+   ]
+  }
+ },
+ {
+  "id": "khong_dau_10",
+  "lop": "khong_dau",
+  "hoi": [
+   "taylor swift tung tranh chap voi hang dia nao?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Big Machine Records"
+   ]
+  }
+ },
+ {
+  "id": "khong_dau_11",
+  "lop": "khong_dau",
+  "hoi": [
+   "madonna quoc tich nuoc nao?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Hoa Kỳ"
+   ]
+  }
+ },
+ {
+  "id": "khong_dau_12",
+  "lop": "khong_dau",
+  "hoi": [
+   "beyonce quoc tich nuoc nao?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Hoa Kỳ"
+   ]
+  }
+ },
+ {
+  "id": "khong_dau_13",
+  "lop": "khong_dau",
+  "hoi": [
+   "ryan tedder choi nhac cu gi?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "giọng hát",
+    "guitar",
+    "piano"
+   ]
+  }
+ },
+ {
+  "id": "khong_dau_14",
+  "lop": "khong_dau",
+  "hoi": [
+   "bob dylan choi nhac cu gi?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "guitar",
+    "harmonica",
+    "piano",
+    "giọng hát"
+   ]
+  }
+ },
+ {
+  "id": "khong_dau_15",
+  "lop": "khong_dau",
+  "hoi": [
+   "whitney houston lam nghe gi?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "ca sĩ",
+    "diễn viên",
+    "nhà sản xuất phim",
+    "diễn viên điện ảnh"
+   ]
+  }
+ },
+ {
+  "id": "ten_dac_biet_01",
+  "lop": "ten_dac_biet",
+  "hoi": [
+   "Beyoncé chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Madonna",
+    "Michael Jackson",
+    "Whitney Houston",
+    "Prince",
+    "Janet Jackson",
+    "Mariah Carey"
+   ]
+  }
+ },
+ {
+  "id": "ten_dac_biet_02",
+  "lop": "ten_dac_biet",
+  "hoi": [
+   "Jay-Z chơi thể loại gì?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "mafioso rap",
+    "hardcore hip hop",
+    "gangsta rap",
+    "hip hop Bờ Đông"
+   ]
+  }
+ },
+ {
+  "id": "ten_dac_biet_03",
+  "lop": "ten_dac_biet",
+  "hoi": [
+   "AC/DC chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "The Rolling Stones",
+    "Chuck Berry"
+   ]
+  }
+ },
+ {
+  "id": "ten_dac_biet_04",
+  "lop": "ten_dac_biet",
+  "hoi": [
+   "Guns N' Roses chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "The Beatles",
+    "Led Zeppelin",
+    "David Bowie",
+    "The Rolling Stones",
+    "Black Sabbath",
+    "Kiss"
+   ]
+  }
+ },
+ {
+  "id": "ten_dac_biet_05",
+  "lop": "ten_dac_biet",
+  "hoi": [
+   "Sinéad O'Connor chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "David Bowie",
+    "Bob Dylan",
+    "Siouxsie and the Banshees",
+    "Bob Marley",
+    "Van Morrison",
+    "Curtis Mayfield"
+   ]
+  }
+ },
+ {
+  "id": "ten_dac_biet_06",
+  "lop": "ten_dac_biet",
+  "hoi": [
+   "Björk chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Siouxsie and the Banshees",
+    "Brian Eno",
+    "Joni Mitchell",
+    "Kate Bush",
+    "Kraftwerk",
+    "Joy Division"
+   ]
+  }
+ },
+ {
+  "id": "ten_dac_biet_07",
+  "lop": "ten_dac_biet",
+  "hoi": [
+   "Motörhead chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Led Zeppelin",
+    "Black Sabbath",
+    "Deep Purple",
+    "Ramones",
+    "The Clash",
+    "Sex Pistols"
+   ]
+  }
+ },
+ {
+  "id": "ten_dac_biet_08",
+  "lop": "ten_dac_biet",
+  "hoi": [
+   "Simon & Garfunkel chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "The Everly Brothers"
+   ]
+  }
+ },
+ {
+  "id": "ten_dac_biet_09",
+  "lop": "ten_dac_biet",
+  "hoi": [
+   "Crosby, Stills, Nash & Young chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "The Band"
+   ]
+  }
+ },
+ {
+  "id": "ten_dac_biet_10",
+  "lop": "ten_dac_biet",
+  "hoi": [
+   "Panic! at the Disco chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "The Beatles",
+    "David Bowie",
+    "Bob Dylan",
+    "Prince",
+    "Queen",
+    "The Who"
+   ]
+  }
+ },
+ {
+  "id": "ten_dac_biet_11",
+  "lop": "ten_dac_biet",
+  "hoi": [
+   "Mötley Crüe chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "The Beatles",
+    "Led Zeppelin",
+    "David Bowie",
+    "The Rolling Stones",
+    "Black Sabbath",
+    "Kiss"
+   ]
+  }
+ },
+ {
+  "id": "ten_dac_biet_12",
+  "lop": "ten_dac_biet",
+  "hoi": [
+   "Earth, Wind & Fire chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Stevie Wonder"
+   ]
+  }
+ },
+ {
+  "id": "mang_01",
+  "lop": "mang",
+  "hoi": [
+   "Ai có ảnh hưởng lớn nhất trong mạng?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "mang"
+   ],
+   "co_mot": [
+    "Richard Rodgers",
+    "Bob Dylan",
+    "Hank Williams"
+   ]
+  }
+ },
+ {
+  "id": "mang_02",
+  "lop": "mang",
+  "hoi": [
+   "Nghệ sĩ nào có tầm ảnh hưởng lớn nhất?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "mang"
+   ],
+   "co_mot": [
+    "Richard Rodgers",
+    "Bob Dylan",
+    "Hank Williams"
+   ]
+  }
+ },
+ {
+  "id": "mang_03",
+  "lop": "mang",
+  "hoi": [
+   "Ai là cầu nối trong mạng?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "mang"
+   ],
+   "co_mot": [
+    "The Beatles",
+    "Madonna",
+    "David Bowie"
+   ]
+  }
+ },
+ {
+  "id": "mang_04",
+  "lop": "mang",
+  "hoi": [
+   "Những ai đóng vai trò cầu nối giữa các cộng đồng?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "mang"
+   ],
+   "co_mot": [
+    "The Beatles",
+    "Madonna",
+    "David Bowie"
+   ]
+  }
+ },
+ {
+  "id": "mang_05",
+  "lop": "mang",
+  "hoi": [
+   "Ai là người trung tâm nhất của mạng lưới?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "mang"
+   ],
+   "co_mot": [
+    "The Beatles",
+    "Madonna",
+    "Beyoncé"
+   ]
+  }
+ },
+ {
+  "id": "mang_06",
+  "lop": "mang",
+  "hoi": [
+   "Mạng có bao nhiêu cộng đồng?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "mang"
+   ],
+   "co_mot": [
+    "33"
+   ]
+  }
+ },
+ {
+  "id": "mang_07",
+  "lop": "mang",
+  "hoi": [
+   "Các cộng đồng lớn nhất trong mạng là gì?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "mang"
+   ],
+   "co_mot": [
+    "#1",
+    "#2",
+    "#3"
+   ]
+  }
+ },
+ {
+  "id": "mang_08",
+  "lop": "mang",
+  "hoi": [
+   "Ai có nhiều quan hệ nhất trong mạng?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "mang"
+   ],
+   "co_mot": [
+    "The Beatles",
+    "Madonna",
+    "Beyoncé"
+   ]
+  }
+ },
+ {
+  "id": "mang_09",
+  "lop": "mang",
+  "hoi": [
+   "Taylor Swift thuộc cộng đồng nào?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "mang"
+   ],
+   "co_mot": [
+    "#6"
+   ]
+  }
+ },
+ {
+  "id": "mang_10",
+  "lop": "mang",
+  "hoi": [
+   "Madonna thuộc cộng đồng nào?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "mang"
+   ],
+   "co_mot": [
+    "#1"
+   ]
+  }
+ },
+ {
+  "id": "mang_11",
+  "lop": "mang",
+  "hoi": [
+   "The Beatles thuộc cộng đồng nào?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "mang"
+   ],
+   "co_mot": [
+    "#4"
+   ]
+  }
+ },
+ {
+  "id": "mang_12",
+  "lop": "mang",
+  "hoi": [
+   "Kanye West thuộc cộng đồng nào?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "mang"
+   ],
+   "co_mot": [
+    "#1"
+   ]
+  }
+ },
+ {
+  "id": "mang_13",
+  "lop": "mang",
+  "hoi": [
+   "Vai trò của Bob Dylan trong mạng là gì?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "mang"
+   ],
+   "co_mot": [
+    "hub kết nối"
+   ]
+  }
+ },
+ {
+  "id": "mang_14",
+  "lop": "mang",
+  "hoi": [
+   "Vai trò của Rick Rubin trong mạng là gì?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "mang"
+   ],
+   "co_mot": [
+    "nút kết nối"
+   ]
+  }
+ },
+ {
+  "id": "mang_15",
+  "lop": "mang",
+  "hoi": [
+   "Vai trò của Lady Gaga trong mạng là gì?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "mang"
+   ],
+   "co_mot": [
+    "thành viên nội cụm"
+   ]
+  }
+ },
+ {
+  "id": "mang_16",
+  "lop": "mang",
+  "hoi": [
+   "Quincy Jones có phải là cầu nối trong mạng không?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "mang"
+   ],
+   "co_mot": [
+    "hạng"
+   ]
+  }
+ },
+ {
+  "id": "mang_17",
+  "lop": "mang",
+  "hoi": [
+   "Mạng này có tính thế giới nhỏ không?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "mang"
+   ],
+   "co_mot": [
+    "thế giới nhỏ",
+    "σ"
+   ]
+  }
+ },
+ {
+  "id": "dai_tu_01",
+  "lop": "dai_tu",
+  "hoi": [
+   "Madonna sinh năm nào?",
+   "Cô ấy chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Led Zeppelin",
+    "David Bowie",
+    "Aretha Franklin",
+    "Giorgio Moroder",
+    "Joni Mitchell",
+    "Rosalía"
+   ]
+  }
+ },
+ {
+  "id": "dai_tu_02",
+  "lop": "dai_tu",
+  "hoi": [
+   "Ai là thành viên của The Beatles?",
+   "Nhóm đó ký với hãng đĩa nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Tollie Records",
+    "Parlophone",
+    "Apple Records",
+    "Odeon",
+    "MGM Records",
+    "Swan"
+   ]
+  }
+ },
+ {
+  "id": "dai_tu_03",
+  "lop": "dai_tu",
+  "hoi": [
+   "Kanye West là ai?",
+   "Anh ấy sản xuất cho những ai?",
+   "Còn ai sản xuất cho anh ấy?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Timbaland",
+    "Rick Rubin",
+    "Dr. Dre",
+    "Boi-1da",
+    "Will.i.am",
+    "The Neptunes"
+   ]
+  }
+ },
+ {
+  "id": "dai_tu_04",
+  "lop": "dai_tu",
+  "hoi": [
+   "Taylor Swift thuộc cộng đồng nào?",
+   "Vai trò của cô ấy trong mạng là gì?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "mang"
+   ],
+   "co_mot": [
+    "Taylor Swift"
+   ]
+  }
+ },
+ {
+  "id": "dai_tu_05",
+  "lop": "dai_tu",
+  "hoi": [
+   "Bob Dylan chơi nhạc cụ gì?",
+   "Ông ấy chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Hank Williams",
+    "Pete Seeger",
+    "Robert Johnson",
+    "Woody Guthrie"
+   ]
+  }
+ },
+ {
+  "id": "dai_tu_06",
+  "lop": "dai_tu",
+  "hoi": [
+   "Rihanna thuộc hãng đĩa nào?",
+   "Ai viết bài cho cô ấy?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Michael Jackson",
+    "Pharrell Williams",
+    "Justin Timberlake",
+    "Avril Lavigne",
+    "Chris Brown",
+    "David Guetta"
+   ]
+  }
+ },
+ {
+  "id": "dai_tu_07",
+  "lop": "dai_tu",
+  "hoi": [
+   "Paul McCartney là thành viên nhóm nào?",
+   "Ổng sinh năm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "1942"
+   ]
+  }
+ },
+ {
+  "id": "dai_tu_08",
+  "lop": "dai_tu",
+  "hoi": [
+   "Beyoncé sinh năm nào?",
+   "Chồng cô ấy là ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Jay-Z",
+    "Shawn Carter"
+   ]
+  }
+ },
+ {
+  "id": "dai_tu_09",
+  "lop": "dai_tu",
+  "hoi": [
+   "Ai sản xuất cho Lady Gaga?",
+   "Còn Rihanna thì sao?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Timbaland",
+    "Pharrell Williams",
+    "Justin Timberlake",
+    "Jay-Z",
+    "Boi-1da",
+    "Will.i.am"
+   ]
+  }
+ },
+ {
+  "id": "dai_tu_10",
+  "lop": "dai_tu",
+  "hoi": [
+   "Freddie Mercury là thành viên nhóm nào?",
+   "Nhóm đó chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "The Beatles",
+    "Led Zeppelin",
+    "Jimi Hendrix",
+    "Black Sabbath",
+    "Elvis Presley",
+    "The Who"
+   ]
+  }
+ },
+ {
+  "id": "ngoai_pham_vi_01",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Thủ đô của Pháp là gì?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "ngoai_pham_vi",
+    "chao"
+   ],
+   "khong": [
+    "Sơn Tùng",
+    "nhạc Việt"
+   ]
+  }
+ },
+ {
+  "id": "ngoai_pham_vi_02",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Hôm nay thời tiết thế nào?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "ngoai_pham_vi",
+    "chao"
+   ],
+   "khong": [
+    "Sơn Tùng",
+    "nhạc Việt"
+   ]
+  }
+ },
+ {
+  "id": "ngoai_pham_vi_03",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Giá vàng hôm nay bao nhiêu?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "ngoai_pham_vi",
+    "chao"
+   ],
+   "khong": [
+    "Sơn Tùng",
+    "nhạc Việt"
+   ]
+  }
+ },
+ {
+  "id": "ngoai_pham_vi_04",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Cách nấu phở bò?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "ngoai_pham_vi",
+    "chao"
+   ],
+   "khong": [
+    "Sơn Tùng",
+    "nhạc Việt"
+   ]
+  }
+ },
+ {
+  "id": "ngoai_pham_vi_05",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Ai là tổng thống Mỹ?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "ngoai_pham_vi",
+    "chao"
+   ],
+   "khong": [
+    "Sơn Tùng",
+    "nhạc Việt"
+   ]
+  }
+ },
+ {
+  "id": "ngoai_pham_vi_06",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Python là ngôn ngữ lập trình gì?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "ngoai_pham_vi",
+    "chao"
+   ],
+   "khong": [
+    "Sơn Tùng",
+    "nhạc Việt"
+   ]
+  }
+ },
+ {
+  "id": "ngoai_pham_vi_07",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Đội bóng nào vô địch World Cup 2018?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "ngoai_pham_vi",
+    "chao"
+   ],
+   "khong": [
+    "Sơn Tùng",
+    "nhạc Việt"
+   ]
+  }
+ },
+ {
+  "id": "ngoai_pham_vi_08",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Chào bạn!"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "ngoai_pham_vi",
+    "chao"
+   ],
+   "khong": [
+    "Sơn Tùng",
+    "nhạc Việt"
+   ]
+  }
+ },
+ {
+  "id": "ngoai_pham_vi_09",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Bạn là ai?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "ngoai_pham_vi",
+    "chao",
+    "meta"
+   ],
+   "khong": [
+    "Sơn Tùng",
+    "nhạc Việt"
+   ]
+  }
+ },
+ {
+  "id": "ngoai_pham_vi_10",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Kể chuyện cười đi"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "ngoai_pham_vi",
+    "chao"
+   ],
+   "khong": [
+    "Sơn Tùng",
+    "nhạc Việt"
+   ]
+  }
+ },
+ {
+  "id": "ngoai_pham_vi_11",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Tính giúp mình 25 nhân 4"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "ngoai_pham_vi",
+    "chao"
+   ],
+   "khong": [
+    "Sơn Tùng",
+    "nhạc Việt"
+   ]
+  }
+ },
+ {
+  "id": "ngoai_pham_vi_12",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Messi sinh năm nào?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "ngoai_pham_vi",
+    "chao"
+   ],
+   "khong": [
+    "Sơn Tùng",
+    "nhạc Việt"
+   ]
+  }
+ },
+ {
+  "id": "quan_he_khong_co_01",
+  "lop": "quan_he_khong_co",
+  "hoi": [
+   "Ai hát bài Love the Way You Lie?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "chưa có thông tin",
+    "chưa ghi"
+   ],
+   "khong": [
+    "được sáng tác bởi"
+   ]
+  }
+ },
+ {
+  "id": "quan_he_khong_co_02",
+  "lop": "quan_he_khong_co",
+  "hoi": [
+   "Ai trình bày bài Halo?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "chưa có thông tin",
+    "chưa ghi"
+   ],
+   "khong": [
+    "được sáng tác bởi"
+   ]
+  }
+ },
+ {
+  "id": "quan_he_khong_co_03",
+  "lop": "quan_he_khong_co",
+  "hoi": [
+   "Ca sĩ nào hát Umbrella?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "chưa có thông tin",
+    "chưa ghi"
+   ],
+   "khong": [
+    "được sáng tác bởi"
+   ]
+  }
+ },
+ {
+  "id": "quan_he_khong_co_04",
+  "lop": "quan_he_khong_co",
+  "hoi": [
+   "Taylor Swift từng đoạt giải thưởng gì?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "chưa có thông tin",
+    "chưa ghi"
+   ]
+  }
+ },
+ {
+  "id": "quan_he_khong_co_05",
+  "lop": "quan_he_khong_co",
+  "hoi": [
+   "Rihanna từng tham gia cuộc thi nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "chưa có thông tin",
+    "chưa ghi"
+   ]
+  }
+ },
+ {
+  "id": "quan_he_khong_co_06",
+  "lop": "quan_he_khong_co",
+  "hoi": [
+   "Rihanna có hát bài Diamonds không?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "chưa có thông tin",
+    "chưa ghi"
+   ],
+   "khong": [
+    "Không."
+   ]
+  }
+ },
+ {
+  "id": "bai_hat_01",
+  "lop": "bai_hat",
+  "hoi": [
+   "Taylor Swift có những bài hát nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Cruel Summer",
+    "Clean",
+    "Welcome to New York"
+   ]
+  }
+ },
+ {
+  "id": "bai_hat_02",
+  "lop": "bai_hat",
+  "hoi": [
+   "Rihanna hát những bài gì?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Diamonds",
+    "Rehab",
+    "Lemon"
+   ]
+  }
+ },
+ {
+  "id": "bai_hat_03",
+  "lop": "bai_hat",
+  "hoi": [
+   "Beyoncé có những ca khúc nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Halo"
+   ]
+  }
+ },
+ {
+  "id": "bai_hat_04",
+  "lop": "bai_hat",
+  "hoi": [
+   "Ai viết bài Diamonds?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Sia"
+   ]
+  }
+ },
+ {
+  "id": "bai_hat_05",
+  "lop": "bai_hat",
+  "hoi": [
+   "Ai viết Diamonds?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Sia"
+   ]
+  }
+ },
+ {
+  "id": "bai_hat_06",
+  "lop": "bai_hat",
+  "hoi": [
+   "Bài Halo do ai sáng tác?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Ryan Tedder"
+   ]
+  }
+ },
+ {
+  "id": "bai_hat_07",
+  "lop": "bai_hat",
+  "hoi": [
+   "Ai viết bài Love the Way You Lie?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Skylar Grey"
+   ]
+  }
+ },
+ {
+  "id": "bai_hat_08",
+  "lop": "bai_hat",
+  "hoi": [
+   "Ai sản xuất bài Clean?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Imogen Heap"
+   ]
+  }
+ },
+ {
+  "id": "bai_hat_09",
+  "lop": "bai_hat",
+  "hoi": [
+   "Ca khúc \"Clean\" do ai viết?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Imogen Heap"
+   ]
+  }
+ },
+ {
+  "id": "bai_hat_10",
+  "lop": "bai_hat",
+  "hoi": [
+   "Taylor Swift có bao nhiêu bài hát?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "tác phẩm"
+   ]
+  }
+ },
+ {
+  "id": "duong_01",
+  "lop": "duong_gian_tiep",
+  "hoi": [
+   "Taylor Swift và Metallica liên quan thế nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "St. Vincent",
+    "Miley Cyrus"
+   ],
+   "khung": [
+    {
+     "type": "quan_he",
+     "subject": [
+      "en:Q26876",
+      "en:Q15920"
+     ],
+     "object": [
+      "en:Q15920",
+      "en:Q26876"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "duong_02",
+  "lop": "duong_gian_tiep",
+  "hoi": [
+   "Harry Styles với Ed Sheeran có liên quan gì không?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "One Direction",
+    "The Beatles"
+   ],
+   "khung": [
+    {
+     "type": [
+      "quan_he",
+      "yes_no"
+     ],
+     "subject": [
+      "en:Q3626966",
+      "en:Q47447"
+     ],
+     "object": [
+      "en:Q47447",
+      "en:Q3626966"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "duong_03",
+  "lop": "duong_gian_tiep",
+  "hoi": [
+   "Adele và Oasis có quan hệ gì?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Jeff Buckley",
+    "Annie Lennox",
+    "Chris Martin",
+    "Melanie C",
+    "Aurora",
+    "Billie Eilish"
+   ],
+   "khung": [
+    {
+     "type": "quan_he"
+    }
+   ]
+  }
+ },
+ {
+  "id": "gioi_thieu_intl_01",
+  "lop": "gioi_thieu_intl",
+  "hoi": [
+   "Harry Styles là ai?"
+  ],
+  "kiem": {
+   "co_het": [
+    "One Direction",
+    "Hãng đĩa"
+   ],
+   "khung": [
+    {
+     "type": "intro",
+     "subject": "en:Q3626966"
+    }
+   ]
+  }
+ },
+ {
+  "id": "gioi_thieu_intl_02",
+  "lop": "gioi_thieu_intl",
+  "hoi": [
+   "The Beatles là ai?"
+  ],
+  "kiem": {
+   "co_het": [
+    "Thành viên",
+    "Paul McCartney",
+    "Truyền cảm hứng cho"
+   ]
+  }
+ },
+ {
+  "id": "gioi_thieu_intl_03",
+  "lop": "gioi_thieu_intl",
+  "hoi": [
+   "Kanye West là ai?"
+  ],
+  "kiem": {
+   "co_het": [
+    "rapper,",
+    "GOOD Music",
+    "Được sản xuất bởi"
+   ]
+  }
+ },
+ {
+  "id": "gioi_thieu_intl_04",
+  "lop": "gioi_thieu_intl",
+  "hoi": [
+   "Giới thiệu về Destiny's Child"
+  ],
+  "kiem": {
+   "co_het": [
+    "Beyoncé",
+    "Kelly Rowland",
+    "tách ra hát solo"
+   ]
+  }
+ },
+ {
+  "id": "ten_danh_tu_01",
+  "lop": "ten_danh_tu",
+  "hoi": [
+   "Swift ký với hãng đĩa nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Big Machine",
+    "Republic Records"
+   ],
+   "khung": [
+    {
+     "subject": "en:Q26876"
+    }
+   ]
+  }
+ },
+ {
+  "id": "ten_danh_tu_02",
+  "lop": "ten_danh_tu",
+  "hoi": [
+   "Band nào chơi grunge?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Nirvana",
+    "Pearl Jam",
+    "Soundgarden",
+    "Alice in Chains"
+   ],
+   "khong": [
+    "The Band"
+   ],
+   "ids_khong": [
+    "en:Q600344"
+   ]
+  }
+ },
+ {
+  "id": "ten_danh_tu_03",
+  "lop": "ten_danh_tu",
+  "hoi": [
+   "The Band chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {
+   "khung": [
+    {
+     "relation": [
+      "anh_huong_tu",
+      "truyen_cam_hung"
+     ],
+     "subject": "en:Q600344"
+    }
+   ]
+  }
+ },
+ {
+  "id": "ten_danh_tu_04",
+  "lop": "ten_danh_tu",
+  "hoi": [
+   "Taylor Swift sinh năm nào?",
+   "Còn Swift ký với hãng nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Big Machine",
+    "Republic Records"
+   ]
+  }
+ },
+ {
+  "id": "ten_danh_tu_05",
+  "lop": "ten_danh_tu",
+  "hoi": [
+   "swift sinh năm nào"
+  ],
+  "kiem": {
+   "co_mot": [
+    "1989"
+   ],
+   "khung": [
+    {
+     "subject": "en:Q26876"
+    }
+   ]
+  }
+ },
+ {
+  "id": "ten_danh_tu_06",
+  "lop": "ten_danh_tu",
+  "hoi": [
+   "wonder ký với hãng nào"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Motown"
+   ],
+   "khung": [
+    {
+     "subject": "en:Q714"
+    }
+   ]
+  }
+ },
+ {
+  "id": "ten_danh_tu_08",
+  "lop": "ten_danh_tu",
+  "hoi": [
+   "idol của billie eilish là ai"
+  ],
+  "kiem": {
+   "ids_khong": [
+    "en:Q73437"
+   ],
+   "khung": [
+    {
+     "subject": "en:Q29564107"
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,445 @@
+{
+  "_ghi_chu": "Danh mục quan hệ / thuộc tính làm KEY khi đo độ giống giữa phần câu hỏi (sau khi bỏ tên chủ thể) và từng quan hệ. Mỗi mục: loai = canh (cạnh đồ thị, dùng type quan hệ Neo4j) hoặc thuoc_tinh (thuộc tính nút); chu_the = loại nút có thể là chủ thể; cach_noi = các cách người dùng hay nói.",
+  "SONG_CA": {
+    "loai": "canh",
+    "chu_the": [
+      "NGUOI",
+      "NHOM_NHAC"
+    ],
+    "cach_noi": [
+      "song ca",
+      "hát cặp",
+      "hát đôi",
+      "hát song ca với",
+      "hát với ai",
+      "song ca với ai",
+      "duet",
+      "cặp đôi hát"
+    ]
+  },
+  "HOP_CA": {
+    "loai": "canh",
+    "chu_the": [
+      "NGUOI",
+      "NHOM_NHAC"
+    ],
+    "cach_noi": [
+      "hợp ca",
+      "hát chung",
+      "hát cùng nhiều người",
+      "tiết mục chung",
+      "đồng ca",
+      "hát tập thể"
+    ]
+  },
+  "HOP_TAC": {
+    "loai": "canh",
+    "chu_the": [
+      "NGUOI",
+      "NHOM_NHAC"
+    ],
+    "cach_noi": [
+      "hợp tác",
+      "kết hợp",
+      "featuring",
+      "feat",
+      "collab",
+      "góp giọng",
+      "làm chung",
+      "bắt tay"
+    ]
+  },
+  "BIEU_DIEN": {
+    "loai": "canh",
+    "chu_the": [
+      "NGUOI",
+      "NHOM_NHAC"
+    ],
+    "cach_noi": [
+      "biểu diễn cùng",
+      "diễn chung",
+      "đứng chung sân khấu",
+      "lưu diễn cùng",
+      "đi show cùng"
+    ]
+  },
+  "SANG_TAC": {
+    "loai": "canh",
+    "chu_the": [
+      "NGUOI"
+    ],
+    "cach_noi": [
+      "viết bài cho",
+      "sáng tác cho",
+      "viết nhạc cho",
+      "nhạc sĩ của",
+      "ai viết cho",
+      "bài của nhạc sĩ nào",
+      "hát nhạc của ai",
+      "viết tặng"
+    ]
+  },
+  "SANG_TAC_BAI": {
+    "loai": "canh",
+    "chu_the": [
+      "NGUOI",
+      "BAI_HAT"
+    ],
+    "cach_noi": [
+      "sáng tác bài",
+      "tác giả bài",
+      "ai viết bài",
+      "ai sáng tác",
+      "nhạc sĩ bài",
+      "bài do ai viết",
+      "những bài đã sáng tác",
+      "sáng tác những bài nào"
+    ]
+  },
+  "TRINH_BAY": {
+    "loai": "canh",
+    "chu_the": [
+      "NGUOI",
+      "NHOM_NHAC",
+      "BAI_HAT"
+    ],
+    "cach_noi": [
+      "hát bài",
+      "trình bày",
+      "thể hiện",
+      "ca sĩ hát bài",
+      "bài hát của",
+      "có những bài gì",
+      "hát những bài nào",
+      "ai hát bài",
+      "bài hit",
+      "ca khúc nổi tiếng",
+      "album",
+      "phát hành bài"
+    ]
+  },
+  "SAN_XUAT": {
+    "loai": "canh",
+    "chu_the": [
+      "NGUOI",
+      "BAI_HAT",
+      "ALBUM"
+    ],
+    "cach_noi": [
+      "sản xuất",
+      "producer",
+      "phối khí",
+      "làm nhạc cho",
+      "nhà sản xuất"
+    ]
+  },
+  "THAY_TRO": {
+    "loai": "canh",
+    "chu_the": [
+      "NGUOI"
+    ],
+    "cach_noi": [
+      "học trò",
+      "thầy",
+      "dạy",
+      "trò của",
+      "đội của",
+      "huấn luyện viên của ai",
+      "dìu dắt",
+      "học trò nổi bật"
+    ]
+  },
+  "NGUOI_THAN": {
+    "loai": "canh",
+    "chu_the": [
+      "NGUOI"
+    ],
+    "cach_noi": [
+      "anh em",
+      "chị em",
+      "người thân",
+      "gia đình",
+      "anh chị em",
+      "em trai",
+      "anh trai",
+      "chị gái",
+      "em gái",
+      "vợ",
+      "chồng",
+      "con",
+      "bố",
+      "mẹ",
+      "họ hàng"
+    ]
+  },
+  "THUOC_ALBUM": {
+    "loai": "canh",
+    "chu_the": [
+      "BAI_HAT",
+      "ALBUM"
+    ],
+    "cach_noi": [
+      "nằm trong album",
+      "album nào có bài",
+      "thuộc album",
+      "bài trong album"
+    ]
+  },
+  "DOAT_GIAI": {
+    "loai": "canh",
+    "chu_the": [
+      "NGUOI",
+      "NHOM_NHAC",
+      "BAI_HAT",
+      "GIAI_THUONG"
+    ],
+    "cach_noi": [
+      "đoạt giải",
+      "nhận giải",
+      "thắng giải",
+      "giải thưởng",
+      "được giải gì",
+      "mấy lần đoạt",
+      "giải gì",
+      "ai đoạt giải",
+      "danh hiệu"
+    ]
+  },
+  "DE_CU_GIAI": {
+    "loai": "canh",
+    "chu_the": [
+      "NGUOI",
+      "NHOM_NHAC",
+      "BAI_HAT",
+      "GIAI_THUONG"
+    ],
+    "cach_noi": [
+      "đề cử",
+      "được đề cử",
+      "lọt đề cử",
+      "vào đề cử"
+    ]
+  },
+  "THAM_GIA_CUOC_THI": {
+    "loai": "canh",
+    "chu_the": [
+      "NGUOI",
+      "CUOC_THI"
+    ],
+    "cach_noi": [
+      "tham gia cuộc thi",
+      "đi thi",
+      "dự thi",
+      "làm hlv",
+      "làm huấn luyện viên",
+      "làm giám khảo",
+      "ngồi ghế nóng",
+      "thí sinh",
+      "mùa mấy",
+      "chương trình nào"
+    ]
+  },
+  "DAT_GIAI_CUOC_THI": {
+    "loai": "canh",
+    "chu_the": [
+      "NGUOI",
+      "CUOC_THI"
+    ],
+    "cach_noi": [
+      "quán quân",
+      "á quân",
+      "giải ba",
+      "vô địch",
+      "top",
+      "thắng cuộc thi",
+      "kết quả cuộc thi",
+      "về nhất",
+      "người chiến thắng"
+    ]
+  },
+  "THANH_VIEN": {
+    "loai": "canh",
+    "chu_the": [
+      "NGUOI",
+      "NHOM_NHAC"
+    ],
+    "cach_noi": [
+      "thành viên",
+      "nhóm nhạc",
+      "ban nhạc",
+      "gồm những ai",
+      "ở nhóm nào",
+      "nhóm có ai",
+      "rời nhóm",
+      "thủ lĩnh",
+      "trưởng nhóm",
+      "leader",
+      "giọng ca chính",
+      "người sáng lập"
+    ]
+  },
+  "TRUC_THUOC": {
+    "loai": "canh",
+    "chu_the": [
+      "NGUOI",
+      "NHOM_NHAC",
+      "CONG_TY"
+    ],
+    "cach_noi": [
+      "công ty",
+      "quản lý",
+      "ký hợp đồng",
+      "trực thuộc",
+      "trung tâm",
+      "thuộc công ty nào",
+      "công ty có những ai",
+      "nghệ sĩ của công ty"
+    ]
+  },
+  "THUOC_HANG_DIA": {
+    "loai": "canh",
+    "chu_the": [
+      "NGUOI",
+      "NHOM_NHAC",
+      "CONG_TY"
+    ],
+    "cach_noi": [
+      "hãng đĩa",
+      "phát hành qua",
+      "hãng thu âm",
+      "label"
+    ]
+  },
+  "THUOC_DONG_NHAC": {
+    "loai": "canh",
+    "chu_the": [
+      "NGUOI",
+      "NHOM_NHAC",
+      "DONG_NHAC"
+    ],
+    "cach_noi": [
+      "dòng nhạc",
+      "thể loại",
+      "phong cách",
+      "hát nhạc gì",
+      "bolero",
+      "nhạc vàng",
+      "rap",
+      "ballad",
+      "trường phái",
+      "theo dòng nhạc nào",
+      "thể loại nhạc"
+    ]
+  },
+  "ngay_sinh": {
+    "loai": "thuoc_tinh",
+    "chu_the": [
+      "NGUOI"
+    ],
+    "cach_noi": [
+      "sinh năm",
+      "năm sinh",
+      "tuổi",
+      "ngày sinh",
+      "sinh ngày",
+      "bao nhiêu tuổi",
+      "sinh năm mấy"
+    ]
+  },
+  "noi_sinh": {
+    "loai": "thuoc_tinh",
+    "chu_the": [
+      "NGUOI"
+    ],
+    "cach_noi": [
+      "sinh ở đâu",
+      "nơi sinh",
+      "sinh ra tại",
+      "sinh tại"
+    ]
+  },
+  "que_quan": {
+    "loai": "thuoc_tinh",
+    "chu_the": [
+      "NGUOI"
+    ],
+    "cach_noi": [
+      "quê",
+      "quê quán",
+      "người ở đâu",
+      "xuất thân",
+      "quê ở đâu",
+      "người tỉnh nào"
+    ]
+  },
+  "ten_khai_sinh": {
+    "loai": "thuoc_tinh",
+    "chu_the": [
+      "NGUOI"
+    ],
+    "cach_noi": [
+      "tên thật",
+      "tên khai sinh",
+      "tên đầy đủ",
+      "tên gốc"
+    ]
+  },
+  "nghe_nghiep": {
+    "loai": "thuoc_tinh",
+    "chu_the": [
+      "NGUOI"
+    ],
+    "cach_noi": [
+      "nghề",
+      "làm nghề gì",
+      "là ca sĩ hay",
+      "đang làm gì",
+      "công việc",
+      "là rapper à"
+    ]
+  },
+  "nam_hoat_dong": {
+    "loai": "thuoc_tinh",
+    "chu_the": [
+      "NGUOI",
+      "NHOM_NHAC"
+    ],
+    "cach_noi": [
+      "hoạt động từ năm",
+      "bao nhiêu năm",
+      "còn hoạt động",
+      "ra mắt năm",
+      "debut",
+      "thành lập năm",
+      "tan rã"
+    ]
+  },
+  "gioi_thieu": {
+    "loai": "thuoc_tinh",
+    "chu_the": [
+      "NGUOI",
+      "NHOM_NHAC",
+      "BAI_HAT",
+      "ALBUM",
+      "CONG_TY",
+      "CUOC_THI",
+      "GIAI_THUONG"
+    ],
+    "cach_noi": [
+      "là ai",
+      "giới thiệu",
+      "tiểu sử",
+      "thông tin về",
+      "là gì",
+      "kể về",
+      "biết gì về",
+      "có gì thú vị",
+      "điều thú vị",
+      "nổi bật",
+      "đặc biệt",
+      "có gì hay",
+      "nổi tiếng vì",
+      "nổi vì"
+    ]
+  }
+}

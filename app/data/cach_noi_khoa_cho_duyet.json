@@ -1,0 +1,1353 @@
+{
+ "trang_thai": "chua_duyet",
+ "ghi_chu": "Sinh tự động bằng Nemotron 4B, X / Y là tên giả; giữ cụm gần khoá của nó nhất, hơn khoá khác ≥ 0,03. Dùng tạm cho chỉ mục; duyệt xong chuyển vào cach_noi_khoa.json. Đã bỏ câu hỏi về chi tiết mà khoá không khai báo (chi_tiet trong danh mục).",
+ "khoa": {
+  "viet_cho": [
+   "X có viết bài cho Y không?",
+   "Y đã hát bài do X viết chưa?",
+   "Tác phẩm nào do X viết và Y hát?",
+   "Y đã hát nhạc của nhạc sĩ X trong chương trình nào?",
+   "Bài do X viết được Y hát vào năm nào?",
+   "X có viết thơ cho Y không?",
+   "Quan hệ 'viet_cho' này có bao gồm việc Y được X viết bài cho không?",
+   "Hãy liệt kê các bài mà X viết cho Y.",
+   "Chi tiết về tác phẩm do X viết cho Y là gì?",
+   "X có viết bài cho Y trong bối cảnh nào không?",
+   "Bài hát do X viết cho Y có tên là gì?",
+   "Y đã hát bài của X khi nào?",
+   "y hát bài của x không",
+   "x viết bài cho y không",
+   "y hát nhạc của x không",
+   "x thơ cho y không",
+   "y được x viết bài cho không"
+  ],
+  "sang_tac_bai": [
+   "X có sáng tác bài Y không?",
+   "Ai sáng tác bài Y?",
+   "Bài Y của X là bài gì?",
+   "Bài Y của ai?",
+   "X đã viết những bài nào?",
+   "X có sáng tác bài Y vào năm nào không?",
+   "bai y cua x la bai gi",
+   "bai y cua ai",
+   "x da viet nhung bai nao"
+  ],
+  "trinh_bay": [
+   "Ai là người hát bài hát Y?",
+   "Album Y là của ai?",
+   "Ai đã thực hiện/phát hành album Y?",
+   "X có những bài hát nào?",
+   "Ai hát bài Y?",
+   "X có những album nào?",
+   "Album Y của ai?",
+   "Ai phát hành album Y?",
+   "x có những bài hát nào",
+   "ai hát bài y",
+   "x có những album nào"
+  ],
+  "hat_cung": [
+   "X có song ca với Y không?",
+   "Tác phẩm nào mà X và Y đã cùng hát?",
+   "X và Y song ca với nhau vào năm nào?",
+   "X kết hợp với Y trong bài hát nào?",
+   "X và Y có từng kết hợp với nữ ca sĩ nào khác không?",
+   "Y có từng song ca với X không?",
+   "Y có từng kết hợp cùng X không?",
+   "y có từng song ca với x không"
+  ],
+  "hop_tac": [
+   "X có hợp tác với Y trong tác phẩm A không?",
+   "tác phẩm nào x y hợp tác"
+  ],
+  "thay_tro": [
+   "X có phải là thầy/HLV của Y không?",
+   "Y có phải là học trò của X không?",
+   "Quan hệ giữa X và Y có phải là X huấn luyện Y không?",
+   "Y có thuộc đội của X không?",
+   "Y đã đạt được thành tích gì dưới sự dìu dắt của X?",
+   "X là thầy/HLV của Y trong lĩnh vực gì?",
+   "Y đã tham gia đội của X ở giải đấu nào?",
+   "X đã dìu dắt Y qua những giai đoạn nào?",
+   "X có phải là người hướng dẫn chính của Y không?",
+   "X có phải là huấn luyện viên của Y trong đội đó không?",
+   "x có phải là thầy của y không",
+   "y có học trò của x không",
+   "y ở đội của x không",
+   "x là thầy của y không"
+  ],
+  "thanh_vien": [
+   "X có phải là thành viên của nhóm Y không?",
+   "Nhóm Y có bao gồm X không?",
+   "Y có những thành viên nào?",
+   "X có thuộc nhóm Y không?",
+   "Nhóm Y có thành viên nào khác ngoài X không?",
+   "X có phải là thành viên duy nhất của nhóm Y không?",
+   "Liệt kê tất cả các thành viên của nhóm Y đi.",
+   "X có được coi là thành viên của nhóm Y không?",
+   "Nhóm Y có bao nhiêu thành viên?",
+   "X có tham gia nhóm Y không?",
+   "Nhóm Y có thành viên nào tên là X không?",
+   "Nhóm Y có thành viên nào không?",
+   "x có thành viên của y không",
+   "y có thành viên nào không"
+  ],
+  "cong_ty": [
+   "Y có ký hợp đồng với X không?",
+   "Công ty Y có những nghệ sĩ nào trực thuộc?",
+   "X đã gia nhập công ty Y chưa?",
+   "X ký hợp đồng với Y vào năm nào?",
+   "Công ty Y có những nghệ sĩ nào đã gia nhập gần đây?",
+   "Công ty Y có những nghệ sĩ nào?",
+   "X ký hợp đồng với Y để làm gì?",
+   "y có ký hợp đồng với x không",
+   "công ty y có những nghệ sĩ nào",
+   "x đã gia nhập công ty y chưa",
+   "x ký hợp đồng với y để làm gì"
+  ],
+  "hang_dia": [
+   "X phát hành qua hãng đĩa Y phải không?",
+   "X có phát hành qua hãng đĩa Y không?",
+   "Những tác phẩm nào của X được phát hành qua hãng đĩa Y?",
+   "Hãng đĩa Y đã phát hành những tác phẩm nào của X?",
+   "X có phát hành bài nào qua hãng đĩa Y không?",
+   "Bài hát nào của X được phát hành qua hãng đĩa Y?",
+   "X có phát hành album nào qua hãng đĩa Y không?",
+   "Album nào của X được phát hành qua hãng đĩa Y?",
+   "X có phát hành sản phẩm nào vào năm cụ thể qua hãng đĩa Y không?",
+   "Sản phẩm nào của X được phát hành qua hãng đĩa Y trong năm đó?",
+   "Tác phẩm cụ thể nào của X được phát hành qua hãng đĩa Y?",
+   "Hãng đĩa Y đã phát hành tác phẩm nào của X?",
+   "x phát hành qua hãng đĩa y không",
+   "x có phát hành qua hãng đĩa y không",
+   "x phát hành qua hãng đĩa y"
+  ],
+  "giai": [
+   "X có đoạt giải Y không?",
+   "Giải Y trao cho X phải không?",
+   "Ai là quán quân của giải Y?",
+   "Các giải thưởng nào thuộc loại giải Y?",
+   "X đã nhận giải Y vào năm nào?",
+   "Bài nào của X được đề cử giải Y?",
+   "X có được đề cử giải Y không?",
+   "Giải Y có những danh hiệu nào?",
+   "X đã nhận giải Y từ ai/tổ chức nào?",
+   "Giải Y được tổ chức ở đâu?",
+   "X có phải là người vô địch giải Y không?",
+   "Giải Y có những năm tổ chức gần đây nào?",
+   "X có tham gia giải Y không?",
+   "Y trao giải cho X đúng không?",
+   "giai y trao cho x khong",
+   "y trao giai cho x"
+  ],
+  "cuoc_thi": [
+   "X có tham gia cuộc thi Y không?",
+   "X đã tham gia chương trình truyền hình Y chưa?",
+   "X đã tham gia cuộc thi Y vào năm nào?",
+   "Y có chương trình nào mà X đã tham gia không?",
+   "Cuộc thi Y có mùa nào mà X tham gia không?",
+   "X đã tham gia mùa đầu tiên của chương trình Y chưa?",
+   "X đã tham gia chương trình nào của Y?",
+   "Y có cuộc thi nào mà X đã tham gia không?",
+   "Y có chương trình truyền hình nào mà X đã tham gia không?",
+   "X đã tham gia cuộc thi Y với kết quả gì?",
+   "X tham gia chương trình Y không",
+   "y có chương trình nào x tham gia không",
+   "x tham gia cuộc thi y năm nào",
+   "y có cuộc thi nào x tham gia không"
+  ],
+  "dong_nhac": [
+   "X có hát dòng nhạc Y không?",
+   "X hát những dòng nhạc nào thuộc Y?",
+   "Ai hát các dòng nhạc thuộc Y?",
+   "Dòng nhạc Y có những nghệ sĩ nào?",
+   "Dòng nhạc Y có những đặc trưng nào?",
+   "X có phải là nghệ sĩ tiêu biểu của dòng nhạc Y không?",
+   "Dòng nhạc Y bao gồm những thể loại phụ nào?",
+   "Ai là người nổi tiếng nhất hát dòng nhạc Y?",
+   "Dòng nhạc Y có nguồn gốc từ đâu?",
+   "x hát dòng nhạc y không",
+   "ai hát dòng nhạc y",
+   "y có nghệ sĩ nào hát dòng nhạc y không"
+  ],
+  "gia_dinh": [
+   "X có phải là người thân của Y không?",
+   "Những mối quan hệ thân thuộc nào giữa X và Y?",
+   "X có phải là em trai của nhạc sĩ Y không?",
+   "X có phải là anh của Y không?",
+   "Y có phải là chị của X không?",
+   "X có phải là người thân của Y theo định nghĩa đã cho không?",
+   "X có phải là người thân của Y trong bất kỳ hình thức nào được đề cập không?",
+   "Nếu X là em trai của nhạc sĩ, thì Y có phải là người thân của X không?",
+   "X có phải là người thân của Y không, và cụm nào mô tả mối quan hệ này?",
+   "Y có phải là người thân của X không?",
+   "x có phải là người thân của y không",
+   "y có phải là người thân của x không",
+   "x có phải là em trai của nhạc sĩ y không"
+  ],
+  "san_xuat": [
+   "X có sản xuất Y không?",
+   "Y có phải do X sản xuất không?",
+   "Y được sản xuất bởi những ai trong số X?",
+   "Tác phẩm cụ thể nào của Y do X sản xuất?",
+   "X đã sản xuất Y vào thời điểm nào?",
+   "Y có được X sản xuất trong giai đoạn nào không?",
+   "Ai là người sản xuất Y ngoài X?",
+   "X sản xuất Y với quy mô như thế nào?",
+   "Y có bao nhiêu sản phẩm do X sản xuất?",
+   "X sản xuất Y theo hình thức nào?",
+   "X sản xuất Y ở đâu?",
+   "Y được sản xuất với chất lượng ra sao bởi X?",
+   "x sản xuất y không",
+   "y do x sản xuất à"
+  ],
+  "cung_nhom": [
+   "Ai cùng nhóm với X?",
+   "X và Y có chung một nhóm không?",
+   "Nhóm chung của X và Y có tên là gì?",
+   "x và y chung nhóm không"
+  ],
+  "album": [
+   "Bài X có nằm trong album Y không?",
+   "Album Y có bao gồm bài X không?",
+   "Bài X thuộc album nào?",
+   "Bài X có phải là một phần của album Y không?",
+   "Bài X có phải là bài nổi bật trong album Y không?",
+   "Bài X có phải là bài đầu tiên của album Y không?",
+   "Album Y có bài nào trước bài X không?",
+   "Bài X có phải là bài cuối cùng của album Y không?",
+   "album y có bài x không",
+   "bài x thuộc album y không",
+   "bài x nằm trong album y năm nào",
+   "album y có bài nào trước bài x",
+   "bài x có phải bài cuối album y không",
+   "album y có bài nào sau bài x"
+  ]
+ },
+ "bi_loai_va_cham": {
+  "viet_cho": [
+   {
+    "cau": "Các trường hợp nào thể hiện quan hệ 'viet_cho' giữa X và Y?",
+    "gan_nhat": "gia_dinh",
+    "diem_rieng": 0.545,
+    "diem_khac": 0.723
+   },
+   {
+    "cau": "X đã sáng tác cho Y những bài nào?",
+    "gan_nhat": "sang_tac_bai",
+    "diem_rieng": 0.859,
+    "diem_khac": 0.854
+   },
+   {
+    "cau": "Y đã hát bài của X trong mùa nào?",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.808,
+    "diem_khac": 0.78
+   },
+   {
+    "cau": "X có sáng tác cho Y những tác phẩm nào khác ngoài bài hát không?",
+    "gan_nhat": "sang_tac_bai",
+    "diem_rieng": 0.817,
+    "diem_khac": 0.803
+   }
+  ],
+  "sang_tac_bai": [
+   {
+    "cau": "X đóng vai gì trong tác phẩm liên quan đến Y?",
+    "gan_nhat": "gia_dinh",
+    "diem_rieng": 0.773,
+    "diem_khac": 0.796
+   },
+   {
+    "cau": "Tác phẩm liên quan đến Y thuộc hạng mấy?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.696,
+    "diem_khac": 0.666
+   },
+   {
+    "cau": "x có sang tac bai y khong",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.66,
+    "diem_khac": 0.772
+   },
+   {
+    "cau": "ai sang tac bai y",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.829,
+    "diem_khac": 0.829
+   }
+  ],
+  "trinh_bay": [
+   {
+    "cau": "X có trình bày bài hát Y không?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.832,
+    "diem_khac": 0.915
+   },
+   {
+    "cau": "Y có phải do X hát không?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.794,
+    "diem_khac": 0.917
+   },
+   {
+    "cau": "Bài hát Y được X thể hiện đúng không?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.815,
+    "diem_khac": 0.898
+   },
+   {
+    "cau": "X có những bài hát nào liên quan đến Y?",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.809,
+    "diem_khac": 0.854
+   },
+   {
+    "cau": "X có những album nào có bài hát Y?",
+    "gan_nhat": "album",
+    "diem_rieng": 0.827,
+    "diem_khac": 0.874
+   },
+   {
+    "cau": "X có trình bày bài hát Y trong chương trình nào không?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.849,
+    "diem_khac": 0.843
+   },
+   {
+    "cau": "Bài hát Y được X trình bày vào năm nào?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.774,
+    "diem_khac": 0.789
+   },
+   {
+    "cau": "X có trình bày bài hát Y trong mùa nào không?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.773,
+    "diem_khac": 0.78
+   },
+   {
+    "cau": "X có trình bày bài hát Y với vai gì?",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.816,
+    "diem_khac": 0.84
+   },
+   {
+    "cau": "X có trình bày bài hát Y ở hạng mấy không?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.746,
+    "diem_khac": 0.793
+   },
+   {
+    "cau": "Y có do X hát không?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.82,
+    "diem_khac": 0.925
+   },
+   {
+    "cau": "x có trình bày bài hát y không",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.854,
+    "diem_khac": 0.937
+   },
+   {
+    "cau": "y có do x hát không",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.847,
+    "diem_khac": 0.898
+   }
+  ],
+  "hat_cung": [
+   {
+    "cau": "Y đã từng hợp tác cùng X chưa?",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.893,
+    "diem_khac": 0.873
+   },
+   {
+    "cau": "Liệt kê tất cả các lần X kết hợp với Y.",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.643,
+    "diem_khac": 0.731
+   },
+   {
+    "cau": "Các cụm từ nào được dùng để diễn đạt quan hệ 'hat_cung' giữa X và Y?",
+    "gan_nhat": "gia_dinh",
+    "diem_rieng": 0.532,
+    "diem_khac": 0.696
+   },
+   {
+    "cau": "X và Y đã hợp tác với nhau trong chương trình nào?",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.775,
+    "diem_khac": 0.946
+   },
+   {
+    "cau": "X và Y có hợp tác cùng nhau trong mùa nào không?",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.763,
+    "diem_khac": 0.828
+   },
+   {
+    "cau": "X và Y có đạt hạng mấy trong các dự án hợp tác không?",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.712,
+    "diem_khac": 0.878
+   },
+   {
+    "cau": "Y hợp tác với X trong dự án nào?",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.741,
+    "diem_khac": 0.944
+   },
+   {
+    "cau": "X và Y có từng hợp tác cùng nhau không?",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.864,
+    "diem_khac": 0.899
+   },
+   {
+    "cau": "X và Y có kết hợp với nhau không?",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.764,
+    "diem_khac": 0.856
+   },
+   {
+    "cau": "X và Y có hợp tác với nhau không?",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.786,
+    "diem_khac": 0.887
+   },
+   {
+    "cau": "X có từng hợp tác cùng Y không?",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.868,
+    "diem_khac": 0.865
+   },
+   {
+    "cau": "x có kết hợp với y không",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.795,
+    "diem_khac": 0.857
+   },
+   {
+    "cau": "y hợp tác với x không",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.775,
+    "diem_khac": 0.827
+   },
+   {
+    "cau": "x có hợp tác cùng y không",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.791,
+    "diem_khac": 0.841
+   },
+   {
+    "cau": "y có kết hợp với x không",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.785,
+    "diem_khac": 0.841
+   }
+  ],
+  "hop_tac": [
+   {
+    "cau": "X có quan hệ hợp tác với Y không?",
+    "gan_nhat": "cong_ty",
+    "diem_rieng": 0.814,
+    "diem_khac": 0.883
+   },
+   {
+    "cau": "Liệt kê các quan hệ hợp tác giữa X và Y.",
+    "gan_nhat": "cong_ty",
+    "diem_rieng": 0.728,
+    "diem_khac": 0.722
+   },
+   {
+    "cau": "Quan hệ hợp tác giữa X và Y liên quan đến tác phẩm nào?",
+    "gan_nhat": "gia_dinh",
+    "diem_rieng": 0.8,
+    "diem_khac": 0.783
+   },
+   {
+    "cau": "X và Y đã hợp tác trong bài hát nào?",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.84,
+    "diem_khac": 0.9
+   },
+   {
+    "cau": "Hợp tác giữa X và Y có liên quan đến mùa nào không?",
+    "gan_nhat": "cong_ty",
+    "diem_rieng": 0.771,
+    "diem_khac": 0.748
+   },
+   {
+    "cau": "Trong quan hệ hợp tác, X đảm nhận vai gì?",
+    "gan_nhat": "vai_dien",
+    "diem_rieng": 0.781,
+    "diem_khac": 0.802
+   },
+   {
+    "cau": "Trong quan hệ hợp tác, Y đảm nhận vai gì?",
+    "gan_nhat": "gia_dinh",
+    "diem_rieng": 0.67,
+    "diem_khac": 0.749
+   },
+   {
+    "cau": "Quan hệ hợp tác giữa X và Y đạt hạng mấy?",
+    "gan_nhat": "gia_dinh",
+    "diem_rieng": 0.77,
+    "diem_khac": 0.778
+   },
+   {
+    "cau": "Tác phẩm cụ thể nào thể hiện quan hệ hợp tác giữa X và Y?",
+    "gan_nhat": "gia_dinh",
+    "diem_rieng": 0.759,
+    "diem_khac": 0.758
+   },
+   {
+    "cau": "Bài hát nào là sản phẩm hợp tác giữa X và Y?",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.825,
+    "diem_khac": 0.857
+   },
+   {
+    "cau": "Mùa nào quan hệ hợp tác giữa X và Y diễn ra?",
+    "gan_nhat": "gia_dinh",
+    "diem_rieng": 0.766,
+    "diem_khac": 0.764
+   },
+   {
+    "cau": "Y có hợp tác với X trong bài B không?",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.774,
+    "diem_khac": 0.798
+   },
+   {
+    "cau": "Quan hệ hợp tác giữa X và Y có diễn ra năm 2022 không?",
+    "gan_nhat": "cong_ty",
+    "diem_rieng": 0.702,
+    "diem_khac": 0.711
+   },
+   {
+    "cau": "Y có hợp tác với X trong mùa D không?",
+    "gan_nhat": "thay_tro",
+    "diem_rieng": 0.761,
+    "diem_khac": 0.777
+   },
+   {
+    "cau": "bài nào x y hợp tác",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.798,
+    "diem_khac": 0.837
+   }
+  ],
+  "thay_tro": [
+   {
+    "cau": "X đã huấn luyện Y trong chương trình nào?",
+    "gan_nhat": "cuoc_thi",
+    "diem_rieng": 0.808,
+    "diem_khac": 0.826
+   },
+   {
+    "cau": "Y đã học hỏi được điều gì từ X?",
+    "gan_nhat": "cuoc_thi",
+    "diem_rieng": 0.72,
+    "diem_khac": 0.713
+   },
+   {
+    "cau": "X và Y đã cùng tham gia mùa giải nào?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.768,
+    "diem_khac": 0.761
+   },
+   {
+    "cau": "Y đã học tập dưới sự hướng dẫn của X từ khi nào?",
+    "gan_nhat": "hoc_van",
+    "diem_rieng": 0.747,
+    "diem_khac": 0.76
+   },
+   {
+    "cau": "X có vai trò gì trong quá trình phát triển của Y?",
+    "gan_nhat": "gia_dinh",
+    "diem_rieng": 0.681,
+    "diem_khac": 0.793
+   },
+   {
+    "cau": "Y đã học được kỹ năng cụ thể nào từ X?",
+    "gan_nhat": "hoc_van",
+    "diem_rieng": 0.735,
+    "diem_khac": 0.734
+   },
+   {
+    "cau": "Y đã được X huấn luyện về khía cạnh nào?",
+    "gan_nhat": "hoc_van",
+    "diem_rieng": 0.814,
+    "diem_khac": 0.835
+   },
+   {
+    "cau": "X và Y có mối quan hệ thầy trò không?",
+    "gan_nhat": "gia_dinh",
+    "diem_rieng": 0.849,
+    "diem_khac": 0.843
+   },
+   {
+    "cau": "Y đã học tập dưới sự chỉ dẫn của X trong khóa nào?",
+    "gan_nhat": "hoc_van",
+    "diem_rieng": 0.728,
+    "diem_khac": 0.753
+   },
+   {
+    "cau": "x huấn luyện y ở mùa nào",
+    "gan_nhat": "cuoc_thi",
+    "diem_rieng": 0.753,
+    "diem_khac": 0.726
+   }
+  ],
+  "cong_ty": [
+   {
+    "cau": "X có trực thuộc Y không?",
+    "gan_nhat": "gia_dinh",
+    "diem_rieng": 0.793,
+    "diem_khac": 0.781
+   },
+   {
+    "cau": "Y có nghệ sĩ nào tham gia chương trình nào không?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.776,
+    "diem_khac": 0.753
+   },
+   {
+    "cau": "X có vai gì trong dự án do Y quản lý?",
+    "gan_nhat": "nghe",
+    "diem_rieng": 0.781,
+    "diem_khac": 0.795
+   },
+   {
+    "cau": "Y có nghệ sĩ nào đạt hạng mấy trong sự kiện nào?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.69,
+    "diem_khac": 0.706
+   },
+   {
+    "cau": "X có tham gia bài nào dưới sự quản lý của Y không?",
+    "gan_nhat": "thay_tro",
+    "diem_rieng": 0.72,
+    "diem_khac": 0.728
+   },
+   {
+    "cau": "Y có nghệ sĩ nào tham gia vai gì?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.746,
+    "diem_khac": 0.756
+   },
+   {
+    "cau": "x có trực thuộc y không",
+    "gan_nhat": "gia_dinh",
+    "diem_rieng": 0.76,
+    "diem_khac": 0.73
+   }
+  ],
+  "hang_dia": [
+   {
+    "cau": "Y có phát hành tác phẩm nào của X không?",
+    "gan_nhat": "sang_tac_bai",
+    "diem_rieng": 0.743,
+    "diem_khac": 0.782
+   },
+   {
+    "cau": "y phát hành tác phẩm nào của x",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.738,
+    "diem_khac": 0.751
+   },
+   {
+    "cau": "y có phát hành tác phẩm nào của x không",
+    "gan_nhat": "sang_tac_bai",
+    "diem_rieng": 0.709,
+    "diem_khac": 0.784
+   }
+  ],
+  "giai": [
+   {
+    "cau": "Tác phẩm nào của X đã giúp X đoạt giải Y?",
+    "gan_nhat": "cuoc_thi",
+    "diem_rieng": 0.828,
+    "diem_khac": 0.858
+   },
+   {
+    "cau": "X đạt hạng mấy tại giải Y?",
+    "gan_nhat": "cuoc_thi",
+    "diem_rieng": 0.853,
+    "diem_khac": 0.853
+   },
+   {
+    "cau": "Giải Y có bao nhiêu hạng mục?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.688,
+    "diem_khac": 0.68
+   },
+   {
+    "cau": "x đoat giai y khong",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.592,
+    "diem_khac": 0.679
+   },
+   {
+    "cau": "ai quansuan y",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.684,
+    "diem_khac": 0.721
+   },
+   {
+    "cau": "x vai gi",
+    "gan_nhat": "cuoc_thi",
+    "diem_rieng": 0.826,
+    "diem_khac": 0.898
+   }
+  ],
+  "cuoc_thi": [
+   {
+    "cau": "Những cụm từ nào được dùng để diễn đạt quan hệ 'cuoc_thi' trong dữ liệu nguồn?",
+    "gan_nhat": "gia_dinh",
+    "diem_rieng": 0.365,
+    "diem_khac": 0.483
+   },
+   {
+    "cau": "Liệt kê tất cả các cụm từ diễn đạt quan hệ 'cuoc_thi'?",
+    "gan_nhat": "gia_dinh",
+    "diem_rieng": 0.318,
+    "diem_khac": 0.476
+   },
+   {
+    "cau": "X đã đạt hạng mấy trong cuộc thi Y?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.925,
+    "diem_khac": 0.911
+   },
+   {
+    "cau": "X tham gia vai gì trong chương trình Y?",
+    "gan_nhat": "vai_dien",
+    "diem_rieng": 0.81,
+    "diem_khac": 0.849
+   },
+   {
+    "cau": "Chương trình Y là chương trình gì?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.542,
+    "diem_khac": 0.702
+   },
+   {
+    "cau": "X đã tham gia cuộc thi Y bao nhiêu lần?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.831,
+    "diem_khac": 0.832
+   },
+   {
+    "cau": "X tham gia chương trình Y với vai trò gì?",
+    "gan_nhat": "vai_dien",
+    "diem_rieng": 0.791,
+    "diem_khac": 0.768
+   },
+   {
+    "cau": "Cuộc thi Y diễn ra vào năm nào?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.632,
+    "diem_khac": 0.709
+   },
+   {
+    "cau": "X có tham gia bất kỳ chương trình nào của Y không?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.788,
+    "diem_khac": 0.765
+   },
+   {
+    "cau": "x tham gia chương trình y vai gì",
+    "gan_nhat": "vai_dien",
+    "diem_rieng": 0.767,
+    "diem_khac": 0.801
+   }
+  ],
+  "dong_nhac": [
+   {
+    "cau": "X hát bài nào trong dòng nhạc Y được trình diễn trong chương trình nào?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.867,
+    "diem_khac": 0.852
+   }
+  ],
+  "gia_dinh": [
+   {
+    "cau": "X có phải là bố của Y không?",
+    "gan_nhat": "cha_me",
+    "diem_rieng": 0.827,
+    "diem_khac": 0.869
+   },
+   {
+    "cau": "X có phải là vợ của Y không?",
+    "gan_nhat": "vo_chong",
+    "diem_rieng": 0.826,
+    "diem_khac": 0.869
+   },
+   {
+    "cau": "Y có phải là con của X không?",
+    "gan_nhat": "cha_me",
+    "diem_rieng": 0.857,
+    "diem_khac": 0.857
+   },
+   {
+    "cau": "X có phải là chồng của Y không?",
+    "gan_nhat": "vo_chong",
+    "diem_rieng": 0.802,
+    "diem_khac": 0.867
+   },
+   {
+    "cau": "Y có phải là mẹ của X không?",
+    "gan_nhat": "cha_me",
+    "diem_rieng": 0.845,
+    "diem_khac": 0.853
+   },
+   {
+    "cau": "Liệt kê tất cả các vai trò thân thuộc mà X có đối với Y.",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.666,
+    "diem_khac": 0.643
+   },
+   {
+    "cau": "x có phải là bố của y không",
+    "gan_nhat": "cha_me",
+    "diem_rieng": 0.807,
+    "diem_khac": 0.831
+   },
+   {
+    "cau": "y có phải là mẹ của x không",
+    "gan_nhat": "cha_me",
+    "diem_rieng": 0.833,
+    "diem_khac": 0.82
+   }
+  ],
+  "san_xuat": [
+   {
+    "cau": "X đã sản xuất những tác phẩm nào của Y?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.782,
+    "diem_khac": 0.797
+   },
+   {
+    "cau": "Bài nào của Y mà X đã sản xuất?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.807,
+    "diem_khac": 0.824
+   },
+   {
+    "cau": "Năm nào Y được X sản xuất?",
+    "gan_nhat": "phat_hanh",
+    "diem_rieng": 0.764,
+    "diem_khac": 0.779
+   },
+   {
+    "cau": "Vai gì trong Y mà X đảm nhận sản xuất?",
+    "gan_nhat": "vai_dien",
+    "diem_rieng": 0.785,
+    "diem_khac": 0.836
+   },
+   {
+    "cau": "Ngoài tác phẩm này, X còn sản xuất những gì cho Y?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.778,
+    "diem_khac": 0.766
+   },
+   {
+    "cau": "Y có phải là sản phẩm duy nhất của X không?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.729,
+    "diem_khac": 0.796
+   },
+   {
+    "cau": "x sản xuất tác phẩm nào của y",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.78,
+    "diem_khac": 0.788
+   },
+   {
+    "cau": "y được x sản xuất năm nào",
+    "gan_nhat": "phat_hanh",
+    "diem_rieng": 0.761,
+    "diem_khac": 0.74
+   }
+  ],
+  "cung_nhom": [
+   {
+    "cau": "X và Y có cùng nhóm nhạc không?",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.894,
+    "diem_khac": 0.871
+   },
+   {
+    "cau": "X và Y có phải là đồng đội trong nhóm không?",
+    "gan_nhat": "thay_tro",
+    "diem_rieng": 0.857,
+    "diem_khac": 0.875
+   },
+   {
+    "cau": "Nhóm nhạc của X là nhóm nào?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.912,
+    "diem_khac": 0.912
+   },
+   {
+    "cau": "Y thuộc nhóm nhạc nào?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.691,
+    "diem_khac": 0.873
+   },
+   {
+    "cau": "X và Y cùng tham gia nhóm nào?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.899,
+    "diem_khac": 0.897
+   },
+   {
+    "cau": "X cùng nhóm với Y trong dự án nào?",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.816,
+    "diem_khac": 0.871
+   },
+   {
+    "cau": "Y cùng nhóm với X trong chương trình nào?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.836,
+    "diem_khac": 0.829
+   },
+   {
+    "cau": "Nhóm của X có bao nhiêu thành viên?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.937,
+    "diem_khac": 0.937
+   },
+   {
+    "cau": "Nhóm của Y có bao nhiêu thành viên?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.704,
+    "diem_khac": 0.925
+   },
+   {
+    "cau": "X và Y cùng nhóm trong mùa nào?",
+    "gan_nhat": "thay_tro",
+    "diem_rieng": 0.788,
+    "diem_khac": 0.786
+   },
+   {
+    "cau": "X và Y cùng nhóm trong bài hát nào?",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.893,
+    "diem_khac": 0.914
+   },
+   {
+    "cau": "Y cùng nhóm với X trong vai gì?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.839,
+    "diem_khac": 0.856
+   },
+   {
+    "cau": "X cùng nhóm với Y trong dự án cụ thể nào?",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.801,
+    "diem_khac": 0.877
+   },
+   {
+    "cau": "Y cùng nhóm với X trong dự án cụ thể nào?",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.792,
+    "diem_khac": 0.859
+   },
+   {
+    "cau": "nhóm của x là nhóm nào",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.856,
+    "diem_khac": 0.856
+   },
+   {
+    "cau": "ai cùng nhóm với y",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.784,
+    "diem_khac": 0.762
+   }
+  ],
+  "album": [
+   {
+    "cau": "Những bài nào có trong album Y?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.791,
+    "diem_khac": 0.895
+   },
+   {
+    "cau": "Album Y có những bài nào?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.775,
+    "diem_khac": 0.886
+   },
+   {
+    "cau": "Album Y có bao nhiêu bài?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.744,
+    "diem_khac": 0.823
+   },
+   {
+    "cau": "Bài X nằm trong album Y vào năm nào?",
+    "gan_nhat": "phat_hanh",
+    "diem_rieng": 0.883,
+    "diem_khac": 0.86
+   },
+   {
+    "cau": "Album Y được phát hành vào mùa nào?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.676,
+    "diem_khac": 0.815
+   },
+   {
+    "cau": "Album Y có chương trình đặc biệt nào không?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.669,
+    "diem_khac": 0.769
+   },
+   {
+    "cau": "Album Y có hạng mục nào đặc biệt không?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.709,
+    "diem_khac": 0.802
+   },
+   {
+    "cau": "album y có những bài nào",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.787,
+    "diem_khac": 0.855
+   },
+   {
+    "cau": "album y có bài nào thuộc hạng mấy",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.762,
+    "diem_khac": 0.802
+   }
+  ]
+ },
+ "loi": {},
+ "bi_loai_chi_tiet_khong_khai_bao": {
+  "viet_cho": [
+   {
+    "cau": "Y đã hát bài của X trong vai gì?",
+    "chi_tiet": [
+     "vai_tro"
+    ]
+   },
+   {
+    "cau": "Y đã hát bài của X ở hạng mấy?",
+    "chi_tiet": [
+     "thu_hang"
+    ]
+   }
+  ],
+  "sang_tac_bai": [
+   {
+    "cau": "Bài Y được sáng tác vào mùa nào?",
+    "chi_tiet": [
+     "mua"
+    ]
+   },
+   {
+    "cau": "Bài Y có nằm trong chương trình nào không?",
+    "chi_tiet": [
+     "chuong_trinh"
+    ]
+   }
+  ],
+  "hat_cung": [
+   {
+    "cau": "X và Y có từng kết hợp với nhau trong vai nào không?",
+    "chi_tiet": [
+     "vai_tro"
+    ]
+   }
+  ],
+  "hop_tac": [
+   {
+    "cau": "Quan hệ hợp tác giữa X và Y diễn ra vào năm nào?",
+    "chi_tiet": [
+     "nam"
+    ]
+   },
+   {
+    "cau": "X và Y có hợp tác trong chương trình nào không?",
+    "chi_tiet": [
+     "chuong_trinh"
+    ]
+   },
+   {
+    "cau": "Năm nào X và Y có quan hệ hợp tác?",
+    "chi_tiet": [
+     "nam"
+    ]
+   },
+   {
+    "cau": "Chương trình nào ghi nhận sự hợp tác giữa X và Y?",
+    "chi_tiet": [
+     "chuong_trinh"
+    ]
+   },
+   {
+    "cau": "Vai diễn của X trong hợp tác với Y là gì?",
+    "chi_tiet": [
+     "vai_tro"
+    ]
+   },
+   {
+    "cau": "Vai diễn của Y trong hợp tác với X là gì?",
+    "chi_tiet": [
+     "vai_tro"
+    ]
+   },
+   {
+    "cau": "X có hợp tác với Y trong chương trình C không?",
+    "chi_tiet": [
+     "chuong_trinh"
+    ]
+   },
+   {
+    "cau": "năm nào x y hợp tác",
+    "chi_tiet": [
+     "nam"
+    ]
+   }
+  ],
+  "thay_tro": [
+   {
+    "cau": "Y đã đạt hạng mấy khi được X huấn luyện?",
+    "chi_tiet": [
+     "thu_hang"
+    ]
+   }
+  ],
+  "cong_ty": [
+   {
+    "cau": "X ký hợp đồng với Y để thực hiện tác phẩm nào?",
+    "chi_tiet": [
+     "tac_pham"
+    ]
+   },
+   {
+    "cau": "X có ký hợp đồng với Y để tham gia mùa nào không?",
+    "chi_tiet": [
+     "mua"
+    ]
+   },
+   {
+    "cau": "X ký hợp đồng với Y để thực hiện chương trình nào?",
+    "chi_tiet": [
+     "chuong_trinh"
+    ]
+   },
+   {
+    "cau": "Công ty Y có nghệ sĩ nào có tác phẩm nổi bật không?",
+    "chi_tiet": [
+     "tac_pham"
+    ]
+   }
+  ],
+  "hang_dia": [
+   {
+    "cau": "X có phát hành qua hãng đĩa Y trong mùa nào không?",
+    "chi_tiet": [
+     "mua"
+    ]
+   },
+   {
+    "cau": "X có phát hành qua hãng đĩa Y trong chương trình nào không?",
+    "chi_tiet": [
+     "chuong_trinh"
+    ]
+   },
+   {
+    "cau": "X có phát hành qua hãng đĩa Y với vai trò cụ thể nào không?",
+    "chi_tiet": [
+     "vai_tro"
+    ]
+   },
+   {
+    "cau": "X có phát hành qua hãng đĩa Y ở hạng nào không?",
+    "chi_tiet": [
+     "thu_hang"
+    ]
+   }
+  ],
+  "giai": [
+   {
+    "cau": "Giải Y được tổ chức vào mùa nào?",
+    "chi_tiet": [
+     "mua"
+    ]
+   },
+   {
+    "cau": "Chương trình nào có sự tham gia của giải Y?",
+    "chi_tiet": [
+     "chuong_trinh"
+    ]
+   },
+   {
+    "cau": "Vai nào của X đã mang lại giải Y?",
+    "chi_tiet": [
+     "vai_tro"
+    ]
+   }
+  ],
+  "cuoc_thi": [
+   {
+    "cau": "Bài thi nào của X được đánh giá trong cuộc thi Y?",
+    "chi_tiet": [
+     "tac_pham"
+    ]
+   }
+  ],
+  "dong_nhac": [
+   {
+    "cau": "X hát bài nào trong dòng nhạc Y?",
+    "chi_tiet": [
+     "tac_pham"
+    ]
+   },
+   {
+    "cau": "Dòng nhạc Y có những bài hát nổi bật nào?",
+    "chi_tiet": [
+     "tac_pham"
+    ]
+   },
+   {
+    "cau": "X hát những bài hát nào của dòng nhạc Y?",
+    "chi_tiet": [
+     "tac_pham"
+    ]
+   },
+   {
+    "cau": "X hát những bài hát nào được phát hành năm nào trong dòng nhạc Y?",
+    "chi_tiet": [
+     "nam",
+     "tac_pham"
+    ]
+   },
+   {
+    "cau": "X hát bài nào trong dòng nhạc Y có vai gì?",
+    "chi_tiet": [
+     "vai_tro",
+     "tac_pham"
+    ]
+   },
+   {
+    "cau": "X hát bài nào trong dòng nhạc Y đạt hạng mấy?",
+    "chi_tiet": [
+     "thu_hang",
+     "tac_pham"
+    ]
+   },
+   {
+    "cau": "X hát bài nào trong dòng nhạc Y vào mùa nào?",
+    "chi_tiet": [
+     "mua",
+     "tac_pham"
+    ]
+   },
+   {
+    "cau": "X hát bài nào trong dòng nhạc Y có tác phẩm liên quan nào?",
+    "chi_tiet": [
+     "tac_pham"
+    ]
+   },
+   {
+    "cau": "X hát những bài hát nào của dòng nhạc Y gần đây?",
+    "chi_tiet": [
+     "tac_pham"
+    ]
+   },
+   {
+    "cau": "X hát bài nào trong dòng nhạc Y được khán giả yêu thích nhất?",
+    "chi_tiet": [
+     "tac_pham"
+    ]
+   },
+   {
+    "cau": "X hát bài nào trong dòng nhạc Y có thông tin chi tiết gì khác?",
+    "chi_tiet": [
+     "tac_pham"
+    ]
+   },
+   {
+    "cau": "x hát bài nào trong dòng nhạc y",
+    "chi_tiet": [
+     "tac_pham"
+    ]
+   }
+  ],
+  "san_xuat": [
+   {
+    "cau": "Mùa nào của Y do X sản xuất?",
+    "chi_tiet": [
+     "mua"
+    ]
+   },
+   {
+    "cau": "Chương trình nào của Y do X sản xuất?",
+    "chi_tiet": [
+     "chuong_trinh"
+    ]
+   },
+   {
+    "cau": "Hạng mấy trong Y mà X tham gia sản xuất?",
+    "chi_tiet": [
+     "thu_hang"
+    ]
+   }
+  ],
+  "cung_nhom": [
+   {
+    "cau": "X và Y cùng nhóm trong năm nào?",
+    "chi_tiet": [
+     "nam"
+    ]
+   },
+   {
+    "cau": "X và Y cùng nhóm trong tác phẩm nào?",
+    "chi_tiet": [
+     "tac_pham"
+    ]
+   },
+   {
+    "cau": "X cùng nhóm với Y trong vai gì?",
+    "chi_tiet": [
+     "vai_tro"
+    ]
+   },
+   {
+    "cau": "X và Y cùng nhóm trong hạng mục nào?",
+    "chi_tiet": [
+     "thu_hang"
+    ]
+   },
+   {
+    "cau": "x cùng nhóm với y trong tác phẩm nào",
+    "chi_tiet": [
+     "tac_pham"
+    ]
+   }
+  ],
+  "album": [
+   {
+    "cau": "Bài X có vai trò gì trong album Y?",
+    "chi_tiet": [
+     "vai_tro"
+    ]
+   },
+   {
+    "cau": "bài x có vai trò gì trong album y",
+    "chi_tiet": [
+     "vai_tro"
+    ]
+   }
+  ]
+ }
+}

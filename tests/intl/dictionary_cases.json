@@ -1,0 +1,846 @@
+[
+ {
+  "id": "dict_tch_nguoc_dong_tu_01",
+  "lop": "qh_truyen_cam_hung_nguoc",
+  "hoi": [
+   "Madonna ảnh hưởng đến những ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Beyoncé",
+    "Lady Gaga",
+    "Christina Aguilera",
+    "Britney Spears"
+   ],
+   "khong": [
+    "Led Zeppelin",
+    "Aretha Franklin",
+    "Patti Smith"
+   ]
+  }
+ },
+ {
+  "id": "dict_tch_nguoc_dem_01",
+  "lop": "dem",
+  "hoi": [
+   "Madonna ảnh hưởng đến bao nhiêu nghệ sĩ?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "55"
+   ],
+   "khong": [
+    "chịu ảnh hưởng từ 18"
+   ]
+  }
+ },
+ {
+  "id": "dict_tch_nguoc_dem_02",
+  "lop": "dem",
+  "hoi": [
+   "Madonna truyền cảm hứng cho bao nhiêu nghệ sĩ?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "55"
+   ]
+  }
+ },
+ {
+  "id": "dict_tch_xuoi_dem_01",
+  "lop": "dem",
+  "hoi": [
+   "Metallica chịu ảnh hưởng từ bao nhiêu nghệ sĩ?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "23"
+   ]
+  }
+ },
+ {
+  "id": "dict_tch_nguoc_dem_03",
+  "lop": "dem",
+  "hoi": [
+   "The Beatles được bao nhiêu nghệ sĩ lấy cảm hứng?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "113"
+   ]
+  }
+ },
+ {
+  "id": "dict_tch_nguoc_dong_tu_02",
+  "lop": "qh_truyen_cam_hung_nguoc",
+  "hoi": [
+   "Kanye West ảnh hưởng tới ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Nicki Minaj",
+    "Kendrick Lamar",
+    "Drake"
+   ],
+   "khong": [
+    "Phil Collins",
+    "RZA"
+   ]
+  }
+ },
+ {
+  "id": "dict_tch_vay_muon_01",
+  "lop": "qh_truyen_cam_hung_xuoi",
+  "hoi": [
+   "Oasis bị influence bởi ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "The Beatles",
+    "The Rolling Stones",
+    "Sex Pistols"
+   ]
+  }
+ },
+ {
+  "id": "dict_tch_vay_muon_02",
+  "lop": "qh_truyen_cam_hung_xuoi",
+  "hoi": [
+   "Idol của Billie Eilish là ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "The Beatles",
+    "Avril Lavigne",
+    "Lana Del Rey"
+   ],
+   "khong": [
+    "Billy Idol"
+   ]
+  }
+ },
+ {
+  "id": "dict_tch_vay_muon_03",
+  "lop": "qh_truyen_cam_hung_xuoi",
+  "hoi": [
+   "Lady Gaga là fan của ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Madonna",
+    "David Bowie",
+    "Queen"
+   ]
+  }
+ },
+ {
+  "id": "dict_tch_vay_muon_04",
+  "lop": "qh_truyen_cam_hung_nguoc",
+  "hoi": [
+   "Madonna là idol của những ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Beyoncé",
+    "Lady Gaga",
+    "Britney Spears"
+   ],
+   "khong": [
+    "Led Zeppelin"
+   ]
+  }
+ },
+ {
+  "id": "dict_tch_cokhong_01",
+  "lop": "co_khong_dung",
+  "hoi": [
+   "The Beatles có truyền cảm hứng cho Oasis không?"
+  ],
+  "kiem": {
+   "mo_dau": "(?i)^có",
+   "co_het": [
+    "Oasis chịu ảnh hưởng từ The Beatles"
+   ]
+  }
+ },
+ {
+  "id": "dict_tch_cokhong_02",
+  "lop": "co_khong_sai",
+  "hoi": [
+   "Elvis Presley có chịu ảnh hưởng từ The Beatles không?"
+  ],
+  "kiem": {
+   "mo_dau": "(?i)^không"
+  }
+ },
+ {
+  "id": "dict_tch_cokhong_03",
+  "lop": "co_khong_dung",
+  "hoi": [
+   "The Beatles có phải nguồn cảm hứng của Oasis không?"
+  ],
+  "kiem": {
+   "mo_dau": "(?i)^có"
+  }
+ },
+ {
+  "id": "dict_tch_giao_01",
+  "lop": "liet_ke",
+  "hoi": [
+   "Ai chịu ảnh hưởng từ cả The Beatles và Bob Dylan?"
+  ],
+  "kiem": {
+   "khong": [
+    "The Beatles chịu ảnh hưởng từ Bob Dylan."
+   ]
+  }
+ },
+ {
+  "id": "dict_tch_khong_dau_01",
+  "lop": "khong_dau",
+  "hoi": [
+   "madonna anh huong den nhung ai"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Beyoncé",
+    "Lady Gaga"
+   ],
+   "khong": [
+    "Led Zeppelin"
+   ]
+  }
+ },
+ {
+  "id": "dict_tch_mang_01",
+  "lop": "mang",
+  "hoi": [
+   "Mức độ ảnh hưởng của The Beatles thế nào?"
+  ],
+  "kiem": {
+   "khong": [
+    "Paul McCartney có nhiều nghệ sĩ nhất"
+   ]
+  }
+ },
+ {
+  "id": "dict_tch_mang_02",
+  "lop": "mang",
+  "hoi": [
+   "Nghệ sĩ nào có sức ảnh hưởng nhất?"
+  ],
+  "kiem": {
+   "cong_cu": [
+    "mang"
+   ]
+  }
+ },
+ {
+  "id": "dict_sx_vay_muon_01",
+  "lop": "qh_san_xuat_cho_nguoc",
+  "hoi": [
+   "Ai produce cho Kanye West?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Timbaland",
+    "Rick Rubin",
+    "Dr. Dre"
+   ],
+   "khong": [
+    "sản xuất Kanye West"
+   ]
+  }
+ },
+ {
+  "id": "dict_sx_vay_muon_02",
+  "lop": "qh_san_xuat_cho_nguoc",
+  "hoi": [
+   "Ai làm beat cho Drake?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Boi-1da",
+    "Kanye West",
+    "Timbaland"
+   ]
+  }
+ },
+ {
+  "id": "dict_sx_vay_muon_03",
+  "lop": "qh_san_xuat_cho_xuoi",
+  "hoi": [
+   "Kanye West là producer của ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Madonna",
+    "Beyoncé",
+    "Jay-Z"
+   ]
+  }
+ },
+ {
+  "id": "dict_sx_nhom_01",
+  "lop": "qh_san_xuat_cho_xuoi",
+  "hoi": [
+   "Rick Rubin là producer của những ban nhạc nào?"
+  ],
+  "kiem": {
+   "khong": [
+    "là thành viên của"
+   ]
+  }
+ },
+ {
+  "id": "dict_sx_dem_01",
+  "lop": "dem",
+  "hoi": [
+   "Kanye West có bao nhiêu producer?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "16"
+   ],
+   "khong": [
+    "45 sản xuất"
+   ]
+  }
+ },
+ {
+  "id": "dict_sx_dem_02",
+  "lop": "dem",
+  "hoi": [
+   "Dr. Dre sản xuất cho bao nhiêu nghệ sĩ?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "22"
+   ],
+   "khong": [
+    "sản xuất 22"
+   ]
+  }
+ },
+ {
+  "id": "dict_sx_cokhong_01",
+  "lop": "co_khong_dung",
+  "hoi": [
+   "Timbaland có sản xuất cho Missy Elliott không?"
+  ],
+  "kiem": {
+   "mo_dau": "(?i)^có"
+  }
+ },
+ {
+  "id": "dict_sx_khong_dau_01",
+  "lop": "khong_dau",
+  "hoi": [
+   "ai san xuat cho rihanna"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Timbaland",
+    "Pharrell Williams",
+    "Jay-Z"
+   ]
+  }
+ },
+ {
+  "id": "dict_vc_vay_muon_01",
+  "lop": "qh_sang_tac_xuoi",
+  "hoi": [
+   "Ed Sheeran là songwriter cho những ai?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Justin Bieber",
+    "One Direction",
+    "Halsey"
+   ]
+  }
+ },
+ {
+  "id": "dict_vc_dem_01",
+  "lop": "dem",
+  "hoi": [
+   "Ed Sheeran viết bài cho bao nhiêu ca sĩ?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "9"
+   ]
+  }
+ },
+ {
+  "id": "dict_vc_nguoc_01",
+  "lop": "qh_sang_tac_nguoc",
+  "hoi": [
+   "Ai là nhà soạn nhạc cho Beyoncé?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Kanye West",
+    "Timbaland",
+    "Ryan Tedder"
+   ]
+  }
+ },
+ {
+  "id": "dict_vc_xephang_01",
+  "lop": "liet_ke",
+  "hoi": [
+   "Ai sáng tác cho Beyoncé nhiều nhất?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "nhiều nhất"
+   ]
+  }
+ },
+ {
+  "id": "dict_ct_label_01",
+  "lop": "qh_truc_thuoc_xuoi",
+  "hoi": [
+   "Label của Taylor Swift là gì?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Big Machine Records",
+    "Republic Records"
+   ],
+   "khong": [
+    "thành lập"
+   ]
+  }
+ },
+ {
+  "id": "dict_ct_label_02",
+  "lop": "qh_truc_thuoc_xuoi",
+  "hoi": [
+   "Label của Drake là gì?"
+  ],
+  "kiem": {
+   "co_het": [
+    "Republic Records",
+    "Cash Money Records"
+   ]
+  }
+ },
+ {
+  "id": "dict_ct_label_03",
+  "lop": "qh_truc_thuoc_xuoi",
+  "hoi": [
+   "Michael Jackson có những hãng đĩa nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Epic Records",
+    "Motown"
+   ],
+   "khong": [
+    "thành lập 1 hãng"
+   ]
+  }
+ },
+ {
+  "id": "dict_ct_label_04",
+  "lop": "qh_truc_thuoc_xuoi",
+  "hoi": [
+   "Adele ký với label nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "XL Recordings",
+    "Columbia Records"
+   ],
+   "khong": [
+    "với hãng 3 hãng"
+   ]
+  }
+ },
+ {
+  "id": "dict_ct_quanly_01",
+  "lop": "quan_he_khong_co",
+  "hoi": [
+   "Công ty quản lý của Taylor Swift là gì?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "hãng đĩa"
+   ],
+   "khong": [
+    "hãng 2 hãng"
+   ]
+  }
+ },
+ {
+  "id": "dict_ct_nguoc_dem_01",
+  "lop": "dem",
+  "hoi": [
+   "Big Machine Records có bao nhiêu nghệ sĩ?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "4"
+   ]
+  }
+ },
+ {
+  "id": "dict_ct_khong_dau_01",
+  "lop": "khong_dau",
+  "hoi": [
+   "label cua drake la gi"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Republic Records",
+    "Cash Money Records"
+   ],
+   "khong": [
+    "thành lập"
+   ]
+  }
+ },
+ {
+  "id": "dict_lh_nguoc_01",
+  "lop": "qh_lap_hang_nguoc",
+  "hoi": [
+   "Ai thành lập Roc-A-Fella Records?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Jay-Z"
+   ]
+  }
+ },
+ {
+  "id": "dict_lh_cokhong_01",
+  "lop": "co_khong_sai",
+  "hoi": [
+   "Dr. Dre có phải người sáng lập Aftermath Entertainment không?"
+  ],
+  "kiem": {
+   "khong": [
+    "Có. Dr. Dre trực thuộc"
+   ]
+  }
+ },
+ {
+  "id": "dict_lh_nam_01",
+  "lop": "nam",
+  "hoi": [
+   "Dr. Dre lập Death Row Records năm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "1991"
+   ]
+  }
+ },
+ {
+  "id": "dict_lh_xuoi_01",
+  "lop": "qh_lap_hang_xuoi",
+  "hoi": [
+   "Jay-Z sáng lập hãng nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Roc Nation",
+    "Roc-A-Fella Records"
+   ]
+  }
+ },
+ {
+  "id": "dict_lh_khong_dau_01",
+  "lop": "khong_dau",
+  "hoi": [
+   "ai thanh lap hang death row records"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Dr. Dre"
+   ],
+   "khong": [
+    "Dr. Dre có nghệ sĩ trực thuộc"
+   ]
+  }
+ },
+ {
+  "id": "dict_ts_nam_01",
+  "lop": "nam",
+  "hoi": [
+   "Beyoncé tách nhóm năm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "2006"
+   ]
+  }
+ },
+ {
+  "id": "dict_ts_nhom_01",
+  "lop": "qh_tach_nhom_solo_xuoi",
+  "hoi": [
+   "Harry Styles đi solo sau khi rời nhóm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "One Direction"
+   ],
+   "khong": [
+    "1 nghệ sĩ"
+   ]
+  }
+ },
+ {
+  "id": "dict_ts_dem_01",
+  "lop": "dem",
+  "hoi": [
+   "Bao nhiêu thành viên rời The Beatles để đi solo?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "4"
+   ]
+  }
+ },
+ {
+  "id": "dict_ts_vay_muon_01",
+  "lop": "qh_tach_nhom_solo_nguoc",
+  "hoi": [
+   "One Direction có ai debut solo?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Harry Styles",
+    "Zayn Malik",
+    "Niall Horan"
+   ]
+  }
+ },
+ {
+  "id": "dict_tc_nam_01",
+  "lop": "nam",
+  "hoi": [
+   "Prince kiện Warner Bros. Records năm nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "1993"
+   ]
+  }
+ },
+ {
+  "id": "dict_tc_dem_01",
+  "lop": "dem",
+  "hoi": [
+   "EMI bị bao nhiêu nghệ sĩ kiện?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "9"
+   ]
+  }
+ },
+ {
+  "id": "dict_tc_vay_muon_01",
+  "lop": "qh_tranh_chap_hang_xuoi",
+  "hoi": [
+   "Taylor Swift có lùm xùm với hãng nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Big Machine Records"
+   ]
+  }
+ },
+ {
+  "id": "dict_tv_vai_01",
+  "lop": "qh_thanh_vien_xuoi",
+  "hoi": [
+   "Freddie Mercury hát chính cho ban nhạc nào?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Queen"
+   ],
+   "khong": [
+    "cùng nhóm với"
+   ]
+  }
+ },
+ {
+  "id": "dict_tv_dem_01",
+  "lop": "dem",
+  "hoi": [
+   "Destiny's Child có mấy thành viên?"
+  ],
+  "kiem": {
+   "khong": [
+    "6 nhóm nhạc"
+   ]
+  }
+ },
+ {
+  "id": "dict_tv_vay_muon_01",
+  "lop": "qh_thanh_vien_nguoc",
+  "hoi": [
+   "Line-up của Queen gồm những ai?"
+  ],
+  "kiem": {
+   "co_het": [
+    "Freddie Mercury",
+    "Brian May",
+    "Roger Taylor",
+    "John Deacon"
+   ]
+  }
+ },
+ {
+  "id": "dict_dn_vay_muon_01",
+  "lop": "qh_thuoc_dong_nhac_xuoi",
+  "hoi": [
+   "Genre của Nirvana là gì?"
+  ],
+  "kiem": {
+   "co_het": [
+    "grunge",
+    "alternative rock"
+   ],
+   "khong": [
+    "dòng nhạc alternative rock:"
+   ]
+  }
+ },
+ {
+  "id": "dict_dn_nhom_01",
+  "lop": "qh_thuoc_dong_nhac_nguoc",
+  "hoi": [
+   "Những ban nhạc grunge nào có trong dữ liệu?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Nirvana",
+    "Pearl Jam",
+    "Soundgarden"
+   ]
+  }
+ },
+ {
+  "id": "dict_ht_feat_01",
+  "lop": "quan_he_khong_co",
+  "hoi": [
+   "Drake có collab với Rihanna không?"
+  ],
+  "kiem": {
+   "khong": [
+    "Chưa. Mình chưa thấy ghi nhận Drake từng làm việc cùng Rihanna"
+   ]
+  }
+ },
+ {
+  "id": "dict_ht_cover_01",
+  "lop": "quan_he_khong_co",
+  "hoi": [
+   "Taylor Swift cover bài của ai?"
+  ],
+  "kiem": {
+   "khong": [
+    "viết bài cho Taylor Swift:"
+   ]
+  }
+ },
+ {
+  "id": "dict_ht_cover_02",
+  "lop": "quan_he_khong_co",
+  "hoi": [
+   "Ai cover bài của Bob Dylan?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "cover"
+   ]
+  }
+ },
+ {
+  "id": "dict_nhan_01",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Drake chơi nhạc cụ gì?"
+  ],
+  "kiem": {
+   "khong": [
+    "chơi giọng hát"
+   ]
+  }
+ },
+ {
+  "id": "dict_nhan_02",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Eminem làm nghề gì?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "rapper"
+   ],
+   "khong": [
+    "nghệ sĩ âm nhạc"
+   ]
+  }
+ },
+ {
+  "id": "dict_loc_01",
+  "lop": "liet_ke",
+  "hoi": [
+   "Ca sĩ người Anh nào chịu ảnh hưởng từ Elvis Presley?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Paul McCartney",
+    "Robbie Williams",
+    "Tom Jones",
+    "Harry Styles"
+   ],
+   "khong": [
+    "Neil Young",
+    "Lana Del Rey",
+    "Bruno Mars"
+   ]
+  },
+  "ghi_chu": "Đã kiểm 17/12 trong app/data/thuoc_tinh.json: Paul McCartney, Robbie Williams (cùng Tom Jones, Harry Styles, Dave Gahan, Ian Gillan, Rob Halford) có quoc_tich chứa \"Anh\" (nhãn hiển thị nay là \"Vương quốc Anh\"); Neil Young = Canada, Hoa Kỳ; Lana Del Rey, Bruno Mars = Hoa Kỳ. Bryan Adams = Canada, Vương quốc Anh (được phép xuất hiện)."
+ },
+ {
+  "id": "dict_loc_02",
+  "lop": "liet_ke",
+  "hoi": [
+   "Ai là DJ chịu ảnh hưởng từ Daft Punk?"
+  ],
+  "kiem": {
+   "co_mot": [
+    "Avicii"
+   ],
+   "khong": [
+    "Fall Out Boy",
+    "The Weeknd"
+   ]
+  },
+  "ghi_chu": "Đã kiểm 17/12: trong 5 nghệ sĩ chịu ảnh hưởng từ Daft Punk chỉ Avicii có nghề DJ (thuoc_tinh.nghe_nghiep)."
+ },
+ {
+  "id": "dict_chao_01",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Chào bạn, bạn giúp được gì?"
+  ],
+  "kiem": {
+   "khong": [
+    "thầy trò",
+    "Mỹ Tâm",
+    "Thu Minh",
+    "bài hát của họ"
+   ]
+  }
+ }
+]

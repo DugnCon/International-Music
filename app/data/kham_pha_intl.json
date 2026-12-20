@@ -1,0 +1,624 @@
+{
+ "phien_ban": "intl",
+ "linh_vuc": "intl",
+ "trung_tam": {
+  "so_nguoi": 12390,
+  "top": [
+   {
+    "id": "en:Q1299",
+    "ten": "The Beatles",
+    "tb_buoc": 3.02
+   },
+   {
+    "id": "en:Q5383",
+    "ten": "David Bowie",
+    "tb_buoc": 3.12
+   },
+   {
+    "id": "en:Q2808",
+    "ten": "Elton John",
+    "tb_buoc": 3.14
+   },
+   {
+    "id": "en:Q19848",
+    "ten": "Lady Gaga",
+    "tb_buoc": 3.16
+   },
+   {
+    "id": "en:Q15862",
+    "ten": "Queen",
+    "tb_buoc": 3.17
+   },
+   {
+    "id": "en:Q2331",
+    "ten": "Led Zeppelin",
+    "tb_buoc": 3.18
+   }
+  ],
+  "phan_bo": {
+   "0": 1,
+   "1": 155,
+   "2": 2575,
+   "3": 6958,
+   "4": 2302,
+   "5": 348,
+   "6": 44,
+   "7": 7
+  },
+  "trong_3": 78.2,
+  "trong_4": 96.8
+ },
+ "the_he": [],
+ "du_doan": [
+  {
+   "moc": 10,
+   "so_nguoi": 10671,
+   "cap_moi_sau_moc": 2085,
+   "ngau_nhien_pct": 0.004,
+   "p_at_20": 20.0,
+   "gap_20": 5459.1,
+   "p_at_100": 12.0,
+   "gap_100": 3275.5,
+   "trung": [
+    {
+     "cap": [
+      {
+       "id": "en:Q15615",
+       "ten": "Lil Wayne"
+      },
+      {
+       "id": "en:Q162202",
+       "ten": "Nicki Minaj"
+      }
+     ],
+     "nam": "hợp tác"
+    },
+    {
+     "cap": [
+      {
+       "id": "en:Q282104",
+       "ten": "BigBang (South Korean band)"
+      },
+      {
+       "id": "en:Q495577",
+       "ten": "G-Dragon"
+      }
+     ],
+     "nam": "thành viên"
+    },
+    {
+     "cap": [
+      {
+       "id": "en:Q15123969",
+       "ten": "Sam Smith"
+      },
+      {
+       "id": "en:Q60964",
+       "ten": "Kim Petras"
+      }
+     ],
+     "nam": "hợp tác"
+    },
+    {
+     "cap": [
+      {
+       "id": "en:Q193676",
+       "ten": "Ludacris"
+      },
+      {
+       "id": "en:Q80805",
+       "ten": "DJ Khaled"
+      }
+     ],
+     "nam": "hợp tác"
+    },
+    {
+     "cap": [
+      {
+       "id": "en:Q153996",
+       "ten": "Nena"
+      },
+      {
+       "id": "en:Q739570",
+       "ten": "Nena"
+      }
+     ],
+     "nam": "thành viên"
+    },
+    {
+     "cap": [
+      {
+       "id": "en:Q103651",
+       "ten": "Glenn Miller"
+      },
+      {
+       "id": "en:Q46755",
+       "ten": "Benny Goodman"
+      }
+     ],
+     "nam": "hợp tác"
+    },
+    {
+     "cap": [
+      {
+       "id": "en:Q228909",
+       "ten": "Mary J. Blige"
+      },
+      {
+       "id": "en:Q229379",
+       "ten": "Lil' Kim"
+      }
+     ],
+     "nam": "hợp tác"
+    },
+    {
+     "cap": [
+      {
+       "id": "en:Q156815",
+       "ten": "Mohammed Rafi"
+      },
+      {
+       "id": "en:Q38393",
+       "ten": "Asha Bhosle"
+      }
+     ],
+     "nam": "hợp tác"
+    }
+   ]
+  },
+  {
+   "moc": 20,
+   "so_nguoi": 10088,
+   "cap_moi_sau_moc": 4171,
+   "ngau_nhien_pct": 0.008,
+   "p_at_20": 30.0,
+   "gap_20": 3658.3,
+   "p_at_100": 21.0,
+   "gap_100": 2560.8,
+   "trung": [
+    {
+     "cap": [
+      {
+       "id": "en:Q173637",
+       "ten": "Ice Cube"
+      },
+      {
+       "id": "en:Q6078",
+       "ten": "Dr. Dre"
+      }
+     ],
+     "nam": "sản xuất cho"
+    },
+    {
+     "cap": [
+      {
+       "id": "en:Q193676",
+       "ten": "Ludacris"
+      },
+      {
+       "id": "en:Q80805",
+       "ten": "DJ Khaled"
+      }
+     ],
+     "nam": "hợp tác"
+    },
+    {
+     "cap": [
+      {
+       "id": "en:Q15615",
+       "ten": "Lil Wayne"
+      },
+      {
+       "id": "en:Q193676",
+       "ten": "Ludacris"
+      }
+     ],
+     "nam": "hợp tác"
+    },
+    {
+     "cap": [
+      {
+       "id": "en:Q42402",
+       "ten": "Andrea Bocelli"
+      },
+      {
+       "id": "en:Q77112",
+       "ten": "David Foster"
+      }
+     ],
+     "nam": "viết bài cho"
+    },
+    {
+     "cap": [
+      {
+       "id": "en:Q153996",
+       "ten": "Nena"
+      },
+      {
+       "id": "en:Q739570",
+       "ten": "Nena"
+      }
+     ],
+     "nam": "thành viên"
+    },
+    {
+     "cap": [
+      {
+       "id": "en:Q124179",
+       "ten": "Kiss"
+      },
+      {
+       "id": "en:Q319610",
+       "ten": "Ace Frehley"
+      }
+     ],
+     "nam": "tách nhóm"
+    },
+    {
+     "cap": [
+      {
+       "id": "en:Q272591",
+       "ten": "Daddy Yankee"
+      },
+      {
+       "id": "en:Q966845",
+       "ten": "J Balvin"
+      }
+     ],
+     "nam": "hợp tác"
+    },
+    {
+     "cap": [
+      {
+       "id": "en:Q156815",
+       "ten": "Mohammed Rafi"
+      },
+      {
+       "id": "en:Q38393",
+       "ten": "Asha Bhosle"
+      }
+     ],
+     "nam": "hợp tác"
+    }
+   ]
+  }
+ ],
+ "thay_tro": {
+  "cay": [
+   {
+    "id": "en:Q1299",
+    "ten": "The Beatles",
+    "hoc_tro": 117,
+    "hau_due": 1956
+   },
+   {
+    "id": "en:Q5928",
+    "ten": "Jimi Hendrix",
+    "hoc_tro": 86,
+    "hau_due": 2045
+   },
+   {
+    "id": "en:Q2331",
+    "ten": "Led Zeppelin",
+    "hoc_tro": 81,
+    "hau_due": 1813
+   },
+   {
+    "id": "en:Q101505",
+    "ten": "Deep Purple",
+    "hoc_tro": 74,
+    "hau_due": 1803
+   },
+   {
+    "id": "en:Q5383",
+    "ten": "David Bowie",
+    "hoc_tro": 65,
+    "hau_due": 1803
+   },
+   {
+    "id": "en:Q15920",
+    "ten": "Metallica",
+    "hoc_tro": 63,
+    "hau_due": 1803
+   }
+  ]
+ },
+ "gia_dinh": [
+  [
+   {
+    "id": "en:Q2831",
+    "ten": "Michael Jackson"
+   },
+   {
+    "id": "en:Q131324",
+    "ten": "Janet Jackson"
+   },
+   {
+    "id": "en:Q303",
+    "ten": "Elvis Presley"
+   },
+   {
+    "id": "en:Q317784",
+    "ten": "Jermaine Jackson"
+   },
+   {
+    "id": "en:Q336222",
+    "ten": "Tito Jackson"
+   },
+   {
+    "id": "en:Q44855",
+    "ten": "Jackie Jackson"
+   },
+   {
+    "id": "en:Q319392",
+    "ten": "Marlon Jackson"
+   },
+   {
+    "id": "en:Q237324",
+    "ten": "Lisa Marie Presley"
+   },
+   {
+    "id": "en:Q349461",
+    "ten": "Randy Jackson"
+   },
+   {
+    "id": "en:Q234388",
+    "ten": "Rebbie Jackson"
+   },
+   {
+    "id": "en:Q217427",
+    "ten": "La Toya Jackson"
+   }
+  ],
+  [
+   {
+    "id": "en:Q313013",
+    "ten": "Brian Wilson"
+   },
+   {
+    "id": "en:Q215359",
+    "ten": "Dean Martin"
+   },
+   {
+    "id": "en:Q504920",
+    "ten": "Carl Wilson"
+   },
+   {
+    "id": "en:Q453611",
+    "ten": "Dennis Wilson"
+   },
+   {
+    "id": "en:Q453330",
+    "ten": "Mike Love"
+   },
+   {
+    "id": "en:Q629216",
+    "ten": "Murry Wilson"
+   },
+   {
+    "id": "en:Q3700226",
+    "ten": "Carnie Wilson"
+   },
+   {
+    "id": "en:Q256677",
+    "ten": "Marilyn Wilson"
+   },
+   {
+    "id": "en:Q26761747",
+    "ten": "Ricci Martin"
+   },
+   {
+    "id": "en:Q17305837",
+    "ten": "Deana Martin"
+   }
+  ],
+  [
+   {
+    "id": "en:Q214226",
+    "ten": "Lauryn Hill"
+   },
+   {
+    "id": "en:Q409",
+    "ten": "Bob Marley"
+   },
+   {
+    "id": "en:Q310796",
+    "ten": "Damian Marley"
+   },
+   {
+    "id": "en:Q199418",
+    "ten": "Ziggy Marley"
+   },
+   {
+    "id": "en:Q21621948",
+    "ten": "Skip Marley"
+   },
+   {
+    "id": "en:Q1939373",
+    "ten": "Rohan Marley"
+   },
+   {
+    "id": "en:Q124488549",
+    "ten": "YG Marley"
+   },
+   {
+    "id": "en:Q450423",
+    "ten": "Rita Marley"
+   },
+   {
+    "id": "en:Q468677",
+    "ten": "Stephen Marley"
+   },
+   {
+    "id": "en:Q741513",
+    "ten": "Ky-Mani Marley"
+   }
+  ],
+  [
+   {
+    "id": "en:Q156347",
+    "ten": "Lata Mangeshkar"
+   },
+   {
+    "id": "en:Q38393",
+    "ten": "Asha Bhosle"
+   },
+   {
+    "id": "en:Q3288794",
+    "ten": "Usha Mangeshkar"
+   },
+   {
+    "id": "en:Q5250040",
+    "ten": "Deenanath Mangeshkar"
+   },
+   {
+    "id": "en:Q5923672",
+    "ten": "Hridaynath Mangeshkar"
+   },
+   {
+    "id": "en:Q3351160",
+    "ten": "Rahul Dev Burman"
+   },
+   {
+    "id": "en:Q6807586",
+    "ten": "Meena Khadikar"
+   }
+  ]
+ ],
+ "cau_noi": [
+  {
+   "id": "en:Q156049",
+   "ten": "Manowar",
+   "roi": 48,
+   "vi_du_roi": [
+    "Korpiklaani",
+    "Henri Sorvali",
+    "Karl Logan",
+    "Eric Adams"
+   ]
+  },
+  {
+   "id": "en:Q156347",
+   "ten": "Lata Mangeshkar",
+   "roi": 33,
+   "vi_du_roi": [
+    "Kalyanji–Anandji",
+    "Kalyanji Virji Shah",
+    "Husnlal Bhagatram",
+    "Usha Khanna"
+   ]
+  },
+  {
+   "id": "en:Q2050788",
+   "ten": "Shreya Ghoshal",
+   "roi": 30,
+   "vi_du_roi": [
+    "Sajid-Wajid",
+    "K. S. Chithra",
+    "Jubin Nautiyal",
+    "Nikhil-Vinay"
+   ]
+  },
+  {
+   "id": "en:Q189382",
+   "ten": "King Crimson",
+   "roi": 29,
+   "vi_du_roi": [
+    "Pat Mastelotto",
+    "Mr. Mister",
+    "Richard Page",
+    "Boz Burrell"
+   ]
+  },
+  {
+   "id": "en:Q254138",
+   "ten": "Slipknot",
+   "roi": 25,
+   "vi_du_roi": [
+    "City Morgue",
+    "ZillaKami",
+    "Donnie Steele",
+    "Chris Fehn"
+   ]
+  },
+  {
+   "id": "en:Q485039",
+   "ten": "Deftones",
+   "roi": 24,
+   "vi_du_roi": [
+    "Stephen Carpenter",
+    "Abe Cunningham",
+    "Frank Delgado",
+    "Sergio Vega (bassist)"
+   ]
+  }
+ ],
+ "giai": [
+  {
+   "id": "en:Q351061",
+   "ten": "Ryan Tedder",
+   "so_chuoi": 57,
+   "vi_du": [
+    "Birdy",
+    "Maroon 5",
+    "Charlie Puth",
+    "Jesse McCartney"
+   ]
+  },
+  {
+   "id": "en:Q323470",
+   "ten": "RedOne",
+   "so_chuoi": 57,
+   "vi_du": [
+    "Little Boots",
+    "A-Teens",
+    "The Band Perry",
+    "Cross Gene"
+   ]
+  },
+  {
+   "id": "en:Q179257",
+   "ten": "Timbaland",
+   "so_chuoi": 48,
+   "vi_du": [
+    "Flo Rida",
+    "Tiziano Ferro",
+    "Nicole Wray",
+    "Chris Cornell"
+   ]
+  },
+  {
+   "id": "en:Q587361",
+   "ten": "Rick Rubin",
+   "so_chuoi": 40,
+   "vi_du": [
+    "Slayer",
+    "ZZ Top",
+    "Ours",
+    "Brandi Carlile"
+   ]
+  },
+  {
+   "id": "en:Q313092",
+   "ten": "Trevor Horn",
+   "so_chuoi": 32,
+   "vi_du": [
+    "Mike Oldfield",
+    "Belle and Sebastian",
+    "T.A.T.u.",
+    "Tina Turner"
+   ]
+  },
+  {
+   "id": "en:Q77112",
+   "ten": "David Foster",
+   "so_chuoi": 31,
+   "vi_du": [
+    "Jake Zyrus",
+    "Madonna",
+    "Alice Cooper",
+    "Donna Summer"
+   ]
+  }
+ ]
+}

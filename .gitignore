@@ -1,0 +1,210 @@
+# ---- Bí mật ----
+.env
+*.env
+
+# ---- File của trợ lý AI, không đưa lên ----
+CLAUDE.md
+**/CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# ---- Ghi chú nội bộ, tài liệu đề bài, bản nháp ----
+WORKLOG.md
+docs/de_bai/Topic.md
+docs/de_bai/Requirements.md
+docs/de_bai/Requirement-2.md
+docs/de_bai/Requirement-3.txt
+docs/de_bai/feature engineering.md
+
+# ---- Dữ liệu ----
+# Không đưa lên: dump (1,2 GB), SQLite (2,7 GB), file thăm dò của bản cũ.
+# Đưa lên: wikitext gốc của các trang được dùng (data/raw), danh sách entity
+# và dữ liệu từng bước (cấu trúc, v2, v3, v4). Xem data/README.md.
+data/*
+!data/README.md
+!data/raw/
+!data/interim/
+data/interim/*
+!data/interim/entities.jsonl
+# bản chốt (graph v18): lược đồ cuối + bản trước lược đồ (bộ chấm dùng)
+!data/clean/
+data/clean/*
+!data/clean/v18/
+!data/clean/v18_pre_schema/
+!data/clean/v21/
+!data/clean/v21_pre_schema/
+!data/clean/v22/
+!data/clean/v22_pre_schema/
+!data/clean/v23/
+!data/clean/v23_pre_schema/
+!data/clean/v24/
+!data/clean/v24_pre_schema/
+!data/clean/v25/
+!data/clean/v25_pre_schema/
+!data/clean/v26/
+!data/clean/v26_pre_schema/
+!data/clean/v27/
+!data/clean/v27_pre_schema/
+!data/clean/v34/
+!data/clean/v35/
+!data/clean/v36/
+!data/clean/v37/
+!data/clean/v38/
+# lưu trữ các bản cũ: chỉ đưa lên các bước đầu (cấu trúc, v2, v3, v4) để xem dữ liệu đổi qua từng bước
+!data/luu_tru/
+data/luu_tru/*
+!data/luu_tru/nodes.csv
+!data/luu_tru/edges.csv
+!data/luu_tru/v2/
+!data/luu_tru/v3/
+!data/luu_tru/v4/
+data/luu_tru/v2/edges_v2.csv
+!data/llm/
+
+# ---- Neo4j: dữ liệu database và plugin (~600 MB) ----
+neo4j/
+
+# ---- Log, code thăm dò cũ ----
+# logs/ không đưa lên, TRỪ nhãn chuẩn (gold) mà bộ chấm eval/gold_v2/score.py cần:
+# nhãn hai người cùng gán (chung_*), nhãn chỉ một người gán (chi_*), quyết định phản biện chéo (phanbien_*), tập test niêm phong.
+logs/*
+!logs/gold_v*/
+logs/gold_v*/*
+!logs/gold_v*/out/
+logs/gold_v*/out/*
+!logs/gold_v*/out/chung_*.jsonl
+!logs/gold_v*/out/chi_*.jsonl
+!logs/gold_v*/out/phanbien_*.jsonl
+!logs/gold_v*/sealed_test/
+!logs/gold_v5/dev_bo.json
+legacy/
+
+# ---- Báo cáo: chỉ giữ kết quả cuối của v4 ----
+reports/*
+!reports/v35/
+!reports/structure_v4.md
+!reports/structure_v4.json
+!reports/eval_test_v4_seed3.md
+!reports/integrity_v4.md
+!reports/purity_v4.md
+!reports/refine_v4.md
+!reports/bao_cao_du_lieu.md
+!reports/cypher/
+!reports/sang_loc/
+reports/sang_loc/*
+!reports/sang_loc/vd1_tong_hop.csv
+!reports/sang_loc/vd1_alias_tong_hop.csv
+!reports/sang_loc/vd2_quyet_dinh.csv
+!reports/sang_loc/vd3_quyet_dinh.csv
+!reports/sang_loc/xu_ly_nhiem_vu.md
+# (reports/runs/, reports/artifacts/, reports/precision/, reports/research/ bị bỏ qua)
+
+# ---- Đánh giá: bỏ output thô của các lượt chấm và bảng điểm dev cũ ----
+eval/judge_runs/
+eval/samples/*_score.md
+
+# ---- Python, công cụ ----
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# ---- Thư mục dựng lại pipeline (run_v14.sh) ----
+build/
+.kaggle/
+app/.pid
+external/
+ndakg_nhac/kaggle/build/
+ndakg_nhac/output/kaggle/
+ndakg_nhac/output/kaggle_doan/
+ndakg_nhac/output/offline/
+app/.pid_client
+
+# hỏi đáp: dấu mở tập test niêm phong
+eval/hoi_dap/.mo_test
+# kho đoạn văn (dựng lại: python tools/doan_van.py)
+app/data/doan_van.jsonl
+data/hoi_thoai_state/
+.claude_wt_v31/
+
+# ---- Chỉ mục vector (dựng lại bằng app/offline/xay_chi_muc.py, vượt 100 MB) ----
+app/data/chi_muc/vec.npy
+app/data/chi_muc/bo_dem/vec.f16
+*.bak_*
+__pycache__/
+!data/overrides.yaml
+
+# ---- Bản phát hành (release-v3): chỉ đưa code + dữ liệu ----
+# log, kết quả đánh giá, báo cáo, ghi chú tinh chỉnh và ghi chú .md riêng không đưa lên (giữ README.md)
+logs/
+reports/
+eval/**/results/
+eval/**/*.cham.json
+docs/**/*.md
+/*.md
+!/README.md
+!**/README.md
+WORKLOG.md
+research_notes*/
+*.log
+*.tmp
+*.bak*
+app/data/thong_ke.json
+
+# ban demo cu (repo rieng, khong day)
+/gk-release/
+/gk-prod/
+
+# ---- Trao đổi với trợ lý / ghi chú làm việc nội bộ (không đưa lên) ----
+.claude/
+.claude_wt*/
+CLAUDE.md
+**/CLAUDE.md
+AGENTS.md
+.opencode/
+opencode.db*
+WORKLOG.md
+**/WORKLOG.md
+research_notes*/
+work/
+backups/
+tmp/
+logs/
+*.bak*
+intl/PROGRESS.md
+intl/GIAI_DOAN_BAO_CAO.md
+intl/TONG_HOP_SLIDE.md
+intl/PHUONG_PHAP.md
+intl/APP_PORT_PLAN.md
+intl/APP_SWITCH_RUNBOOK.md
+intl/REVIEW2_RULES_core1.md
+docs/slides/
+.kaggle/
+
+# ---- release-v4: đồ thị quốc tế ----
+app/data/doan_van_intl.jsonl
+app/data/chi_muc_intl/doan.jsonl
+app/data/chi_muc/doan.jsonl
+!release/du_lieu_intl_v4.tar.xz
+
+# ---- chỉ đẩy source + data: tài liệu / báo cáo số đo để ở máy ----
+/tai_lieu/
+/TAI_LIEU_DU_LIEU.md
+/reports/
+/docs/
+/WORKLOG.md
+/intl/PROGRESS.md
+/intl/GIAI_DOAN_BAO_CAO.md
+/intl/RUNS*.md
+
+# ---- release-v4: không đưa dữ liệu Nhạc Việt ----
+/data/
+/release/du_lieu_v38*
+/release/du_lieu_tat_ca_v38*
+
+/tests/intl/ket_qua/
+!release/du_lieu_dung_lai_intl_v4.tar.xz

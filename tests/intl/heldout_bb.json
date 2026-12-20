@@ -1,0 +1,1371 @@
+[
+ {
+  "id": "bb_r01",
+  "lop": "rel_TRUYEN_CAM_HUNG_xuoi",
+  "hoi": [
+   "Adele lấy cảm hứng từ những nghệ sĩ nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "15 influences (Amy Winehouse, Lauryn Hill, Pink...)"
+  }
+ },
+ {
+  "id": "bb_r02",
+  "lop": "rel_TRUYEN_CAM_HUNG_nguoc",
+  "hoi": [
+   "Những ai coi Whitney Houston là thần tượng?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "38 artists inspired by Whitney Houston"
+  }
+ },
+ {
+  "id": "bb_r03",
+  "lop": "rel_SAN_XUAT_CHO_xuoi",
+  "hoi": [
+   "Dr. Dre từng làm nhà sản xuất cho những rapper nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "22 SAN_XUAT_CHO targets; app filtered to 18 rappers (dropped Mary J. Blige, N.W.A, D12, G-Unit) but kept Gwen Stefani"
+  }
+ },
+ {
+  "id": "bb_r04",
+  "lop": "rel_SAN_XUAT_CHO_nguoc",
+  "hoi": [
+   "Album của Adele do ai sản xuất?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Producers of Adele: Ryan Tedder, Mark Ronson, Rick Rubin (SAN_XUAT_CHO <-)"
+  }
+ },
+ {
+  "id": "bb_r05",
+  "lop": "rel_TRANH_CHAP_HANG_xuoi",
+  "hoi": [
+   "Prince từng có mâu thuẫn với hãng đĩa nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Warner Bros. Records (1993)"
+  }
+ },
+ {
+  "id": "bb_r06",
+  "lop": "rel_TRANH_CHAP_HANG_nguoc",
+  "hoi": [
+   "Hãng Big Machine Records từng xảy ra tranh chấp với ca sĩ nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Taylor Swift (2019)"
+  }
+ },
+ {
+  "id": "bb_r07",
+  "lop": "rel_TACH_NHOM_SOLO_xuoi",
+  "hoi": [
+   "Harry Styles rời nhóm nào để hoạt động solo?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "One Direction (2016)"
+  }
+ },
+ {
+  "id": "bb_r08",
+  "lop": "rel_TACH_NHOM_SOLO_nguoc",
+  "hoi": [
+   "Có ai rời Genesis để đi hát riêng không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Peter Gabriel, Phil Collins, Steve Hackett"
+  }
+ },
+ {
+  "id": "bb_r09",
+  "lop": "rel_SANG_TAC_xuoi",
+  "hoi": [
+   "Ed Sheeran đã viết nhạc cho những ca sĩ nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "9 SANG_TAC targets: + BTS, One Direction, DJ Snake"
+  }
+ },
+ {
+  "id": "bb_r10",
+  "lop": "rel_SANG_TAC_nguoc",
+  "hoi": [
+   "Ai là người sáng tác cho Billie Eilish?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Finneas O'Connell"
+  }
+ },
+ {
+  "id": "bb_r11",
+  "lop": "rel_LAP_HANG_xuoi",
+  "hoi": [
+   "Dr. Dre lập ra những hãng đĩa nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Death Row Records 1991, Aftermath 1996"
+  }
+ },
+ {
+  "id": "bb_r12",
+  "lop": "rel_LAP_HANG_nguoc",
+  "hoi": [
+   "Def Jam Recordings do ai sáng lập?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Rick Rubin 1984"
+  }
+ },
+ {
+  "id": "bb_r13",
+  "lop": "rel_TRUC_THUOC_xuoi",
+  "hoi": [
+   "Billie Eilish đang ký với label nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Darkroom, Interscope (2016)"
+  }
+ },
+ {
+  "id": "bb_r14",
+  "lop": "rel_TRUC_THUOC_nguoc",
+  "hoi": [
+   "Những nghệ sĩ nào thuộc YG Entertainment?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "14 artists"
+  }
+ },
+ {
+  "id": "bb_r15",
+  "lop": "rel_THANH_VIEN_xuoi",
+  "hoi": [
+   "Dave Grohl từng chơi trong những ban nhạc nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Nirvana, Foo Fighters, QOTSA"
+  }
+ },
+ {
+  "id": "bb_r16",
+  "lop": "rel_THANH_VIEN_nguoc",
+  "hoi": [
+   "Linkin Park có những thành viên nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "8 members"
+  }
+ },
+ {
+  "id": "bb_r17",
+  "lop": "rel_HOP_TAC_xuoi",
+  "hoi": [
+   "Mylène Farmer đã cộng tác với những ai?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "HOP_TAC: Sting, Seal, Alizée (+SANG_TAC Alizée)"
+  }
+ },
+ {
+  "id": "bb_r18",
+  "lop": "rel_HOP_TAC_nguoc",
+  "hoi": [
+   "Những nghệ sĩ nào từng hợp tác với Johnny Hallyday?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "8 collaborators"
+  }
+ },
+ {
+  "id": "bb_r19",
+  "lop": "rel_NGUOI_THAN_xuoi",
+  "hoi": [
+   "Miley Cyrus có người thân nào cũng làm nhạc?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "edges: Billy Ray Cyrus, Noah Cyrus; profile adds Liam Hemsworth, Maxx Morando, Tish Cyrus"
+  }
+ },
+ {
+  "id": "bb_r20",
+  "lop": "rel_NGUOI_THAN_nguoc",
+  "hoi": [
+   "Vợ của Kurt Cobain là ai?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Courtney Love"
+  }
+ },
+ {
+  "id": "bb_r21",
+  "lop": "rel_THUOC_DONG_NHAC_xuoi",
+  "hoi": [
+   "Billie Eilish theo dòng nhạc nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "alternative pop, indie pop, electropop"
+  }
+ },
+ {
+  "id": "bb_r22",
+  "lop": "rel_THUOC_DONG_NHAC_nguoc",
+  "hoi": [
+   "Kể tên các nghệ sĩ, ban nhạc grunge."
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "18 grunge nodes"
+  }
+ },
+ {
+  "id": "bb_y01",
+  "lop": "yesno_dung",
+  "hoi": [
+   "Rick Rubin có sản xuất cho Adele không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "yes"
+  }
+ },
+ {
+  "id": "bb_y02",
+  "lop": "yesno_sai",
+  "hoi": [
+   "Adele có từng sản xuất cho Rick Rubin không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "no: edge is Rick Rubin→Adele, Adele never produced for Rick Rubin"
+  }
+ },
+ {
+  "id": "bb_y03",
+  "lop": "yesno_dung",
+  "hoi": [
+   "Dave Grohl có phải thành viên Foo Fighters không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "yes 1994"
+  }
+ },
+ {
+  "id": "bb_y04",
+  "lop": "yesno_sai",
+  "hoi": [
+   "Kurt Cobain có phải thành viên của Foo Fighters không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "no (Foo Fighters influenced by Kurt Cobain)"
+  }
+ },
+ {
+  "id": "bb_y05",
+  "lop": "yesno_dung",
+  "hoi": [
+   "Eminem có chịu ảnh hưởng của Dr. Dre không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "yes"
+  }
+ },
+ {
+  "id": "bb_y06",
+  "lop": "yesno_sai",
+  "hoi": [
+   "Dr. Dre có chịu ảnh hưởng từ Eminem không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "no"
+  }
+ },
+ {
+  "id": "bb_y07",
+  "lop": "yesno_dung",
+  "hoi": [
+   "Billie Eilish và Finneas có phải anh em ruột không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "siblings"
+  }
+ },
+ {
+  "id": "bb_y08",
+  "lop": "yesno_dung",
+  "hoi": [
+   "Bruno Mars có viết bài cho Adele không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "yes (All I Ask)"
+  }
+ },
+ {
+  "id": "bb_y09",
+  "lop": "yesno_dung",
+  "hoi": [
+   "Coldplay có ký với Parlophone không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "yes"
+  }
+ },
+ {
+  "id": "bb_y10",
+  "lop": "yesno_sai",
+  "hoi": [
+   "Coldplay có ký với Def Jam không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "no (Def Jam Recordings exists; Coldplay not signed)"
+  }
+ },
+ {
+  "id": "bb_y11",
+  "lop": "yesno_dung",
+  "hoi": [
+   "Taylor Swift có từng tranh chấp với Big Machine không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "yes (2019)"
+  }
+ },
+ {
+  "id": "bb_y12",
+  "lop": "yesno_sai",
+  "hoi": [
+   "Harry Styles có tách khỏi BTS để solo không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "no (Harry Styles left One Direction)"
+  }
+ },
+ {
+  "id": "bb_w01",
+  "lop": "ai_khac",
+  "hoi": [
+   "Ai sản xuất cho Whitney Houston?",
+   "Còn ai khác nữa không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "13 producers",
+   "1": "no more producers beyond the 13 listed"
+  }
+ },
+ {
+  "id": "bb_w02",
+  "lop": "ai_khac",
+  "hoi": [
+   "Ngoài Rick Rubin ra, còn ai sản xuất cho Ed Sheeran?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Skrillex, John Mayer, Johnny McDaid, Pharrell Williams, Ryan Tedder, Boi-1da"
+  }
+ },
+ {
+  "id": "bb_w03",
+  "lop": "dem",
+  "hoi": [
+   "Linkin Park có tổng cộng bao nhiêu thành viên?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "8"
+  }
+ },
+ {
+  "id": "bb_w04",
+  "lop": "dem",
+  "hoi": [
+   "Ed Sheeran đã viết bài cho bao nhiêu nghệ sĩ?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "9"
+  }
+ },
+ {
+  "id": "bb_w05",
+  "lop": "dem",
+  "hoi": [
+   "Dr. Dre sản xuất cho bao nhiêu người?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "22"
+  }
+ },
+ {
+  "id": "bb_w06",
+  "lop": "dem",
+  "hoi": [
+   "Jay-Z đã lập bao nhiêu hãng đĩa?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "4"
+  }
+ },
+ {
+  "id": "bb_w07",
+  "lop": "nhieu_nhat",
+  "hoi": [
+   "Hãng đĩa nào có nhiều nghệ sĩ ký hợp đồng nhất?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Columbia Records (285), Atlantic (198), UMG (174)"
+  }
+ },
+ {
+  "id": "bb_w08",
+  "lop": "nhieu_nhat",
+  "hoi": [
+   "Ai là người truyền cảm hứng cho nhiều nghệ sĩ nhất?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "The Beatles (113), Led Zeppelin (78), David Bowie (66)"
+  }
+ },
+ {
+  "id": "bb_w09",
+  "lop": "nhieu_nhat",
+  "hoi": [
+   "Nhà sản xuất nào làm việc với nhiều nghệ sĩ nhất?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Timbaland (63), Rick Rubin (59), Ryan Tedder (48)"
+  }
+ },
+ {
+  "id": "bb_w10",
+  "lop": "nhieu_nhat",
+  "hoi": [
+   "Ai rời nhóm để solo nhiều lần nhất?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "tie at 2: Paul McCartney, John Sykes, David Coverdale, Melissa Auf der Maur"
+  }
+ },
+ {
+  "id": "bb_w11",
+  "lop": "nhieu_nhat",
+  "hoi": [
+   "Thể loại nhạc nào có nhiều nghệ sĩ nhất?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "pop music (571)"
+  }
+ },
+ {
+  "id": "bb_w12",
+  "lop": "nhieu_nhat",
+  "hoi": [
+   "Ban nhạc nào có nhiều thành viên nhất?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Deep Purple / Exo / Linkin Park / Twice (8)"
+  }
+ },
+ {
+  "id": "bb_c01",
+  "lop": "so_sanh",
+  "hoi": [
+   "So sánh Eminem và Dr. Dre"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Dr. Dre produced & wrote for Eminem, Eminem influenced by Dre, both on Interscope/Aftermath, Dre founded Aftermath"
+  }
+ },
+ {
+  "id": "bb_c02",
+  "lop": "diem_chung",
+  "hoi": [
+   "Adele và Billie Eilish có điểm gì chung?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "direct: Billie influenced by Adele; common: influence Amy Winehouse, producer Mark Ronson"
+  }
+ },
+ {
+  "id": "bb_c03",
+  "lop": "diem_chung",
+  "hoi": [
+   "Coldplay và Linkin Park có cùng ký với hãng đĩa nào không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "no shared label"
+  }
+ },
+ {
+  "id": "bb_c04",
+  "lop": "so_sanh",
+  "hoi": [
+   "Ai lớn tuổi hơn, Drake hay Bruno Mars?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Bruno Mars (1985) older"
+  }
+ },
+ {
+  "id": "bb_c05",
+  "lop": "diem_chung",
+  "hoi": [
+   "Nirvana và Coldplay cùng chơi thể loại nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "alternative rock"
+  }
+ },
+ {
+  "id": "bb_c06",
+  "lop": "diem_chung",
+  "hoi": [
+   "Ed Sheeran và Bruno Mars có chung nhà sản xuất nào không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "no shared producer"
+  }
+ },
+ {
+  "id": "bb_c07",
+  "lop": "diem_chung",
+  "hoi": [
+   "Prince và Seal cùng chịu ảnh hưởng từ những ai?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "common influences: The Beatles, Stevie Wonder, Jimi Hendrix"
+  }
+ },
+ {
+  "id": "bb_c08",
+  "lop": "so_sanh",
+  "hoi": [
+   "Rihanna và Beyoncé, ai có nhiều nhà sản xuất hơn?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "producers of Rihanna 11 vs Beyoncé 15"
+  }
+ },
+ {
+  "id": "bb_n01",
+  "lop": "nam",
+  "hoi": [
+   "Những ai gia nhập Linkin Park sau năm 2000?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Emily Armstrong, Colin Brittain (2024)"
+  }
+ },
+ {
+  "id": "bb_n02",
+  "lop": "nam",
+  "hoi": [
+   "Dr. Dre sản xuất cho những ai sau năm 2005?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Kendrick Lamar 2011, Eminem 2009, CeeLo Green 2022, Snoop Dogg 2024"
+  }
+ },
+ {
+  "id": "bb_n03",
+  "lop": "nam",
+  "hoi": [
+   "Những nghệ sĩ nào rời nhóm để solo trước năm 1975?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "36 TACH_NHOM_SOLO edges before 1975 (Beatles members 1970, Bob Marley 1974, Brian Eno 1973...)"
+  }
+ },
+ {
+  "id": "bb_n04",
+  "lop": "nam",
+  "hoi": [
+   "Những hãng đĩa nào được nghệ sĩ thành lập sau năm 2010?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "29 labels founded after 2010 (OVO Sound 2012, XO 2011, Cactus Jack 2017...)"
+  }
+ },
+ {
+  "id": "bb_n05",
+  "lop": "nam",
+  "hoi": [
+   "Ca sĩ nào sinh sau năm 2000?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "10 people born after 2000 (Billie Eilish 2001, Olivia Rodrigo 2003, Tate McRae 2003...)"
+  }
+ },
+ {
+  "id": "bb_n06",
+  "lop": "nam",
+  "hoi": [
+   "Taylor Swift tranh chấp với Big Machine năm nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "2019"
+  }
+ },
+ {
+  "id": "bb_n07",
+  "lop": "nam",
+  "hoi": [
+   "Dave Grohl vào Nirvana năm nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "1990 (edge tu_nam)"
+  }
+ },
+ {
+  "id": "bb_n08",
+  "lop": "nam",
+  "hoi": [
+   "Những vụ tranh chấp với hãng đĩa nào xảy ra sau năm 2015?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "12 disputes after 2015 (Taylor Swift–Big Machine 2019, Drake–UMG 2025...)"
+  }
+ },
+ {
+  "id": "bb_k01",
+  "lop": "khong_dau_long",
+  "hoi": [
+   "ai san xuat nhac cho billie eilish vay"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Mark Ronson, Finneas"
+  }
+ },
+ {
+  "id": "bb_k02",
+  "lop": "khong_dau_long",
+  "hoi": [
+   "linkin park co nhung thanh vien nao"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "8"
+  }
+ },
+ {
+  "id": "bb_k03",
+  "lop": "khong_dau_long",
+  "hoi": [
+   "Ed Shereen viết bài cho ai?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Ed Sheeran → 9 artists"
+  }
+ },
+ {
+  "id": "bb_k04",
+  "lop": "khong_dau_long",
+  "hoi": [
+   "Bilie Elish thuộc label nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "typo resolved"
+  }
+ },
+ {
+  "id": "bb_k05",
+  "lop": "khong_dau_long",
+  "hoi": [
+   "who influenced Eminem vậy bro?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "12"
+  }
+ },
+ {
+  "id": "bb_k06",
+  "lop": "khong_dau_long",
+  "hoi": [
+   "Dr Dre đã produce cho những ai?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "22"
+  }
+ },
+ {
+  "id": "bb_k07",
+  "lop": "khong_dau_long",
+  "hoi": [
+   "nhóm BTS có mấy mem?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "7"
+  }
+ },
+ {
+  "id": "bb_k08",
+  "lop": "khong_dau_long",
+  "hoi": [
+   "dòng nhạc của coldplay là gì z"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "pop, alternative rock"
+  }
+ },
+ {
+  "id": "bb_k09",
+  "lop": "khong_dau_long",
+  "hoi": [
+   "Kurt Cobain's wife là ai?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Courtney Love"
+  }
+ },
+ {
+  "id": "bb_k10",
+  "lop": "khong_dau_long",
+  "hoi": [
+   "Rihana ký hợp đồng với hãng nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "3 labels"
+  }
+ },
+ {
+  "id": "bb_k11",
+  "lop": "khong_dau_long",
+  "hoi": [
+   "mylene farmer collab vs ai"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Sting, Seal, Alizée"
+  }
+ },
+ {
+  "id": "bb_k12",
+  "lop": "khong_dau_long",
+  "hoi": [
+   "Coldplay bị influence bởi những band nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "7 bands among 11 influences (people correctly filtered out)"
+  }
+ },
+ {
+  "id": "bb_t01",
+  "lop": "ten_mo_ho",
+  "hoi": [
+   "Prince chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "13"
+  }
+ },
+ {
+  "id": "bb_t02",
+  "lop": "ten_mo_ho",
+  "hoi": [
+   "Queen gồm những thành viên nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "4 members"
+  }
+ },
+ {
+  "id": "bb_t03",
+  "lop": "ten_mo_ho",
+  "hoi": [
+   "Queen sinh năm nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "ambiguous: Queen Latifah (person, b. 1970) vs Queen band (formed 1970)"
+  }
+ },
+ {
+  "id": "bb_t04",
+  "lop": "ten_mo_ho",
+  "hoi": [
+   "Drake ký với hãng đĩa nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "4 labels"
+  }
+ },
+ {
+  "id": "bb_t05",
+  "lop": "ten_mo_ho",
+  "hoi": [
+   "Pink chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Pink (singer) 8"
+  }
+ },
+ {
+  "id": "bb_t06",
+  "lop": "ten_mo_ho",
+  "hoi": [
+   "P!nk đã viết bài cho ai?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Kelly Clarkson, Adam Lambert"
+  }
+ },
+ {
+  "id": "bb_t07",
+  "lop": "ten_mo_ho",
+  "hoi": [
+   "Seal đã ký với hãng nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "8 targets in graph incl. \"Heidi Klum\", \"Leni Klum\" typed CONG_TY"
+  }
+ },
+ {
+  "id": "bb_t08",
+  "lop": "ten_mo_ho",
+  "hoi": [
+   "Jay-Z sáng lập những hãng thu âm nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "4 founded labels"
+  }
+ },
+ {
+  "id": "bb_t09",
+  "lop": "ten_mo_ho",
+  "hoi": [
+   "Ai là thành viên của AC/DC?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "6 members"
+  }
+ },
+ {
+  "id": "bb_t10",
+  "lop": "ten_mo_ho",
+  "hoi": [
+   "Marilyn Manson thuộc ban nhạc nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "person Marilyn Manson is member of band Marilyn Manson"
+  }
+ },
+ {
+  "id": "bb_t11",
+  "lop": "ten_mo_ho",
+  "hoi": [
+   "Ban nhạc Marilyn Manson chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "19"
+  }
+ },
+ {
+  "id": "bb_t12",
+  "lop": "ten_mo_ho",
+  "hoi": [
+   "Selena chơi thể loại nhạc gì?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Selena (Quintanilla) 8 genres"
+  }
+ },
+ {
+  "id": "bb_t13",
+  "lop": "ten_mo_ho",
+  "hoi": [
+   "Selena Gomez ký với hãng nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "3 labels"
+  }
+ },
+ {
+  "id": "bb_p01",
+  "lop": "dai_tu",
+  "hoi": [
+   "Billie Eilish sinh năm nào?",
+   "Cô ấy ký với hãng nào?",
+   "Anh trai cô ấy là ai?",
+   "Anh ấy sản xuất cho những ai?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "18/12/2001",
+   "1": "",
+   "2": "Finneas (brother)",
+   "3": "10"
+  }
+ },
+ {
+  "id": "bb_p02",
+  "lop": "dai_tu",
+  "hoi": [
+   "Ai là thành viên Coldplay?",
+   "Nhóm đó chịu ảnh hưởng từ ai?",
+   "Còn Linkin Park thì sao?",
+   "Quay lại Coldplay, họ ký với hãng nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "4",
+   "1": "11",
+   "2": "26 (switch to Linkin Park, relation kept)",
+   "3": "5 labels"
+  }
+ },
+ {
+  "id": "bb_p03",
+  "lop": "dai_tu",
+  "hoi": [
+   "Dr. Dre lập hãng đĩa nào?",
+   "Ông ấy từng tranh chấp với hãng nào?",
+   "Còn Eminem thì sao?",
+   "Thế người lúc nãy, Dr. Dre ấy, sinh năm nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "",
+   "1": "Death Row, Triple X (1996)",
+   "2": "Eminem has no TRANH_CHAP_HANG",
+   "3": "1965"
+  }
+ },
+ {
+  "id": "bb_p04",
+  "lop": "dai_tu",
+  "hoi": [
+   "Harry Styles rời nhóm nào?",
+   "Nhóm đó có những thành viên nào?",
+   "Ai trong số họ chịu ảnh hưởng từ Ed Sheeran?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "",
+   "1": "5",
+   "2": "Louis Tomlinson (only 1D member influenced by Ed Sheeran)"
+  }
+ },
+ {
+  "id": "bb_p05",
+  "lop": "dai_tu",
+  "hoi": [
+   "Drake chịu ảnh hưởng từ ai?",
+   "Còn ai chịu ảnh hưởng của anh ấy?",
+   "Rihanna thì sao?",
+   "Quay lại Drake, anh ta lập hãng nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "6",
+   "1": "5",
+   "2": "who is influenced by Rihanna (19: Billie Eilish, Doja Cat, Ed Sheeran...)",
+   "3": "OVO Sound 2012"
+  }
+ },
+ {
+  "id": "bb_s01",
+  "lop": "sua_lai",
+  "hoi": [
+   "Marilyn Manson chịu ảnh hưởng từ ai?",
+   "Không, ý mình là ban nhạc Marilyn Manson"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "clarification person vs band (reasonable)",
+   "1": "band influences 19"
+  }
+ },
+ {
+  "id": "bb_s02",
+  "lop": "sua_lai",
+  "hoi": [
+   "Queen chịu ảnh hưởng từ ai?",
+   "Không phải ban nhạc, ý mình là Queen Latifah"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Queen band influences 11",
+   "1": "Queen Latifah influenced by LL Cool J, Public Enemy"
+  }
+ },
+ {
+  "id": "bb_s03",
+  "lop": "sua_lai",
+  "hoi": [
+   "Selena thuộc dòng nhạc nào?",
+   "Ý mình là Selena Gomez cơ"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "",
+   "1": "6 genres"
+  }
+ },
+ {
+  "id": "bb_s04",
+  "lop": "sua_lai",
+  "hoi": [
+   "Ai sản xuất cho Adele?",
+   "Nhầm, ý mình là ai viết bài cho Adele"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "3 producers",
+   "1": "5 writers"
+  }
+ },
+ {
+  "id": "bb_o01",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Sơn Tùng M-TP chịu ảnh hưởng từ ai?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "not in graph (Vietnamese artist)"
+  }
+ },
+ {
+  "id": "bb_o02",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Mỹ Tâm ký hợp đồng với hãng nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "not in graph"
+  }
+ },
+ {
+  "id": "bb_o03",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Leonardo DiCaprio đóng những phim gì?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "out of scope"
+  }
+ },
+ {
+  "id": "bb_o04",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Messi ghi bao nhiêu bàn cho Barcelona?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "out of scope"
+  }
+ },
+ {
+  "id": "bb_o05",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Cristiano Ronaldo sinh năm nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "out of scope (footballer)"
+  }
+ },
+ {
+  "id": "bb_o06",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Tom Hanks có hợp tác với ca sĩ nào không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "not in graph"
+  }
+ },
+ {
+  "id": "bb_o07",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Đen Vâu và Binz có hợp tác với nhau không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "out of scope (Vietnamese rappers)"
+  }
+ },
+ {
+  "id": "bb_o08",
+  "lop": "ngoai_pham_vi",
+  "hoi": [
+   "Đội nào vô địch Champions League 2023?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "out of scope"
+  }
+ },
+ {
+  "id": "bb_x01",
+  "lop": "quan_he_khong_co",
+  "hoi": [
+   "Adele đã giành bao nhiêu giải Grammy?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "no award data"
+  }
+ },
+ {
+  "id": "bb_x02",
+  "lop": "quan_he_khong_co",
+  "hoi": [
+   "Bài hát nổi tiếng nhất của Ed Sheeran là gì?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "no popularity data"
+  }
+ },
+ {
+  "id": "bb_x03",
+  "lop": "quan_he_khong_co",
+  "hoi": [
+   "Coldplay đã biểu diễn ở Việt Nam chưa?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "no data"
+  }
+ },
+ {
+  "id": "bb_x04",
+  "lop": "quan_he_khong_co",
+  "hoi": [
+   "Billie Eilish hát bài nào cho phim James Bond?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "no data"
+  }
+ },
+ {
+  "id": "bb_x05",
+  "lop": "quan_he_khong_co",
+  "hoi": [
+   "Eminem đoạt giải Oscar năm nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "no data"
+  }
+ },
+ {
+  "id": "bb_x06",
+  "lop": "quan_he_khong_co",
+  "hoi": [
+   "Tour diễn của Taylor Swift thu được bao nhiêu tiền?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "no data"
+  }
+ },
+ {
+  "id": "bb_m01",
+  "lop": "mang",
+  "hoi": [
+   "Trong mạng, Rick Rubin đóng vai trò gì?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "nút kết nối, community 3"
+  }
+ },
+ {
+  "id": "bb_m02",
+  "lop": "mang",
+  "hoi": [
+   "Coldplay thuộc cộng đồng nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "community 3"
+  }
+ },
+ {
+  "id": "bb_m03",
+  "lop": "mang",
+  "hoi": [
+   "Adele có phải là hub của mạng không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "no: vai_tro_mang = \"thành viên nội cụm\" (hub list: Beatles, Madonna, Beyoncé...)"
+  }
+ },
+ {
+  "id": "bb_m04",
+  "lop": "mang",
+  "hoi": [
+   "Billie Eilish và Dr. Dre liên hệ với nhau qua những ai?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "path Billie Eilish – Interscope Records – Dr. Dre (and longer paths)"
+  }
+ },
+ {
+  "id": "bb_m05",
+  "lop": "mang",
+  "hoi": [
+   "Top 5 nghệ sĩ có PageRank cao nhất là ai?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "The Beatles, Madonna, Beyoncé, Kanye West, Led Zeppelin"
+  }
+ },
+ {
+  "id": "bb_m06",
+  "lop": "mang",
+  "hoi": [
+   "Ai có betweenness cao nhất mạng?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "The Beatles (0.0755)"
+  }
+ },
+ {
+  "id": "bb_m07",
+  "lop": "mang",
+  "hoi": [
+   "Eminem và Dr. Dre có cùng cộng đồng không?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "yes, both in community 1"
+  }
+ },
+ {
+  "id": "bb_m08",
+  "lop": "mang",
+  "hoi": [
+   "Cộng đồng của Coldplay có những ai nổi bật?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "David Bowie, Guns N' Roses, Rick Rubin"
+  }
+ },
+ {
+  "id": "bb_a01",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Prince mất năm nào?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "21/4/2016"
+  }
+ },
+ {
+  "id": "bb_a02",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Drake mang quốc tịch gì?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "Canada, Hoa Kỳ"
+  }
+ },
+ {
+  "id": "bb_a03",
+  "lop": "thuoc_tinh",
+  "hoi": [
+   "Ed Sheeran năm nay bao nhiêu tuổi?"
+  ],
+  "kiem": {},
+  "dap_an": {
+   "0": "b. 1991 → 35"
+  }
+ }
+]

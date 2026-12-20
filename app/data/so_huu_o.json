@@ -1,0 +1,421 @@
+{
+ "ghi_chu": "Chủ sở hữu ô khung. 'ghi_dau': lớp được ghi lần đầu; 'sua': lớp được sửa giá trị đã có; 'chi_khi_trong': lớp chỉ được điền khi ô trống. Ô có khoa=true chỉ đổi được khi lớp nguoi_dung mở khoá. Lớp của luật lấy theo 'lop_cua_luat'. 'gia_tri_rong': giá trị giữ chỗ (khung chưa biết), lớp chi_khi_trong được ghi đè. 'giai_ma': đổi id giả / chuỗi 'null' của LLM sang id thật ngay sau khi giải mã, trước khi khung vào bộ luật. Lớp đang sở hữu ô (nguon trong _o) được sửa giá trị của chính nó khi ô chưa khoá.",
+ "o": {
+  "subject": {
+   "ghi_dau": [
+    "llm",
+    "nhan_ten",
+    "giai_dai_tu",
+    "danh_sach",
+    "nguoi_dung",
+    "gia_tri_trich",
+    "phep"
+   ],
+   "sua": [
+    "nhan_ten",
+    "giai_dai_tu",
+    "chon_khoa",
+    "bang_hu_tu"
+   ],
+   "chi_khi_trong": [
+    "ke_thua",
+    "chu_the_chung"
+   ]
+  },
+  "object": {
+   "ghi_dau": [
+    "llm",
+    "nhan_ten",
+    "giai_dai_tu",
+    "nguoi_dung",
+    "gia_tri_trich",
+    "phep"
+   ],
+   "sua": [
+    "nhan_ten",
+    "giai_dai_tu",
+    "loc_loai",
+    "bang_hu_tu",
+    "chon_khoa"
+   ],
+   "chi_khi_trong": [
+    "ke_thua"
+   ]
+  },
+  "thanh_vien": {
+   "ghi_dau": [
+    "llm",
+    "nhan_ten",
+    "giai_dai_tu",
+    "phep"
+   ],
+   "sua": [
+    "nhan_ten",
+    "chon_khoa"
+   ],
+   "chi_khi_trong": []
+  },
+  "neo": {
+   "ghi_dau": [
+    "llm",
+    "nhan_ten"
+   ],
+   "sua": [
+    "nhan_ten",
+    "giai_ma"
+   ],
+   "chi_khi_trong": []
+  },
+  "relation": {
+   "ghi_dau": [
+    "llm"
+   ],
+   "sua": [
+    "chon_khoa",
+    "bang_hu_tu",
+    "phep",
+    "tu_noi",
+    "gia_tri_trich",
+    "giai_ma"
+   ],
+   "chi_khi_trong": [
+    "ke_thua"
+   ]
+  },
+  "relation_con": {
+   "ghi_dau": [
+    "llm"
+   ],
+   "sua": [
+    "chon_khoa",
+    "tu_noi"
+   ],
+   "chi_khi_trong": [
+    "ke_thua"
+   ]
+  },
+  "catalog": {
+   "ghi_dau": [
+    "chon_khoa",
+    "llm"
+   ],
+   "sua": [
+    "chon_khoa",
+    "tu_noi"
+   ],
+   "chi_khi_trong": [
+    "ke_thua"
+   ]
+  },
+  "hop_khoa": {
+   "ghi_dau": [
+    "chon_khoa",
+    "phep"
+   ],
+   "sua": [
+    "chon_khoa",
+    "tu_noi"
+   ],
+   "chi_khi_trong": [
+    "ke_thua"
+   ]
+  },
+  "hop_ben": {
+   "ghi_dau": [
+    "chon_khoa"
+   ],
+   "sua": [
+    "chon_khoa",
+    "tu_noi"
+   ],
+   "chi_khi_trong": [
+    "ke_thua"
+   ]
+  },
+  "an_so": {
+   "ghi_dau": [
+    "llm",
+    "bang_hu_tu"
+   ],
+   "sua": [
+    "bang_hu_tu",
+    "chon_khoa",
+    "tu_noi"
+   ],
+   "chi_khi_trong": [
+    "ke_thua"
+   ]
+  },
+  "vai": {
+   "ghi_dau": [
+    "llm",
+    "bang_hu_tu"
+   ],
+   "sua": [
+    "bang_hu_tu"
+   ],
+   "chi_khi_trong": []
+  },
+  "_vai": {
+   "ghi_dau": [
+    "llm",
+    "bang_hu_tu"
+   ],
+   "sua": [
+    "bang_hu_tu"
+   ],
+   "chi_khi_trong": []
+  },
+  "type": {
+   "ghi_dau": [
+    "llm",
+    "tu_dong"
+   ],
+   "sua": [
+    "tu_dong",
+    "chon_khoa",
+    "phep",
+    "gia_tri_trich",
+    "bang_hu_tu",
+    "nhan_ten",
+    "ke_thua",
+    "loc_loai"
+   ],
+   "chi_khi_trong": [
+    "ke_thua"
+   ]
+  },
+  "dang": {
+   "ghi_dau": [
+    "llm",
+    "tu_dong"
+   ],
+   "sua": [
+    "tu_dong",
+    "chon_khoa",
+    "phep",
+    "nhan_ten",
+    "ke_thua",
+    "loc_loai"
+   ],
+   "chi_khi_trong": [
+    "ke_thua"
+   ]
+  },
+  "loai_dap_an": {
+   "ghi_dau": [
+    "llm",
+    "tu_dong"
+   ],
+   "sua": [
+    "tu_dong",
+    "chon_khoa",
+    "tu_noi"
+   ],
+   "chi_khi_trong": [
+    "ke_thua"
+   ]
+  },
+  "khang_dinh": {
+   "ghi_dau": [
+    "tu_dong"
+   ],
+   "sua": [
+    "tu_dong"
+   ],
+   "chi_khi_trong": []
+  },
+  "phep": {
+   "ghi_dau": [
+    "llm",
+    "phep",
+    "tu_dong",
+    "gia_tri_trich"
+   ],
+   "sua": [
+    "phep",
+    "tu_dong",
+    "chon_khoa",
+    "tu_noi",
+    "gia_tri_trich",
+    "loc_loai"
+   ],
+   "chi_khi_trong": [
+    "ke_thua"
+   ]
+  },
+  "tap_phep": {
+   "ghi_dau": [
+    "llm",
+    "phep"
+   ],
+   "sua": [
+    "phep"
+   ],
+   "chi_khi_trong": []
+  },
+  "constraints": {
+   "ghi_dau": [
+    "llm",
+    "gia_tri_trich"
+   ],
+   "sua": [
+    "gia_tri_trich",
+    "chon_khoa",
+    "phep",
+    "tu_noi"
+   ],
+   "chi_khi_trong": [
+    "ke_thua"
+   ]
+  },
+  "cau": {
+   "ghi_dau": [
+    "tach_y"
+   ],
+   "sua": [],
+   "chi_khi_trong": []
+  },
+  "chi_so_danh_sach": {
+   "ghi_dau": [
+    "llm",
+    "danh_sach"
+   ],
+   "sua": [
+    "danh_sach"
+   ],
+   "chi_khi_trong": []
+  },
+  "thieu_doi_tuong": {
+   "ghi_dau": [
+    "loc_loai",
+    "bang_hu_tu",
+    "llm"
+   ],
+   "sua": [
+    "loc_loai",
+    "nguoi_dung"
+   ],
+   "chi_khi_trong": []
+  },
+  "loai_thieu": {
+   "ghi_dau": [
+    "loc_loai"
+   ],
+   "sua": [
+    "loc_loai"
+   ],
+   "chi_khi_trong": []
+  },
+  "dai_tu_hoi": {
+   "ghi_dau": [
+    "giai_dai_tu"
+   ],
+   "sua": [
+    "giai_dai_tu",
+    "nguoi_dung"
+   ],
+   "chi_khi_trong": []
+  },
+  "mo_ho": {
+   "ghi_dau": [
+    "nhan_ten",
+    "giai_dai_tu"
+   ],
+   "sua": [
+    "nhan_ten",
+    "giai_dai_tu",
+    "nguoi_dung",
+    "ke_thua",
+    "giai_ma"
+   ],
+   "chi_khi_trong": []
+  },
+  "relation_llm": {
+   "ghi_dau": [
+    "tu_noi"
+   ],
+   "sua": [],
+   "chi_khi_trong": []
+  }
+ },
+ "khoa_khi_nguon": [
+  "nhan_ten",
+  "gia_tri_trich",
+  "tu_dong",
+  "giai_dai_tu",
+  "nguoi_dung"
+ ],
+ "lop_cua_luat": {
+  "3.1": "tach_y",
+  "2.1": "gia_tri_trich",
+  "2.2": "chon_khoa",
+  "2.12": "tu_dong",
+  "N.1": "llm",
+  "2.3": "bang_hu_tu",
+  "N.2": "llm",
+  "2.5": "bang_hu_tu",
+  "2.4": "phep",
+  "N.3": "llm",
+  "2.7": "chon_khoa",
+  "2.8": "chon_khoa",
+  "N.4": "gia_tri_trich",
+  "N.6": "phep",
+  "N.7": "tu_dong",
+  "T.1": "chu_the_chung",
+  "T.2": "nhan_ten",
+  "T.3": "phep",
+  "4.2": "gia_tri_trich",
+  "4.5": "ke_thua",
+  "4.6": "ke_thua",
+  "N.5": "chu_the_chung",
+  "5.1": "chon_khoa",
+  "4.4": "phep",
+  "K.1": "tu_dong",
+  "K.2": "gia_tri_trich",
+  "K.6": "gia_tri_trich",
+  "D.3": "loc_loai",
+  "P.2": "chon_khoa",
+  "P.1": "phep",
+  "C.1": "chon_khoa",
+  "K.8": "phep",
+  "K.9": "nhan_ten",
+  "K.10": "bang_hu_tu",
+  "K.7": "phep",
+  "K.3": "phep",
+  "K.4": "phep",
+  "K.5": "chon_khoa",
+  "4.3": "phep",
+  "2.10": "tu_dong",
+  "5.4": "gia_tri_trich",
+  "WH": "tu_dong",
+  "E.1": "tu_dong",
+  "4.5a": "tu_noi",
+  "G.1": "nhan_ten",
+  "E.4": "tu_dong",
+  "C.3": "giai_dai_tu",
+  "A.1": "chon_khoa",
+  "2.2c": "chon_khoa",
+  "K.11": "tu_dong",
+  "2.2b": "chon_khoa",
+  "M.1": "tu_dong",
+  "K.12": "chu_the_chung",
+  "K.14": "chon_khoa",
+  "K.16": "chon_khoa",
+  "N.8": "chon_khoa"
+ },
+ "gia_tri_rong": {
+  "relation": [
+   "ngoai_danh_muc",
+   "gioi_thieu"
+  ],
+  "type": [
+   "other",
+   "intro"
+  ],
+  "dang": [
+   "gioi_thieu",
+   "khac"
+  ]
+ }
+}

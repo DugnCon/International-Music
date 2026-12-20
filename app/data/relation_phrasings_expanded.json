@@ -1,0 +1,1595 @@
+{
+ "trang_thai": "cho_duyet",
+ "ghi_chu": "Expand the relation phrasing dictionary (no LLM): synonym verbs (both directions) × aspect adverbs × sentence shapes. Sinh 16/12 bằng scripts/expand_relation_phrasings.py.",
+ "khoa": {
+  "viet_cho": [
+   "Nhạc sĩ nào đã viết bài cho cả X và Y?",
+   "X và Y có cùng hát nhạc của nhạc sĩ nào không?",
+   "Ai là tác giả các ca khúc mà Y thể hiện?",
+   "Bài nào X viết riêng cho Y?",
+   "Ca khúc nào của X được Y hát?",
+   "Y nổi tiếng với những bài hát của nhạc sĩ nào?",
+   "Nhạc sĩ nào trao bài cho X?",
+   "X có đứng sau các bản hit của Y không?",
+   "X trước đây viết ca khúc cho ai?",
+   "Y trình bày ca khúc của X không?",
+   "X từng soạn nhạc cho những ca sĩ nào?",
+   "Ai trước đây sáng tác riêng cho X?",
+   "X đã đứng sau các bản hit của những ca sĩ nào?",
+   "Y đã từng trình bày ca khúc của X không?",
+   "X từng viết ca khúc cho những ca sĩ nào?",
+   "X gần đây trao bài cho những ca sĩ nào?",
+   "X đã từng viết bài cho những ca sĩ nào?",
+   "Y được viết bài bởi X không?",
+   "X viết ca khúc cho Y đúng không?",
+   "X đã từng chắp bút cho Y chưa?",
+   "Nhạc sĩ nào trước đây viết nhạc cho X?",
+   "Y gần đây hát bài của X không?",
+   "Ai đã từng viết bài cho X?",
+   "X đã từng sáng tác riêng cho những ca sĩ nào?",
+   "Y đã từng hát bài của X không?",
+   "X từng viết bài cho những ca sĩ nào?",
+   "Ai từng sáng tác riêng cho X?",
+   "Nhạc sĩ nào gần đây chắp bút cho X?",
+   "Ai viết ca khúc cho X?",
+   "Y từng hát bài của X không?",
+   "Nhạc sĩ nào đã viết bài cho X?",
+   "X viết ca khúc cho những ca sĩ nào?",
+   "X từng chắp bút cho ai?",
+   "X từng viết bài cho ai?",
+   "Ai đã từng sáng tác riêng cho X?",
+   "X đã từng viết ca khúc cho những ca sĩ nào?",
+   "Nhạc sĩ nào từng viết bài cho X?",
+   "X đã từng viết nhạc cho những ca sĩ nào?",
+   "X đã từng viết bài cho ai?",
+   "Y trước đây hát lại nhạc của ai?",
+   "X từng sáng tác cho ai?",
+   "Ai trước đây sáng tác cho X?",
+   "X làm nhạc cho những ca sĩ nào?",
+   "Ai từng chắp bút cho X?",
+   "X đã chắp bút cho ai?",
+   "X đã từng sáng tác riêng cho Y chưa?",
+   "X chắp bút cho Y đúng không?",
+   "X có làm nhạc cho Y không?",
+   "Y trước đây trình bày ca khúc của X không?",
+   "Ai đã từng sáng tác cho X?",
+   "X làm nhạc cho Y đúng không?",
+   "Nhạc sĩ nào chắp bút cho X?",
+   "X viết nhạc cho những ca sĩ nào?",
+   "X đã từng đứng sau các bản hit của những ca sĩ nào?",
+   "X sáng tác cho những ca sĩ nào?",
+   "X đã chắp bút cho những ca sĩ nào?",
+   "X đã từng sáng tác riêng cho ai?",
+   "x da soan nhac cho ai?"
+  ],
+  "hop_tac": [
+   "Sản phẩm chung của X và Y là bài gì?",
+   "X và Y đã cùng làm tác phẩm nào?",
+   "Bài nào là kết quả hợp tác giữa X và Y?",
+   "X, Y và Z đã từng collab với nhau chưa?",
+   "Ai đã viết lời cho nhạc của X?",
+   "Bài thơ nào của Y được X phổ nhạc?",
+   "X và Y là cộng sự trong những dự án nào?",
+   "Những đối tác âm nhạc thân thiết của X là ai?",
+   "Những nghệ sĩ nào trước đây cùng sản xuất với X?",
+   "X đã từng cùng sáng tác với ai?",
+   "X cộng tác với những ai?",
+   "Ai đã cùng thực hiện dự án với X?",
+   "X đã từng cộng tác với ai?",
+   "X từng cùng sản xuất với những ai?",
+   "Những nghệ sĩ nào cùng sáng tác với X?",
+   "Ai trước đây bắt tay với X?",
+   "X gần đây viết chung với những ai?",
+   "X đã từng bắt tay với ai?",
+   "Những nghệ sĩ nào đã từng bắt tay với X?",
+   "X đã cùng thực hiện dự án với ai?",
+   "Ai đã từng làm việc chung với X?",
+   "Ai gần đây đồng sáng tác với X?",
+   "Những nghệ sĩ nào trước đây đồng sáng tác với X?",
+   "X từng đồng sáng tác với những ai?",
+   "X đã cùng sản xuất với những ai?",
+   "Những nghệ sĩ nào từng cùng thực hiện dự án với X?",
+   "Những nghệ sĩ nào gần đây viết chung với X?",
+   "X đồng sáng tác với những ai?",
+   "X trước đây hợp tác với những ai?",
+   "Ai đã cộng tác với X?",
+   "Những nghệ sĩ nào đã từng collab với X?",
+   "Những nghệ sĩ nào đã hợp tác với X?",
+   "X đã bắt tay với những ai?",
+   "Những nghệ sĩ nào từng cùng sản xuất với X?",
+   "Ai trước đây làm việc chung với X?",
+   "X đồng sáng tác với ai?",
+   "X đã cùng sáng tác với ai?",
+   "Ai gần đây cùng sáng tác với X?",
+   "X làm chung sản phẩm với ai?",
+   "X đã làm việc chung với những ai?",
+   "Ai từng hợp tác với X?",
+   "Ai bắt tay với X?",
+   "X gần đây cộng tác với ai?",
+   "Những nghệ sĩ nào đã cùng sản xuất với X?",
+   "X trước đây bắt tay với những ai?",
+   "Bạn ơi, cho mình hỏi chút, X trước đây đồng sáng tác với những ai, và có kể chi tiết được không?",
+   "X đã từng cùng sản xuất với những ai?",
+   "Ai từng bắt tay với X?",
+   "X đã từng làm chung sản phẩm với Y chưa?",
+   "X đồng sáng tác với Y đúng không?",
+   "X từng làm chung sản phẩm với Y phải không?",
+   "X trước đây bắt tay với ai?",
+   "X có bao giờ cộng tác với Y không?",
+   "Những nghệ sĩ nào gần đây cùng sáng tác với X?",
+   "nhung nghe si nao da tung bat tay voi x?"
+  ],
+  "hat_cung": [
+   "X và Y đã song ca bài gì?",
+   "X, Y và Z đã cùng hát chung bài nào?",
+   "Những giọng ca nào từng góp giọng trong bài của X?",
+   "X với Y có hay đứng chung sân khấu không?",
+   "Bài song ca nổi tiếng nhất của X và Y là bài nào?",
+   "X, Y và Z có từng hát chung với nhau không?",
+   "Tiết mục nào X và Y cùng biểu diễn?",
+   "X đã hát feat với ai?",
+   "Ai đã hát cặp với X?",
+   "X đã từng hợp ca với những ai?",
+   "X hát cùng ai?",
+   "Ai từng hát cặp với X?",
+   "X gần đây song ca cùng những ai?",
+   "X từng hát chung với những ai?",
+   "Những ca sĩ nào đã từng góp giọng cùng X?",
+   "Những ca sĩ nào hát cặp với X?",
+   "X đã từng hát cùng những ai?",
+   "Những ca sĩ nào trước đây góp giọng cùng X?",
+   "X đã từng hát chung với những ai?",
+   "X có lần nào hát chung với Y không?",
+   "X gần đây hợp ca với ai?",
+   "Những ca sĩ nào hát chung với X?",
+   "X có lần nào song ca cùng Y không?",
+   "X hợp ca với Y đúng không?",
+   "X có góp giọng cùng Y không?",
+   "Ai trước đây hát cùng X?",
+   "X hát đôi với ai?",
+   "X trước đây góp giọng cùng những ai?",
+   "Những ca sĩ nào đã kết hợp hát với X?",
+   "X đã góp giọng cùng những ai?",
+   "X từng hát đôi với Y phải không?",
+   "X từng song ca với Y phải không?",
+   "Ai đã song ca với X?",
+   "X trước đây hòa giọng với những ai?",
+   "Những ca sĩ nào đã từng hòa giọng với X?",
+   "Những ca sĩ nào trước đây kết hợp hát với X?",
+   "Những ca sĩ nào đã hát đôi với X?",
+   "Ai gần đây hát cùng X?",
+   "X có lần nào hát cùng Y không?",
+   "Mình đang tìm hiểu về X, cho mình hỏi X đã góp giọng cùng những ai, và có kể chi tiết được không?",
+   "X từng hát cùng những ai?",
+   "X có song ca với Y không?",
+   "X từng hợp ca với những ai?",
+   "Ai đã hợp ca với X?",
+   "Những ca sĩ nào trước đây song ca với X?",
+   "X đã hòa giọng với những ai?",
+   "X đã hát đôi với ai?",
+   "X trước đây hát chung với những ai?",
+   "Những ca sĩ nào gần đây hát đôi với X?",
+   "X đã từng song ca với Y chưa?",
+   "X có lần nào hát cặp với Y không?",
+   "X có bao giờ hòa giọng với Y không?",
+   "X từng song ca cùng Y phải không?",
+   "X góp giọng cùng những ai?",
+   "X gần đây hát cặp với ai?",
+   "x co lan nao song ca cung y khong?",
+   "ai da hat cap voi x?"
+  ],
+  "thay_tro": [
+   "X và Y có học cùng một thầy không?",
+   "X và Y có chung người thầy nào không?",
+   "Ai là người thầy đầu tiên của Y?",
+   "Những thí sinh nào thuộc đội của X?",
+   "Y được ai hướng dẫn trong cuộc thi?",
+   "Học trò nổi bật nhất của X là ai?",
+   "X từng hướng dẫn ai?",
+   "X dạy Y đúng không?",
+   "X gần đây dạy ai?",
+   "X từng dìu dắt ai?",
+   "Người thầy nào trước đây kèm cặp X?",
+   "Ai trước đây nâng đỡ X?",
+   "Người thầy nào đã nâng đỡ X?",
+   "X có hướng dẫn Y không?",
+   "X huấn luyện những ai?",
+   "Ai đã làm HLV cho X?",
+   "X dạy thanh nhạc cho Y đúng không?",
+   "Ai từng huấn luyện X?",
+   "Người thầy nào đã đào tạo X?",
+   "Ai trước đây dạy hát cho X?",
+   "Ai gần đây dìu dắt X?",
+   "Y gần đây là học viên của X không?",
+   "Người thầy nào gần đây dìu dắt X?",
+   "Người thầy nào truyền nghề cho X?",
+   "Người thầy nào đã từng hướng dẫn X?",
+   "Y gần đây ở đội của ai?",
+   "Y đã từng ở đội của X không?",
+   "Y gần đây ở đội của X không?",
+   "X từng dạy những ai?",
+   "Y trước đây ở đội của X không?",
+   "X từng dạy hát cho những ai?",
+   "X đã từng huấn luyện ai?",
+   "X gần đây dạy thanh nhạc cho những ai?",
+   "X trước đây dạy thanh nhạc cho ai?",
+   "X có bao giờ làm HLV cho Y không?",
+   "Người thầy nào từng dạy X?",
+   "X đã từng truyền nghề cho Y chưa?",
+   "Y từng theo học X không?",
+   "X từng đào tạo Y phải không?",
+   "X dạy hát cho Y đúng không?",
+   "Y là học viên của X không?",
+   "X có lần nào huấn luyện Y không?",
+   "Ai đã dạy hát cho X?",
+   "X có dạy thanh nhạc cho Y không?",
+   "Ai trước đây hướng dẫn X?",
+   "Người thầy nào dạy X?",
+   "Ai trước đây dạy thanh nhạc cho X?",
+   "Người thầy nào trước đây nâng đỡ X?",
+   "Ai gần đây hướng dẫn X?",
+   "X từng nâng đỡ ai?",
+   "Người thầy nào đã từng dạy thanh nhạc cho X?",
+   "X gần đây dìu dắt ai?",
+   "Người thầy nào đã kèm cặp X?",
+   "ai da day hat cho x?",
+   "y gan day la hoc vien cua x khong?",
+   "x co lan nao huan luyen y khong?"
+  ],
+  "thanh_vien": [
+   "Nhóm Y gồm những ai?",
+   "Đội hình hiện tại của Y gồm những ai?",
+   "Ai đã rời khỏi nhóm Y?",
+   "Y có bao nhiêu thành viên?",
+   "X và Y có từng ở chung một nhóm nhạc không?",
+   "Thành viên đời đầu của nhóm Y là những ai?",
+   "Ai là trưởng nhóm Y?",
+   "X hoạt động trong ban nhạc nào trước khi solo?",
+   "Ai trước đây hoạt động trong nhóm Y?",
+   "X đã ở trong nhóm ban nhạc nào?",
+   "Mình đang tìm hiểu về X, cho mình hỏi X từng rời khỏi nhóm nhạc nào, và có kể chi tiết được không?",
+   "Ai tham gia nhóm Y?",
+   "Ai ở trong nhóm Y?",
+   "X từng là thành viên của Y phải không?",
+   "X đã từng sáng lập nhóm nhóm nhạc nào?",
+   "Ai đã ở trong nhóm Y?",
+   "Ai đã từng gia nhập Y?",
+   "X trước đây sáng lập nhóm ban nhạc nào?",
+   "X từng gia nhập Y phải không?",
+   "Ai từng hoạt động trong nhóm Y?",
+   "X đã từng rời khỏi nhóm nhạc nào?",
+   "X có bao giờ là thành viên của Y không?",
+   "Những ai hoạt động trong nhóm Y?",
+   "X từng là trưởng nhóm ban nhạc nào?",
+   "Ai gần đây tham gia nhóm Y?",
+   "Ai hoạt động trong nhóm Y?",
+   "X từng tham gia nhóm ban nhạc nào?",
+   "Những ai đã tham gia nhóm Y?",
+   "X đã từng hoạt động trong nhóm Y chưa?",
+   "X có gia nhập Y không?",
+   "Ai gần đây hoạt động trong nhóm Y?",
+   "X có lần nào sáng lập nhóm Y không?",
+   "X từng là cựu thành viên của ban nhạc nào?",
+   "X ở trong nhóm Y đúng không?",
+   "X từng ở trong nhóm Y phải không?",
+   "Những ai gần đây tham gia nhóm Y?",
+   "X có là trưởng nhóm Y không?",
+   "Ai đã từng rời khỏi Y?",
+   "X gần đây hoạt động trong nhóm nhóm nhạc nào?",
+   "X từng sáng lập nhóm Y phải không?",
+   "X trước đây ở trong nhóm nhóm nhạc nào?",
+   "X có lần nào hoạt động trong nhóm Y không?",
+   "Những ai đã từng là thành viên của Y?",
+   "Ai gần đây là cựu thành viên của Y?",
+   "X từng rời khỏi nhóm nhạc nào?",
+   "X là thành viên của Y đúng không?",
+   "X từng hoạt động trong nhóm nhóm nhạc nào?",
+   "Ai từng là cựu thành viên của Y?",
+   "Ai gần đây là thành viên của Y?",
+   "Những ai gần đây là thành viên của Y?",
+   "X sáng lập nhóm ban nhạc nào?",
+   "X tham gia nhóm ban nhạc nào?",
+   "X từng là trưởng nhóm nhóm nhạc nào?",
+   "Ai từng ở trong nhóm Y?",
+   "X từng tham gia nhóm Y phải không?",
+   "Những ai trước đây là trưởng nhóm Y?",
+   "Mình nghe nói nhiều về X, vậy X đã từng tham gia nhóm nhóm nhạc nào, và có kể chi tiết được không?",
+   "X có lần nào gia nhập Y không?",
+   "X gần đây là cựu thành viên của ban nhạc nào?",
+   "X có bao giờ là cựu thành viên của Y không?",
+   "Ai đã từng là cựu thành viên của Y?",
+   "Những ai đã gia nhập Y?",
+   "X từng là thành viên của ban nhạc nào?",
+   "Ai trước đây là thành viên của Y?",
+   "X là cựu thành viên của nhóm nhạc nào?",
+   "Những ai là cựu thành viên của Y?",
+   "X trước đây là thành viên của nhóm nhạc nào?",
+   "ai da tung la cuu thanh vien cua y?",
+   "x truoc day la thanh vien cua nhom nhac nao?",
+   "ai o trong nhom y?",
+   "ai gan day la thanh vien cua y?"
+  ],
+  "cong_ty": [
+   "Ai là nghệ sĩ dưới trướng Y?",
+   "Y đang quản lý những nghệ sĩ nào?",
+   "X và Z có cùng một công ty quản lý không?",
+   "Công ty nào đang quản lý X?",
+   "X đang ở công ty giải trí nào?",
+   "Những ai về chung nhà với X?",
+   "X từng làm việc cho Y phải không?",
+   "Ai đã từng ký hợp đồng với Y?",
+   "Nghệ sĩ nào trước đây thuộc quyền quản lý của Y?",
+   "X làm việc cho Y đúng không?",
+   "X đã từng ký hợp đồng với Y chưa?",
+   "Nghệ sĩ nào ký với Y?",
+   "Nghệ sĩ nào gần đây trực thuộc Y?",
+   "Nghệ sĩ nào đã từng làm việc cho Y?",
+   "X đã trực thuộc hãng nào?",
+   "X đã làm việc cho công ty nào?",
+   "X gần đây ký hợp đồng với hãng nào?",
+   "X trước đây làm việc cho hãng nào?",
+   "Nghệ sĩ nào đã từng ký hợp đồng với Y?",
+   "X từng đầu quân cho công ty nào?",
+   "X trước đây trực thuộc công ty nào?",
+   "Nghệ sĩ nào về chung nhà với Y?",
+   "X gần đây thuộc quyền quản lý của hãng nào?",
+   "X từng ký với hãng nào?",
+   "X ký hợp đồng với hãng nào?",
+   "X có bao giờ làm việc cho Y không?",
+   "X trước đây đầu quân cho công ty nào?",
+   "Ai gần đây ký với Y?",
+   "Nghệ sĩ nào gần đây làm việc cho Y?",
+   "Ai trước đây thuộc quyền quản lý của Y?",
+   "Trước khi nổi tiếng thì X gần đây trực thuộc công ty nào, và có kể chi tiết được không?",
+   "Nghệ sĩ nào đã thuộc quyền quản lý của Y?",
+   "Ai gần đây là nghệ sĩ của Y?",
+   "Nghệ sĩ nào gần đây ký hợp đồng với Y?",
+   "X có lần nào ký với Y không?",
+   "X đã từng ký với Y chưa?",
+   "Nghệ sĩ nào thuộc quyền quản lý của Y?",
+   "Ai thuộc quyền quản lý của Y?",
+   "X gần đây về chung nhà với hãng nào?",
+   "X gần đây trực thuộc hãng nào?",
+   "X có thuộc quyền quản lý của Y không?",
+   "X gần đây làm việc cho công ty nào?",
+   "Nghệ sĩ nào trước đây làm việc cho Y?",
+   "Nghệ sĩ nào gần đây là nghệ sĩ của Y?",
+   "X đã đầu quân cho công ty nào?",
+   "X trước đây thuộc quyền quản lý của hãng nào?",
+   "Nghệ sĩ nào trước đây trực thuộc Y?",
+   "Ai từng ký hợp đồng với Y?",
+   "Nghệ sĩ nào đã từng ký với Y?",
+   "X từng ký với Y phải không?",
+   "x da tung ky hop dong voi y chua?",
+   "x truoc day truc thuoc cong ty nao?"
+  ],
+  "cuoc_thi": [
+   "Ai đăng quang Y?",
+   "X và Z có cùng tham gia cuộc thi nào không?",
+   "X và Z có cùng đạt giải ở một cuộc thi không?",
+   "X đạt thứ hạng gì ở Y?",
+   "Ban giám khảo của Y gồm những ai?",
+   "X từng là thí sinh của chương trình nào?",
+   "Ai đã ngồi ghế nóng Y?",
+   "X trước đây góp mặt ở cuộc thi nào?",
+   "X đã từng góp mặt ở Y chưa?",
+   "Những ai trước đây dự thi Y?",
+   "X gần đây làm giám khảo cuộc thi nào?",
+   "X dự thi cuộc thi nào?",
+   "X đã từng đăng quang chương trình nào?",
+   "X từng làm huấn luyện viên ở chương trình nào?",
+   "X đã từng lọt top chương trình nào?",
+   "X đã đăng quang cuộc thi nào?",
+   "X làm giám khảo Y đúng không?",
+   "Ai đã từng thi Y?",
+   "X có bao giờ ngồi ghế nóng Y không?",
+   "X có lần nào tham gia Y không?",
+   "X đã từng ngồi ghế nóng chương trình nào?",
+   "X gần đây lọt top chương trình nào?",
+   "X từng làm giám khảo Y phải không?",
+   "Ai từng ngồi ghế nóng Y?",
+   "X gần đây thi chương trình nào?",
+   "X từng dự thi chương trình nào?",
+   "Ai dự thi Y?",
+   "X đã giành quán quân chương trình nào?",
+   "Mình nghe nói nhiều về X, vậy X từng thi cuộc thi nào, và có kể chi tiết được không?",
+   "X gần đây dự thi chương trình nào?",
+   "X gần đây thi cuộc thi nào?",
+   "X trước đây giành quán quân chương trình nào?",
+   "X trước đây làm huấn luyện viên ở chương trình nào?",
+   "X trước đây tham gia cuộc thi nào?",
+   "Những ai từng dự thi Y?",
+   "X đã từng làm giám khảo cuộc thi nào?",
+   "X đã tham gia chương trình nào?",
+   "X đã từng dự thi Y chưa?",
+   "X trước đây lọt top chương trình nào?",
+   "X từng lọt top cuộc thi nào?",
+   "X tranh tài ở chương trình nào?",
+   "x tung la thi sinh cua chuong trinh nao?",
+   "x tung lam huan luyen vien o chuong trinh nao?"
+  ],
+  "giai": [
+   "X đã nhận bao nhiêu giải thưởng?",
+   "X và Z có cùng nhận một giải thưởng không?",
+   "Những ai từng thắng giải Y?",
+   "X được đề cử những hạng mục nào ở Y?",
+   "Giải thưởng lớn nhất trong sự nghiệp của X là gì?",
+   "X đã từng ẵm giải những giải gì?",
+   "X trước đây được trao giải những giải gì?",
+   "Ai từng rinh giải Y?",
+   "X đã từng nhận giải những giải gì?",
+   "Ai đã từng rinh giải Y?",
+   "X đã được đề cử những giải gì?",
+   "X đã từng giành giải những giải gì?",
+   "Ai trước đây đoạt giải Y?",
+   "X đã rinh giải giải thưởng nào?",
+   "X từng rinh giải Y phải không?",
+   "X có rinh giải Y không?",
+   "X đã từng ẵm giải Y chưa?",
+   "Ai đã được trao giải Y?",
+   "X đã nhận giải giải thưởng nào?",
+   "Ai đã giành giải Y?",
+   "X trước đây được đề cử giải thưởng nào?",
+   "X đã được đề cử giải thưởng nào?",
+   "X nhận giải những giải gì?",
+   "Ai từng đoạt giải Y?",
+   "X gần đây được vinh danh tại giải thưởng nào?",
+   "X đã ẵm giải những giải gì?",
+   "X gần đây đoạt giải giải thưởng nào?",
+   "X có nhận giải Y không?",
+   "Ai gần đây đoạt giải Y?",
+   "X đã từng được đề cử giải thưởng nào?",
+   "Ai gần đây được đề cử Y?",
+   "X đã ẵm giải giải thưởng nào?",
+   "X đã đoạt giải giải thưởng nào?",
+   "X đã từng nhận giải Y chưa?",
+   "X được trao giải Y đúng không?",
+   "X gần đây đoạt giải những giải gì?",
+   "X có bao giờ giành giải Y không?",
+   "Ai từng nhận giải Y?",
+   "X rinh giải giải thưởng nào?",
+   "X gần đây giành giải giải thưởng nào?",
+   "Ai đoạt giải Y?",
+   "X trước đây nhận giải những giải gì?",
+   "X có bao giờ nhận giải Y không?",
+   "Ai đã rinh giải Y?",
+   "Ai đã từng ẵm giải Y?",
+   "X có lần nào được đề cử Y không?",
+   "X từng được trao giải Y phải không?",
+   "X gần đây ẵm giải giải thưởng nào?",
+   "X đã đoạt giải những giải gì?",
+   "X trước đây giành giải những giải gì?",
+   "Ai giành giải Y?",
+   "Những ca sĩ nào nhận giải Y?",
+   "X có lần nào rinh giải Y không?",
+   "X đã từng được đề cử những giải gì?",
+   "X từng được đề cử Y phải không?",
+   "Ai gần đây giành giải Y?",
+   "X đoạt giải Y đúng không?",
+   "nhung ca si nao truoc day duoc trao giai y?",
+   "x tung duoc trao giai y phai khong?",
+   "x co rinh giai y khong?",
+   "x da rinh giai giai thuong nao?",
+   "ai da tung rinh giai y?"
+  ],
+  "vo_chong": [
+   "Vợ của X là ai?",
+   "Chồng của X là ai?",
+   "Ông xã của X là ai?",
+   "Bà xã của X là ai?",
+   "Phu quân của X là ai?",
+   "Phu nhân của X là ai?",
+   "Bạn đời của X là ai?",
+   "Chồng cũ của X là ai?",
+   "Vợ cũ của X là ai?",
+   "X và Y có phải vợ chồng không?",
+   "X đã lập gia đình với ai?",
+   "Người bạn đời hiện tại của X là ai?",
+   "Mình đang tìm hiểu về X, cho mình hỏi X đã từng nên duyên với ai, và có kể chi tiết được không?",
+   "X kết hôn với Y đúng không?",
+   "Ai trước đây nên duyên với X?",
+   "Ai đã nên duyên với X?",
+   "X từng chia tay ai?",
+   "Ai về chung một nhà với X?",
+   "Ai gần đây nên duyên với X?",
+   "X có cưới Y không?",
+   "X đã từng chia tay Y chưa?",
+   "Ai đã về chung một nhà với X?",
+   "X từng nên duyên với ai?",
+   "Ai trước đây lấy X?",
+   "X đã ly hôn với ai?",
+   "Mình đang tìm hiểu về X, cho mình hỏi X trước đây kết hôn với ai, và có kể chi tiết được không?",
+   "Ai lấy X?",
+   "Ai gần đây lấy X?",
+   "X ly hôn với Y đúng không?",
+   "X có lần nào lấy Y không?",
+   "Ai đã từng ly hôn với X?",
+   "X đã từng ly hôn với Y chưa?",
+   "X có bao giờ về chung một nhà với Y không?",
+   "X từng chia tay Y phải không?",
+   "Ai từng kết hôn với X?",
+   "X đã từng nên duyên với ai?",
+   "Ai từng lấy X?",
+   "Ai trước đây về chung một nhà với X?",
+   "X đã kết hôn với ai?",
+   "X từng lấy ai?",
+   "X trước đây cưới ai?",
+   "Ai đã từng về chung một nhà với X?",
+   "Ai nên duyên với X?",
+   "X về chung một nhà với Y đúng không?",
+   "Mình nghe nói nhiều về X, vậy X từng cưới ai, và có kể chi tiết được không?",
+   "X gần đây lấy ai?",
+   "X đã lấy ai?",
+   "X từng cưới Y phải không?",
+   "X chia tay Y đúng không?",
+   "Ai cưới X?",
+   "X kết hôn với ai?",
+   "X đã từng cưới ai?",
+   "Ai đã ly hôn với X?",
+   "X đã từng về chung một nhà với Y chưa?",
+   "X đã từng ly hôn với ai?",
+   "X có bao giờ ly hôn với Y không?",
+   "Ai đã từng lấy X?",
+   "Ai đã lấy X?",
+   "Ai đã từng kết hôn với X?",
+   "Ai từng nên duyên với X?",
+   "X có về chung một nhà với Y không?",
+   "X từng kết hôn với ai?",
+   "Ai trước đây cưới X?",
+   "Ai gần đây cưới X?",
+   "x da ket hon voi ai?",
+   "ai cuoi x?",
+   "nguoi ban doi hien tai cua x la ai?"
+  ],
+  "cha_me": [
+   "Bố của X là ai?",
+   "Mẹ của X là ai?",
+   "Cha của X là ai?",
+   "Ba của X là ai?",
+   "Má của X là ai?",
+   "Thân phụ của X là ai?",
+   "Thân mẫu của X là ai?",
+   "Bố mẹ của X là ai?",
+   "X là con trai của ai?",
+   "X là con gái của ai?",
+   "X là con gái của nhạc sĩ nào?",
+   "X là con của nghệ sĩ nào?",
+   "X sinh ra trong gia đình của ai?",
+   "Y có phải là cha của X không?",
+   "Y có phải mẹ ruột của X không?",
+   "Ai là phụ huynh của X?",
+   "Cha mẹ X có làm nghệ thuật không?",
+   "ma cua x la ai?",
+   "bo cua x la ai?",
+   "x la con trai cua ai?"
+  ],
+  "con_cai": [
+   "Con của X là ai?",
+   "X có mấy người con?",
+   "Con trai của X là ai?",
+   "Con gái của X là ai?",
+   "Quý tử của X là ai?",
+   "Ái nữ của X là ai?",
+   "Ai nối nghiệp X trong gia đình?",
+   "Con ruột của X là ai?",
+   "X và Y có con chung là ai?",
+   "Những người con của X là ai?",
+   "X có con nào theo nghề hát không?",
+   "Ai là con của X và Y?",
+   "ai noi nghiep x trong gia dinh?",
+   "nhung nguoi con cua x la ai?"
+  ],
+  "gia_dinh": [
+   "X có anh em ruột nào là nghệ sĩ?",
+   "Anh trai của X là ai?",
+   "Chị gái của X là ai?",
+   "Em trai của X là ai?",
+   "Em gái của X là ai?",
+   "X và Y có phải anh em không?",
+   "X và Y có phải chị em ruột không?",
+   "X và Y có họ hàng với nhau không?",
+   "X là cháu của ai?",
+   "X và Y là gì của nhau trong gia đình?",
+   "Người thân của X gồm những ai?",
+   "X, Y và Z có quan hệ họ hàng gì?",
+   "Gia đình X có những ai làm nghệ thuật?",
+   "X là chú của ai?",
+   "X và Y có quan hệ ruột thịt không?",
+   "anh trai cua x la ai?",
+   "em trai cua x la ai?",
+   "x va y co ho hang voi nhau khong?"
+  ]
+ },
+ "bi_loai": {
+  "viet_cho": [
+   {
+    "cau": "Ai đã từng trao bài cho X?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.739,
+    "diem_khac": 0.767
+   },
+   {
+    "cau": "Ai trước đây trao bài cho X?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.726,
+    "diem_khac": 0.764
+   },
+   {
+    "cau": "Y được viết bài bởi ai?",
+    "gan_nhat": "sang_tac_bai",
+    "diem_rieng": 0.751,
+    "diem_khac": 0.902
+   },
+   {
+    "cau": "Y trước đây trình bày ca khúc của ai?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.795,
+    "diem_khac": 0.806
+   },
+   {
+    "cau": "Ai gần đây viết nhạc cho X?",
+    "gan_nhat": "san_xuat",
+    "diem_rieng": 0.861,
+    "diem_khac": 0.895
+   },
+   {
+    "cau": "X có trao bài cho Y không?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.777,
+    "diem_khac": 0.855
+   },
+   {
+    "cau": "X đã soạn nhạc cho ai?",
+    "gan_nhat": "san_xuat",
+    "diem_rieng": 0.918,
+    "diem_khac": 0.94
+   },
+   {
+    "cau": "Y đã trình bày ca khúc của ai?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.812,
+    "diem_khac": 0.828
+   },
+   {
+    "cau": "X có lần nào đứng sau các bản hit của Y không?",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.762,
+    "diem_khac": 0.794
+   },
+   {
+    "cau": "Ai đứng sau các bản hit của X?",
+    "gan_nhat": "noi_bat",
+    "diem_rieng": 0.773,
+    "diem_khac": 0.808
+   },
+   {
+    "cau": "Ai gần đây chắp bút cho X?",
+    "gan_nhat": "hien_tai",
+    "diem_rieng": 0.754,
+    "diem_khac": 0.773
+   },
+   {
+    "cau": "Y từng được viết bài bởi ai?",
+    "gan_nhat": "sang_tac_bai",
+    "diem_rieng": 0.757,
+    "diem_khac": 0.882
+   },
+   {
+    "cau": "Nhạc sĩ nào làm nhạc cho X?",
+    "gan_nhat": "san_xuat",
+    "diem_rieng": 0.911,
+    "diem_khac": 0.933
+   },
+   {
+    "cau": "x da tung chap but cho y chua?",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.723,
+    "diem_khac": 0.776
+   },
+   {
+    "cau": "x da tung viet bai cho nhung ca si nao?",
+    "gan_nhat": "sang_tac_bai",
+    "diem_rieng": 0.842,
+    "diem_khac": 0.873
+   },
+   {
+    "cau": "y da tung hat bai cua x khong?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.847,
+    "diem_khac": 0.859
+   },
+   {
+    "cau": "x co trao bai cho y khong?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.835,
+    "diem_khac": 0.872
+   }
+  ],
+  "hop_tac": [
+   {
+    "cau": "Ai đã đồng sáng tác với X?",
+    "gan_nhat": "cung_nhom",
+    "diem_rieng": 0.827,
+    "diem_khac": 0.841
+   },
+   {
+    "cau": "X có bao giờ phổ thơ của Y không?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.673,
+    "diem_khac": 0.83
+   },
+   {
+    "cau": "Những nghệ sĩ nào từng phổ thơ của X?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.742,
+    "diem_khac": 0.804
+   },
+   {
+    "cau": "X có bao giờ làm chung sản phẩm với Y không?",
+    "gan_nhat": "san_xuat",
+    "diem_rieng": 0.782,
+    "diem_khac": 0.789
+   },
+   {
+    "cau": "Ai trước đây viết chung với X?",
+    "gan_nhat": "cung_nhom",
+    "diem_rieng": 0.742,
+    "diem_khac": 0.81
+   },
+   {
+    "cau": "Ai gần đây viết chung với X?",
+    "gan_nhat": "cung_nhom",
+    "diem_rieng": 0.795,
+    "diem_khac": 0.817
+   },
+   {
+    "cau": "Ai từng làm chung sản phẩm với X?",
+    "gan_nhat": "san_xuat",
+    "diem_rieng": 0.809,
+    "diem_khac": 0.823
+   },
+   {
+    "cau": "X đã từng cùng sản xuất với Y chưa?",
+    "gan_nhat": "san_xuat",
+    "diem_rieng": 0.802,
+    "diem_khac": 0.828
+   },
+   {
+    "cau": "X có collab với Y không?",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.872,
+    "diem_khac": 0.903
+   },
+   {
+    "cau": "X đã phổ thơ của những ai?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.697,
+    "diem_khac": 0.821
+   },
+   {
+    "cau": "X đã viết chung với những ai?",
+    "gan_nhat": "sang_tac_bai",
+    "diem_rieng": 0.794,
+    "diem_khac": 0.829
+   },
+   {
+    "cau": "X từng phổ thơ của những ai?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.709,
+    "diem_khac": 0.824
+   },
+   {
+    "cau": "X phổ thơ của ai?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.744,
+    "diem_khac": 0.814
+   },
+   {
+    "cau": "X cùng sản xuất với Y đúng không?",
+    "gan_nhat": "san_xuat",
+    "diem_rieng": 0.718,
+    "diem_khac": 0.842
+   },
+   {
+    "cau": "Ai đã cùng sáng tác với X?",
+    "gan_nhat": "cung_nhom",
+    "diem_rieng": 0.842,
+    "diem_khac": 0.855
+   },
+   {
+    "cau": "Ai từng cùng sáng tác với X?",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.837,
+    "diem_khac": 0.853
+   },
+   {
+    "cau": "x da tung cung sang tac voi ai?",
+    "gan_nhat": "sang_tac_bai",
+    "diem_rieng": 0.678,
+    "diem_khac": 0.763
+   },
+   {
+    "cau": "x lam chung san pham voi ai?",
+    "gan_nhat": "san_xuat",
+    "diem_rieng": 0.666,
+    "diem_khac": 0.749
+   },
+   {
+    "cau": "ai truoc day bat tay voi x?",
+    "gan_nhat": "cung_nhom",
+    "diem_rieng": 0.707,
+    "diem_khac": 0.72
+   },
+   {
+    "cau": "bai tho nao cua y duoc x pho nhac?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.649,
+    "diem_khac": 0.772
+   }
+  ],
+  "hat_cung": [
+   {
+    "cau": "X đã đứng chung sân khấu với những ai?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.854,
+    "diem_khac": 0.932
+   },
+   {
+    "cau": "X featuring với những ai?",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.856,
+    "diem_khac": 0.912
+   },
+   {
+    "cau": "Ai đã featuring với X?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.875,
+    "diem_khac": 0.903
+   },
+   {
+    "cau": "Ai đứng chung sân khấu với X?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.862,
+    "diem_khac": 0.934
+   },
+   {
+    "cau": "Ai đã đứng chung sân khấu với X?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.861,
+    "diem_khac": 0.952
+   },
+   {
+    "cau": "X đã từng đứng chung sân khấu với những ai?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.856,
+    "diem_khac": 0.952
+   },
+   {
+    "cau": "X gần đây song ca với những ai?",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.86,
+    "diem_khac": 0.868
+   },
+   {
+    "cau": "X trước đây featuring với ai?",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.876,
+    "diem_khac": 0.895
+   },
+   {
+    "cau": "Những ca sĩ nào gần đây hợp ca với X?",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.858,
+    "diem_khac": 0.878
+   },
+   {
+    "cau": "X gần đây góp giọng cùng những ai?",
+    "gan_nhat": "hop_tac",
+    "diem_rieng": 0.829,
+    "diem_khac": 0.862
+   },
+   {
+    "cau": "X đã từng đứng chung sân khấu với ai?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.877,
+    "diem_khac": 0.971
+   },
+   {
+    "cau": "Ai trước đây đứng chung sân khấu với X?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.85,
+    "diem_khac": 0.967
+   },
+   {
+    "cau": "X đã đứng chung sân khấu với ai?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.866,
+    "diem_khac": 0.95
+   },
+   {
+    "cau": "X trước đây đứng chung sân khấu với những ai?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.846,
+    "diem_khac": 0.945
+   },
+   {
+    "cau": "X từng đứng chung sân khấu với những ai?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.856,
+    "diem_khac": 0.953
+   },
+   {
+    "cau": "x da dung chung san khau voi nhung ai?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.748,
+    "diem_khac": 0.774
+   },
+   {
+    "cau": "ai truoc day dung chung san khau voi x?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.64,
+    "diem_khac": 0.805
+   },
+   {
+    "cau": "x, y va z co tung hat chung voi nhau khong?",
+    "gan_nhat": "cung_nhom",
+    "diem_rieng": 0.684,
+    "diem_khac": 0.735
+   }
+  ],
+  "thay_tro": [
+   {
+    "cau": "Y trước đây thụ giáo ai?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.577,
+    "diem_khac": 0.596
+   },
+   {
+    "cau": "X gần đây kèm cặp ai?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.736,
+    "diem_khac": 0.843
+   },
+   {
+    "cau": "Ai gần đây nâng đỡ X?",
+    "gan_nhat": "hien_tai",
+    "diem_rieng": 0.803,
+    "diem_khac": 0.824
+   },
+   {
+    "cau": "Ai trước đây đào tạo X?",
+    "gan_nhat": "hoc_van",
+    "diem_rieng": 0.799,
+    "diem_khac": 0.862
+   },
+   {
+    "cau": "Y học thanh nhạc với X không?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.615,
+    "diem_khac": 0.72
+   },
+   {
+    "cau": "X có kèm cặp Y không?",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.819,
+    "diem_khac": 0.864
+   },
+   {
+    "cau": "X đào tạo ai?",
+    "gan_nhat": "hoc_van",
+    "diem_rieng": 0.851,
+    "diem_khac": 0.902
+   },
+   {
+    "cau": "Y gần đây thụ giáo X không?",
+    "gan_nhat": "hien_tai",
+    "diem_rieng": 0.637,
+    "diem_khac": 0.769
+   },
+   {
+    "cau": "X từng huấn luyện ai?",
+    "gan_nhat": "cuoc_thi",
+    "diem_rieng": 0.842,
+    "diem_khac": 0.847
+   },
+   {
+    "cau": "Người thầy nào gần đây huấn luyện X?",
+    "gan_nhat": "cuoc_thi",
+    "diem_rieng": 0.859,
+    "diem_khac": 0.87
+   },
+   {
+    "cau": "X kèm cặp những ai?",
+    "gan_nhat": "cung_nhom",
+    "diem_rieng": 0.77,
+    "diem_khac": 0.858
+   },
+   {
+    "cau": "X làm HLV cho những ai?",
+    "gan_nhat": "cuoc_thi",
+    "diem_rieng": 0.788,
+    "diem_khac": 0.803
+   },
+   {
+    "cau": "Ai đã huấn luyện X?",
+    "gan_nhat": "hoc_van",
+    "diem_rieng": 0.832,
+    "diem_khac": 0.84
+   },
+   {
+    "cau": "Ai trước đây làm HLV cho X?",
+    "gan_nhat": "cuoc_thi",
+    "diem_rieng": 0.803,
+    "diem_khac": 0.812
+   },
+   {
+    "cau": "X từng truyền nghề cho những ai?",
+    "gan_nhat": "nghe",
+    "diem_rieng": 0.725,
+    "diem_khac": 0.766
+   },
+   {
+    "cau": "X đã truyền nghề cho ai?",
+    "gan_nhat": "nghe",
+    "diem_rieng": 0.748,
+    "diem_khac": 0.777
+   },
+   {
+    "cau": "X đã từng kèm cặp những ai?",
+    "gan_nhat": "cung_nhom",
+    "diem_rieng": 0.75,
+    "diem_khac": 0.83
+   },
+   {
+    "cau": "ai truoc day lam hlv cho x?",
+    "gan_nhat": "san_xuat",
+    "diem_rieng": 0.709,
+    "diem_khac": 0.716
+   },
+   {
+    "cau": "x co day thanh nhac cho y khong?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.744,
+    "diem_khac": 0.823
+   }
+  ],
+  "thanh_vien": [
+   {
+    "cau": "Những ai gần đây gia nhập Y?",
+    "gan_nhat": "cong_ty",
+    "diem_rieng": 0.816,
+    "diem_khac": 0.866
+   },
+   {
+    "cau": "X đã từng là cựu thành viên của Y chưa?",
+    "gan_nhat": "thanh_vien_cu",
+    "diem_rieng": 0.813,
+    "diem_khac": 0.837
+   },
+   {
+    "cau": "X có bao giờ rời khỏi Y không?",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.697,
+    "diem_khac": 0.733
+   },
+   {
+    "cau": "doi hinh hien tai cua y gom nhung ai?",
+    "gan_nhat": "san_xuat",
+    "diem_rieng": 0.618,
+    "diem_khac": 0.672
+   }
+  ],
+  "cong_ty": [
+   {
+    "cau": "Ai đã là nghệ sĩ của Y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.811,
+    "diem_khac": 0.818
+   },
+   {
+    "cau": "Ai đã về chung nhà với Y?",
+    "gan_nhat": "gia_dinh",
+    "diem_rieng": 0.619,
+    "diem_khac": 0.69
+   },
+   {
+    "cau": "X về chung nhà với Y đúng không?",
+    "gan_nhat": "gia_dinh",
+    "diem_rieng": 0.705,
+    "diem_khac": 0.743
+   },
+   {
+    "cau": "Ai về chung nhà với Y?",
+    "gan_nhat": "gia_dinh",
+    "diem_rieng": 0.612,
+    "diem_khac": 0.691
+   },
+   {
+    "cau": "Ai từng là nghệ sĩ của Y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.801,
+    "diem_khac": 0.815
+   },
+   {
+    "cau": "X từng đầu quân cho Y phải không?",
+    "gan_nhat": "thay_tro",
+    "diem_rieng": 0.686,
+    "diem_khac": 0.773
+   },
+   {
+    "cau": "X có bao giờ trực thuộc Y không?",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.724,
+    "diem_khac": 0.736
+   },
+   {
+    "cau": "Ai trước đây về chung nhà với Y?",
+    "gan_nhat": "gia_dinh",
+    "diem_rieng": 0.629,
+    "diem_khac": 0.718
+   },
+   {
+    "cau": "Ai đã đầu quân cho Y?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.599,
+    "diem_khac": 0.736
+   },
+   {
+    "cau": "X là nghệ sĩ của Y đúng không?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.819,
+    "diem_khac": 0.874
+   },
+   {
+    "cau": "Nghệ sĩ nào từng đầu quân cho Y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.741,
+    "diem_khac": 0.755
+   },
+   {
+    "cau": "X đã từng đầu quân cho Y chưa?",
+    "gan_nhat": "thay_tro",
+    "diem_rieng": 0.722,
+    "diem_khac": 0.794
+   },
+   {
+    "cau": "X có bao giờ đầu quân cho Y không?",
+    "gan_nhat": "thay_tro",
+    "diem_rieng": 0.682,
+    "diem_khac": 0.758
+   },
+   {
+    "cau": "Ai gần đây trực thuộc Y?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.694,
+    "diem_khac": 0.699
+   },
+   {
+    "cau": "X từng về chung nhà với Y phải không?",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.715,
+    "diem_khac": 0.775
+   },
+   {
+    "cau": "X có là nghệ sĩ của Y không?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.821,
+    "diem_khac": 0.872
+   },
+   {
+    "cau": "X đầu quân cho Y đúng không?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.695,
+    "diem_khac": 0.752
+   },
+   {
+    "cau": "Nghệ sĩ nào đã là nghệ sĩ của Y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.817,
+    "diem_khac": 0.833
+   },
+   {
+    "cau": "Ai từng trực thuộc Y?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.715,
+    "diem_khac": 0.769
+   },
+   {
+    "cau": "Ai đã từng là nghệ sĩ của Y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.803,
+    "diem_khac": 0.819
+   },
+   {
+    "cau": "x tung ve chung nha voi y phai khong?",
+    "gan_nhat": "cung_nhom",
+    "diem_rieng": 0.771,
+    "diem_khac": 0.844
+   },
+   {
+    "cau": "ai ve chung nha voi y?",
+    "gan_nhat": "cung_nhom",
+    "diem_rieng": 0.626,
+    "diem_khac": 0.744
+   },
+   {
+    "cau": "x tung lam viec cho y phai khong?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.731,
+    "diem_khac": 0.798
+   }
+  ],
+  "cuoc_thi": [
+   {
+    "cau": "Ai từng làm giám khảo Y?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.678,
+    "diem_khac": 0.698
+   },
+   {
+    "cau": "Ai giành quán quân Y?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.729,
+    "diem_khac": 0.967
+   },
+   {
+    "cau": "Những ai ngồi ghế nóng Y?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.702,
+    "diem_khac": 0.715
+   },
+   {
+    "cau": "Những ai đã từng làm huấn luyện viên ở Y?",
+    "gan_nhat": "thay_tro",
+    "diem_rieng": 0.567,
+    "diem_khac": 0.728
+   },
+   {
+    "cau": "X đã từng lọt top Y chưa?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.813,
+    "diem_khac": 0.821
+   },
+   {
+    "cau": "Ai gần đây làm giám khảo Y?",
+    "gan_nhat": "cong_ty",
+    "diem_rieng": 0.68,
+    "diem_khac": 0.695
+   },
+   {
+    "cau": "Ai từng đăng quang Y?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.659,
+    "diem_khac": 0.846
+   },
+   {
+    "cau": "X có lần nào lọt top Y không?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.811,
+    "diem_khac": 0.819
+   },
+   {
+    "cau": "X gần đây góp mặt ở chương trình nào?",
+    "gan_nhat": "trinh_bay",
+    "diem_rieng": 0.847,
+    "diem_khac": 0.897
+   },
+   {
+    "cau": "Ai đã từng lọt top Y?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.647,
+    "diem_khac": 0.733
+   },
+   {
+    "cau": "Những ai đã làm giám khảo Y?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.64,
+    "diem_khac": 0.735
+   },
+   {
+    "cau": "Những ai gần đây dự thi Y?",
+    "gan_nhat": "cong_ty",
+    "diem_rieng": 0.702,
+    "diem_khac": 0.724
+   },
+   {
+    "cau": "Ai trước đây tham gia Y?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.718,
+    "diem_khac": 0.784
+   },
+   {
+    "cau": "X đăng quang Y đúng không?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.765,
+    "diem_khac": 0.859
+   },
+   {
+    "cau": "Những ai gần đây ngồi ghế nóng Y?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.635,
+    "diem_khac": 0.679
+   },
+   {
+    "cau": "Ai đã tham gia Y?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.787,
+    "diem_khac": 0.823
+   },
+   {
+    "cau": "Ai từng góp mặt ở Y?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.704,
+    "diem_khac": 0.84
+   },
+   {
+    "cau": "X có bao giờ góp mặt ở Y không?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.833,
+    "diem_khac": 0.844
+   },
+   {
+    "cau": "Ai trước đây thi Y?",
+    "gan_nhat": "sang_tac_bai",
+    "diem_rieng": 0.629,
+    "diem_khac": 0.68
+   },
+   {
+    "cau": "Những ai từng lọt top Y?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.617,
+    "diem_khac": 0.731
+   },
+   {
+    "cau": "Những ai từng thi Y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.684,
+    "diem_khac": 0.706
+   },
+   {
+    "cau": "Ai đã từng giành quán quân Y?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.684,
+    "diem_khac": 0.922
+   },
+   {
+    "cau": "Ai trước đây lọt top Y?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.633,
+    "diem_khac": 0.728
+   },
+   {
+    "cau": "X có bao giờ làm huấn luyện viên ở Y không?",
+    "gan_nhat": "thay_tro",
+    "diem_rieng": 0.748,
+    "diem_khac": 0.847
+   },
+   {
+    "cau": "Những ai từng góp mặt ở Y?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.666,
+    "diem_khac": 0.852
+   },
+   {
+    "cau": "Những ai từng giành quán quân Y?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.681,
+    "diem_khac": 0.901
+   },
+   {
+    "cau": "Ai đã làm huấn luyện viên ở Y?",
+    "gan_nhat": "thay_tro",
+    "diem_rieng": 0.606,
+    "diem_khac": 0.779
+   },
+   {
+    "cau": "Ai gần đây giành quán quân Y?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.683,
+    "diem_khac": 0.898
+   },
+   {
+    "cau": "Những ai đăng quang Y?",
+    "gan_nhat": "giai",
+    "diem_rieng": 0.64,
+    "diem_khac": 0.832
+   },
+   {
+    "cau": "nhung ai gan day du thi y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.666,
+    "diem_khac": 0.699
+   },
+   {
+    "cau": "ai truoc day thi y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.662,
+    "diem_khac": 0.721
+   },
+   {
+    "cau": "ai tung gop mat o y?",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.534,
+    "diem_khac": 0.641
+   }
+  ],
+  "giai": [
+   {
+    "cau": "Những ca sĩ nào từng được đề cử Y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.74,
+    "diem_khac": 0.775
+   },
+   {
+    "cau": "Những ca sĩ nào từng đoạt giải Y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.804,
+    "diem_khac": 0.826
+   },
+   {
+    "cau": "Những ca sĩ nào đã được vinh danh tại Y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.761,
+    "diem_khac": 0.823
+   },
+   {
+    "cau": "Những ca sĩ nào gần đây ẵm giải Y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.766,
+    "diem_khac": 0.777
+   },
+   {
+    "cau": "Những ca sĩ nào trước đây rinh giải Y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.78,
+    "diem_khac": 0.789
+   },
+   {
+    "cau": "Những ca sĩ nào đã được trao giải Y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.81,
+    "diem_khac": 0.823
+   },
+   {
+    "cau": "Những ca sĩ nào gần đây được trao giải Y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.762,
+    "diem_khac": 0.781
+   },
+   {
+    "cau": "Những ca sĩ nào trước đây được trao giải Y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.781,
+    "diem_khac": 0.793
+   },
+   {
+    "cau": "Những ca sĩ nào trước đây ẵm giải Y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.779,
+    "diem_khac": 0.796
+   },
+   {
+    "cau": "Những ca sĩ nào trước đây được vinh danh tại Y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.732,
+    "diem_khac": 0.802
+   },
+   {
+    "cau": "Những ca sĩ nào từng rinh giải Y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.81,
+    "diem_khac": 0.819
+   },
+   {
+    "cau": "Những ca sĩ nào từng nhận giải Y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.812,
+    "diem_khac": 0.821
+   },
+   {
+    "cau": "Những ca sĩ nào đã từng đoạt giải Y?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.797,
+    "diem_khac": 0.821
+   }
+  ],
+  "vo_chong": [
+   {
+    "cau": "Ai từng chia tay X?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.77,
+    "diem_khac": 0.818
+   },
+   {
+    "cau": "X chia tay ai?",
+    "gan_nhat": "viet_cho",
+    "diem_rieng": 0.644,
+    "diem_khac": 0.691
+   },
+   {
+    "cau": "X có bao giờ nên duyên với Y không?",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.687,
+    "diem_khac": 0.776
+   },
+   {
+    "cau": "X gần đây chia tay ai?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.799,
+    "diem_khac": 0.815
+   },
+   {
+    "cau": "X đã chia tay ai?",
+    "gan_nhat": "thanh_vien",
+    "diem_rieng": 0.826,
+    "diem_khac": 0.833
+   },
+   {
+    "cau": "X có bao giờ chia tay Y không?",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.748,
+    "diem_khac": 0.774
+   },
+   {
+    "cau": "ai gan day nen duyen voi x?",
+    "gan_nhat": "vai_dien",
+    "diem_rieng": 0.69,
+    "diem_khac": 0.772
+   },
+   {
+    "cau": "x da tung chia tay y chua?",
+    "gan_nhat": "hat_cung",
+    "diem_rieng": 0.639,
+    "diem_khac": 0.772
+   }
+  ],
+  "cha_me": [
+   {
+    "cau": "ai la phu huynh cua x?",
+    "gan_nhat": "cung_nhom",
+    "diem_rieng": 0.585,
+    "diem_khac": 0.676
+   },
+   {
+    "cau": "x sinh ra trong gia dinh cua ai?",
+    "gan_nhat": "ngay_sinh",
+    "diem_rieng": 0.56,
+    "diem_khac": 0.743
+   }
+  ],
+  "con_cai": [
+   {
+    "cau": "x co con nao theo nghe hat khong?",
+    "gan_nhat": "dong_nhac",
+    "diem_rieng": 0.671,
+    "diem_khac": 0.83
+   },
+   {
+    "cau": "quy tu cua x la ai?",
+    "gan_nhat": "sang_tac_bai",
+    "diem_rieng": 0.723,
+    "diem_khac": 0.805
+   },
+   {
+    "cau": "ai nu cua x la ai?",
+    "gan_nhat": "cha_me",
+    "diem_rieng": 0.782,
+    "diem_khac": 0.835
+   }
+  ],
+  "gia_dinh": [
+   {
+    "cau": "em gai cua x la ai?",
+    "gan_nhat": "sang_tac_bai",
+    "diem_rieng": 0.782,
+    "diem_khac": 0.842
+   },
+   {
+    "cau": "chi gai cua x la ai?",
+    "gan_nhat": "sang_tac_bai",
+    "diem_rieng": 0.707,
+    "diem_khac": 0.786
+   }
+  ]
+ }
+}

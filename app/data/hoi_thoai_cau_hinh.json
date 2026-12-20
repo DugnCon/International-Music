@@ -1,0 +1,81 @@
+{
+  "focus": {
+    "he_so_giam": 0.7,
+    "ttl_luot": 4,
+    "he_so_doi_chu_de": 0.3,
+    "noi_bat_dau": {
+      "neo_chu_the": 1.0,
+      "neo_doi_tuong": 0.85,
+      "neo_thanh_vien": 0.8,
+      "cau_tra_loi_don": 1.15,
+      "cau_tra_loi": 0.6,
+      "danh_sach_hien_thi": 0.5,
+      "gia_tri": 0.6
+    },
+    "thuong_trung_tam": 0.25,
+    "toi_da_muc": 60
+  },
+  "dai_tu": {
+    "nguong_mo_ho": 0.12
+  },
+  "quan_he": {
+    "nguong_noi_troi": 0.115,
+    "hieu_chinh": {
+      "cu": 0.08,
+      "moi": 0.115,
+      "so_cau_mau": 328,
+      "muc_tieu": 0.95,
+      "moi_chinh_xac_khi_troi": 0.9187,
+      "moi_giu_khoa_dung": 0.9665,
+      "cu_chinh_xac_khi_troi": 0.8914,
+      "cu_giu_khoa_dung": 0.936,
+      "top1": 0.7378,
+      "cach_tinh": "mỗi câu mẫu của khoá k, bỏ chính nó khỏi chỉ mục: khoá điểm cao nhất hơn khoá thứ hai ≥ ngưỡng gọi là trội; ngưỡng = giá trị nhỏ nhất mà khi trội thì khoá trội đúng là k ≥ 95% (không đạt thì lấy ngưỡng có độ chính xác khi trội cao nhất, với ít nhất 10% câu trội). Giữ khoá đúng = tỉ lệ câu mà khoá đúng không bị khoá khác vượt ≥ ngưỡng (trường hợp LLM chọn đúng)."
+    }
+  },
+  "ke_thua": {
+    "o_bat_buoc": {
+      "list": [
+        "subject",
+        "relation"
+      ],
+      "count": [
+        "subject",
+        "relation"
+      ],
+      "value": [
+        "subject",
+        "relation"
+      ],
+      "yes_no": [
+        "subject",
+        "relation"
+      ],
+      "other": [
+        "subject",
+        "relation"
+      ],
+      "quan_he": [
+        "subject",
+        "object"
+      ],
+      "compare": [
+        "subject",
+        "object"
+      ],
+      "intro": [
+        "subject"
+      ],
+      "loc": []
+    },
+    "tu_noi": [
+      "còn",
+      "thì sao",
+      "thế còn",
+      "vậy còn",
+      "nữa",
+      "thế thì"
+    ],
+    "ghi_chu": "Kế thừa khung lượt trước chỉ khi khung hiện tại thiếu ô bắt buộc theo loại câu; chỉ điền ô trống. Từ nối chỉ là đặc trưng phụ: câu giới thiệu có từ nối được coi là thiếu quan hệ."
+  }
+}
